@@ -18,8 +18,8 @@ must_link:
 mode: field-note
 origin: planned
 brain: []                  # brain index covers Singapore legal topics; none on this personal subject
-tags: [AI, LegalTech, OpenSource, WorkLifeBalance]   # proposed; validate with tag-registry after approval
-target_date: "late December 2026 (TBC)"
+tags: [AI, LegalTech, OpenSource, WorkLifeBalance]   # validated against tag-registry 2026-12-10
+target_date: "week of 14 Dec 2026"
 ---
 
 # Pitch: year-in-review-2026

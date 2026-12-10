@@ -42,3 +42,14 @@
 - Diagnosis test: the drop lines up with talks, maintaining and the day job, not a broken writing machine, so the second brain is framed as a bet, not a fix.
 - Second brain checked (Step 1.8): its index covers Singapore legal topics; no note on this subject.
 - Open, marked [HOUFU] in the beats: the opening moment; how speaking feels now; did LQ.AI get company; the "AI was watching me" line in his words.
+
+## WRITE v1 — 2026-12-10
+
+- Read the voice guide in full; sampled live voice from my-voice-worked, legal-oss-maintainer, 2026-scorecard.
+- Draft `year-in-review-2026.md` created: ~1,280 words against an 1,800 budget, deliberately lean because Houfu expects heavy hand editing (and his edits mostly cut). Lint clean.
+- Slug: `day-job-night-job-collided` (working title kept: "The Year My Day Job and Night Job Collided").
+- Four `[HOUFU: …]` placeholders left: the opening moment; how speaking feels now; whether LQ.AI got company and the hour a day fell; the "AI was watching me" line in his own words.
+- Lint caught a narrated bookmark lead-in before the My Voice Worked card; moved the "longest time writing about public speaking" callback after the card.
+- Not quoted: "I can't just walk away" (from the cowork-rugpull pitch, not the published post).
+- Pushed to Ghost as a DRAFT: post_id `6b1aa2aa49e3b8000118894b`. **Ghost is now the working copy.** Houfu edits there; final sync once at close (`npm run sync-ghost day-job-night-job-collided`), merging his edits back.
+- REVIEW not started: Houfu will say when.
