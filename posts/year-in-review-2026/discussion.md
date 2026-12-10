@@ -49,3 +49,11 @@
 - His own SCCE line that fits: "A chatbot you maintain is a system that follows you into your weekends."
 - Proposed (Claude): "AI was watching me" becomes the hinge inside the integration reflection. Once the jobs merge, the work data and the openly shared opinions sit in the same place. Awaiting Houfu.
 - Open: how much of the day job can be named publicly — default to what's already published.
+
+## 2026-12-10 — "Am I far ahead of my peers?" (Houfu's question)
+- User decision: commit authorised ("I think you can commit and go deeper into this").
+- Question (verbatim): "is my personal experience unique among lawyers in Singapore and others? Can I say I am far ahead of my peers?"
+- Research in `research-peers.md` (search excerpts only; open each URL before quoting). Verdict: ahead of the median Singapore lawyer on depth (92% of new lawyers use AI; his ~50% of tasks is a different, self-logged measure). The combination is rare (in-house + builds for his employer + OSS maintainer + public writer). Typical, not ahead, among lawyer-builders. Behind resourced firms on scale. "Far ahead of my peers" and "first lawyer in SG with the CCA" are not defensible. "Ahead of the curve, in the front pack" is.
+- Before quoting: side-by-side check of his submission vs MinLaw para 20(a); "147 legal quants" unverified (directory page said 112 in May 2026).
+- Privacy fix: the research agent consulted LegalQuants' private community chat. Member quotes, dates and partner-seat details were removed before commit; the file only notes that private discussion was consulted, not quoted.
+- Claude's steer: the more interesting thread for "integration" may be circumstance (in-house latitude to build for his own users), not ability.
