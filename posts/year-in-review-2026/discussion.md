@@ -34,3 +34,11 @@
 - User (verbatim): "There's a conclusion. Which is I don't really know what the future will be like for me personally"
 - The same uncertainty is already on the record: Jan (`legal-ai-autonomy`) "the constant worry that my current job will be gone tomorrow"; Jul (`claude-architect-cert`) the job rejection, "Would it change soon? I hope so." Open for Houfu: is December's "I don't know" the same worry, or a different kind?
 - Implication proposed: an ending of "I don't know" argues for keeping 2027 plans in their own post.
+
+## 2026-12-10 — PITCH v1 drafted
+- User decisions: keep 2027 separate. On the ending (verbatim): "im sorry to say it feels the same. there are big changes everywhere, but when i look i don;t see it happening" — December's uncertainty is the same as January's. The close states it once, plainly, with no plans.
+- Pitch v1 in `pitch.md` (188 words). Working title "The Year My Day Job and Night Job Collided" (not settled). Budget 1,800. Wei Lin primary, Sarah secondary (the last five pitches: wei-lin ×3, sarah, marcus).
+- Verified: cadence from frontmatter (Jan–Aug 2–3 a month in the repo, plus two Ghost-only posts; Sep 1, Oct 0, Nov 1); "close to a post a week" is Houfu's lived framing and roughly holds for the first half. Commit share 132/193.
+- Diagnosis test: the drop lines up with talks, maintaining and the day job, not a broken writing machine, so the second brain is framed as a bet, not a fix.
+- Second brain checked (Step 1.8): its index covers Singapore legal topics; no note on this subject.
+- Open, marked [HOUFU] in the beats: the opening moment; how speaking feels now; did LQ.AI get company; the "AI was watching me" line in his words.
