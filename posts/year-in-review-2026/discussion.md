@@ -29,3 +29,8 @@
 - `research-voice-model.md`: his question about training a small LLM to write like him. Houfu: "It's a thought."
 - `research-peers.md`: his question "can I say I am far ahead of my peers?" Short answer: avoid "far ahead"; the combination is rare, not the parts.
 - User: "the research is for my reference. Don't over index it."
+
+## 2026-12-10 — The conclusion (Houfu)
+- User (verbatim): "There's a conclusion. Which is I don't really know what the future will be like for me personally"
+- The same uncertainty is already on the record: Jan (`legal-ai-autonomy`) "the constant worry that my current job will be gone tomorrow"; Jul (`claude-architect-cert`) the job rejection, "Would it change soon? I hope so." Open for Houfu: is December's "I don't know" the same worry, or a different kind?
+- Implication proposed: an ending of "I don't know" argues for keeping 2027 plans in their own post.
