@@ -103,3 +103,8 @@ Persistent memory for the inhouse-lawyer-reviewer agent. **Read this before ever
 - Verdict: partly — the equaliser scene and "meat computers" made her feel targeted, not lectured; comprehension gap where the argument needs her.
 - Unique catches: (1) Harvey and Legora named without the functional grounding CoCounsel/Protégé get; the NUS–Harvey / SMU–Legora parallel reads as two unrelated things. (2) Priced Harvey (~$1,200–2,800/seat/month mid-market) and CoCounsel ($300–600+/user/month): one seat is 2–19x her $150 budget, so "probably higher prices" understates. (Her figures, not verified by Claude.)
 - Standing asks: cost and Monday-CTA explicitly checked and judged correctly absent for reflective commentary — a good precedent for this post type.
+
+### 2026-12-15 — year-in-review-2026 (round 1, secondary audience)
+- Verdict: partly serves me. The opening (welfare budget → legal budget line; Frankenstein from Microsoft parts) and the close are mine; the middle belongs to the lawyer-coder; the collision section underdelivers on the title.
+- Unique catches: (1) "Collided" is asserted, never shown. (2) The July slide has no bridge since "AI was watching me" was dropped. (3) "Second brain" is used for two apparently different things, raising a data-boundary question (whose tenant holds the night-job thinking?). (4) The cadence drop is missing. (5) The infrastructure fix doesn't admit it costs the hours he lacks. (6) The legitimacy flip has no trigger. (7) Legora is name-dropped ungrounded again (repeat of the techlawfest catch).
+- Standing asks: security/compliance raised only via the second-brain question; cost and the Monday-morning action are correctly absent for a reflection (techlawfest precedent).
