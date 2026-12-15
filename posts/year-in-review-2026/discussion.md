@@ -53,3 +53,15 @@
 - Not quoted: "I can't just walk away" (from the cowork-rugpull pitch, not the published post).
 - Pushed to Ghost as a DRAFT: post_id `6b1aa2aa49e3b8000118894b`. **Ghost is now the working copy.** Houfu edits there; final sync once at close (`npm run sync-ghost day-job-night-job-collided`), merging his edits back.
 - REVIEW not started: Houfu will say when.
+
+## Houfu's hand edit on Ghost — 2026-12-15
+
+Pulled the Ghost draft (updated 2026-12-15 14:17 UTC) into the local file so it can be linted and reviewed. This is not the final sync. 1,570 words; lint gives 0 errors and 3 warnings (internal links missing ?ref, empty alt text on 2 images, "day job" arriving late).
+
+What his edits show (voice preferences for future drafts):
+- **Replaced the October-gap opening** with day-job vignettes: presenting his builds at a global meeting of colleagues, "Like Dr Frankenstein", and legitimacy (2022 document generator paid from a *welfare* budget, now an official legal budget line supported by IT).
+- **Kept the speaking/maintainer/infrastructure/collided skeleton and the H2s.** Added mentoring at the LegalQuants AI Residency (4 mentees), the 200-slide SCCE deck, and the GitHub contribution graph showing review work, not only commits.
+- **Wrote the sharpest admission himself:** "The more I tuned the workflow, the more I hated how I sounded here." He also added lying awake thinking about computer games he no longer plays.
+- **Brought the personal small model into scope.** The pitch had it out of scope; he chose to include it.
+- **Dropped the "I don't really know" close.** It now ends on "I'm still excited every day, a bit tired and fearful. Do you feel the same way too?" To be confirmed at the pitch checkpoint.
+- Lesson: my scaffolding sentences were mostly cut or orphaned ("That has been good for both, mostly" now has no antecedent). Draft less connective tissue for personal posts.

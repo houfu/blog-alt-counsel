@@ -8,69 +8,63 @@ github_folder: "year-in-review-2026"
 post_id: "6b1aa2aa49e3b8000118894b"
 ---
 
-In October I didn't publish anything on this blog.
+It's been a wild year. If you asked me at the beginning of 2026 whether I would be presenting my internal building efforts at a global meeting of colleagues, I would have smirked. I obviously would like to talk about what I built, but would others be interested in it?
 
-For the first half of 2026 I put out close to a post a week. September had one. October had none. November had the scorecard, and not much else. [HOUFU: the opening moment. Where were you, or what were you doing, when you noticed the gap?]
+This year turned out to be a moment for me. I would talk about my legal review agent, as well as my second brain. Like Dr Frankenstein, I've cobbled these components together from whatever functions I could find in my Microsoft environment. However, others were also doing things, like giving rave reviews of Legora or using AI glasses to do presentations.  
 
-The scorecard closed out my predictions. This post is the other half: what happened to me. Three things filled up the year. I started speaking in public. I became the maintainer of an open-source project. And the writing machine behind this blog, which made the weekly posts possible, stopped being enough. In November I started a second brain to try to fix that.
+Another aspect of what has changed this year for me is also legitimacy. Back in 2022, when I first implemented a document generator in my company, it was funded from my *welfare* budget. My boss then plainly saw it as something she could do for me because I was bored and was a relatively harmless part of my job. Now it's an official component of legal's budget and supported by the IT department. 
 
-Under all three is something I didn't plan for. This was the first full year my day job and night job collided. I don't know yet what that means for me.
+These were just small vignettes of what has turned out to be a wild year for me. 
 
 [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=day-job-night-job-collided)
 
 ## I started speaking in public
 
-I did have a goal to do some public speaking in 2026. I didn't expect it to happen so early, or so often.
+I did have a goal to do some public speaking in 2026. Maybe I would apply for some speaking slots and look out for opportunities. To be honest, I didn't expect it to happen so early, or so often.
 
-My first seminar panel came early in the year. Before it, one of my biggest fears was simple. I had written so much, and relied so much on AI to do it. Would the human being be able to convey any of it?
+The obvious stat is that I took the stage more than a couple of times, seemingly out of obscurity and talking about AI and lawyers with building with AI. My favourite talk was the one I did for SCCE which was for compliance professionals. I also got to test an opportunity to use AI to map out and execute [over 200 slides for a one-hour talk](https://houfu.github.io/what-ai-demands/) complete with handouts and research. 
 
-I brought flash cards and left them in my bag. I had to rely on my own brain, and it held.
+A familiar theme I wandered around was the lawyer *co-existing* with AI. I wrote the material on how lawyers were giving up applying their expertise to happily agreeing with their AI chatbot as well as suffering burnout due to the successful use of AI. I wrote that material in February and March this year — I was secretly glad it was still relevant in July!
 
-[My Voice Worked](https://www.alt-counsel.com/my-voice-worked/?ref=day-job-night-job-collided)
+Besides the stage, I was also involved in one to one mentoring with senior lawyers from around the world both in law firms and in house departments. I took on 4 this year and spent a month building a project. It’s great to be around and fill inspired by other lawyers who are just starting to build their own things. 
 
-That debut post said it might be the longest I would ever spend writing about public speaking. That turned out to be true, and also not.
+[“I hope you will be the one sharing screen from now on!” I sent that to Emma Robinson after one of our early check-ins at the LegalQuants AI Residency. By the end of Cohort 4, she was showing me… | Hou Fu Ang](https://lnkd.in/p/gQV7GDAU)
 
-By July I was giving the closing session at a conference, and I had stopped bringing much in the way of notes. Minimal notes worked. Somewhere in there I also spoke to a builders' cohort, twice.
+Honestly when I started public speaking, I thought I would struggle at it, but it seems to be more natural than I expected.
 
-The part I didn't expect was that the stage became the place where I admitted being wrong. In August I told a panel that I hadn't merely missed a prediction. I had missed in the opposite direction. In December I gave a five-minute lightning talk on an eval I ran on my own document-assembly skill. It lifted no model. I said so, out loud, to a room of people.
+In January I brought flash cards to ensure that I didn’t miss out on points or forget what to say. Instead I left them in my bag and had to speak from my gut, which turned out to be fine. By the end of the year, I had honed my speaking practice till I didn’t need any notes to speak. The fact is that I knew my stuff and was speaking from the heart. Authenticity is one of the nicest thing people who have heard me speak say about me. 
 
-Writing lets me edit until I'm comfortable. Speaking doesn't. I think that's why the admissions landed better on stage than they would have here.
-
-[HOUFU: how speaking feels now, in December, compared with the fear in February.]
+I really wonder if I’d be able to find new opportunities to speak in 2027. I suppose I have to keep my eye out and continue writing here!
 
 ## I became a maintainer
 
-In January I compared my GitHub to Jamie Tso's and felt unproductive.
+Another goal I wanted to accomplish this year was to be an open source maintainer. Specifically I wanted to do a project where I maintained someone else’s  code. This was part of my objective of [writing a post about legal open source like MikeOSS and others](https://www.alt-counsel.com/lawyers-not-on-each-others-code/). I knew even from the research that such opportunities will be rare. 
 
-By May I had worked out that the problem wasn't me. Lawyers who code mostly don't work on each other's code. My last merged pull request to someone else's legal open-source repo was a docs typo, in 2019.
+A great opportunity came when I was offered a chance to be a maintainer of [LQ.AI](https://legalquants.github.io/lq-ai/). I had benefited a lot from the LQ community so I was very grateful to give back. However, selfishly, this project provided a platform for me to work on advanced CI and open source project management, as well as cool stuff like writing my own harness and UI. It ain’t MikeOSS, but I’m proud to say we’ve been able to tap on the expertise and energy of many LQ members in making LQ.AI. 
 
-Then, at the end of June, I joined the review committee of LQ.AI. I called myself its official cat herder. I approved its first formal pull requests in late July. I built an agent to help me review contributions, because I was afraid of missing something, and I noticed afterwards that I had built that fear into software.
+[I'm the Official Cat Herder of a Legal AI Project](https://www.alt-counsel.com/official-cat-herder/)
 
-It costs me about an hour a day. That hour comes out of my own projects, and out of this blog.
+The way I achieved this objective beyond my expectations can be seen from my GitHub contribution profile. Most people/lawyers can count over 90% of their activity as commits, but my LQ contributions these days also circle around code review and pull requests, which means that I am moving up as a maintainer and not just a coder!
 
-[I'm the Official Cat Herder of a Legal AI Project](https://www.alt-counsel.com/official-cat-herder/?ref=day-job-night-job-collided)
+![](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/image-2.png)
 
-In August I wrote that the number I was watching was that hour a day. If the herding worked, it should start to fall. I ended with "Ask me in December. I hope to have company by then."
-
-It's December.
-
-[HOUFU: did company come? Did the hour fall? Where did 0.7.0, the committee and the docs site end up?]
+Do I think that being able to run an open source project, reviewing code and encouraging contributors is an important skill today? It definitely is a very unique skill even if I won’t put it on my CV just yet. There are still a lot of meaty challenges in LQ.AI for me to sink my teeth in, but if anybody in the legal fraternity in Singapore wants to do an open source project and needs a partner… I don’t think there are many others like me!
 
 ## I ran out of infrastructure
 
-Here is the honest reason I could write a post a week for months. I had help.
+Perhaps one of the most intriguing things this year is how I managed to maintain this blog at such intensity for such a long time.  
 
-This blog runs on what I call a writing machine: this repository, an AI coding agent, and a set of rules that grew around them. About two-thirds of the commits to this blog in 2026 were co-written with Claude. There are reviewer personas that remember what I rejected last time. There are hooks that stop a post from going out with formatting that breaks Ghost. In August I rebuilt my voice guide from six months of my own edits, mostly cuts.
+This blog runs on what I call a writing machine: this repository, an AI coding agent, and a set of rules that grew around them. About two-thirds of the commits to this blog in 2026 were co-written with Claude. There are reviewer personas that remember what I rejected last time. There are hooks that stop a post from going out with formatting that breaks Ghost. Researchers to give every blog factual backing and something to offer readers.  In August I rebuilt my voice guide from six months of my own edits, mostly cuts. 
 
 It worked, until the year filled up.
 
-The machine made writing faster. It didn't make me more available. Speaking takes preparation. Maintaining takes an hour a day. The day job takes the day. Once those arrived, the post a week became a post a month, and then October happened.
+The machine made writing faster. It didn't make me more available. Speaking takes preparation. Maintaining takes an hour a day, sometimes a lot more. The day job takes the day. Now that I expect to build every almost every hour, sometimes I just lie in bed deep in the night, wondering about the computer games I don’t play anymore. 
 
-The machine also has a known weak spot. My coding agent does poorly at personal posts. My Voice Worked was 100% by hand. This one will be mostly by hand too.
+I also didn’t expect advancement in frontier models would work against me here. As frontier models become more tuned to coding and performing agentic tasks, their ability to generate readable content seems to have suffered. The more I tuned the workflow, the more I hated how I sounded here. 
 
-So in November I started building a second brain. Every day it takes in what I read, files it against the points I actually hold, and tracks where my sources disagree with me. The idea is that the thinking gets captured as it happens, so that when I do sit down to write, the raw material is already there.
+It’s definitely a problem. Blogs aren’t as popular as they were several years ago, but they have long been the nexus of where my thinking gets fleshed out, and the platform for action. The article for my policy suggestions started here before being fanned out to LinkedIn. My thinking  and work on open source started with an article here too. This place is valuable. 
 
-It's three weeks old. In those three weeks I've published one post. I can't tell you yet that it works. It's a bet that infrastructure can hold what willpower can't, and I'll know more by the middle of next year.
+So I’ve been feeling vexed about how to solve this. For now, I have settled on building more infrastructure by setting up a second brain to collect more of my thoughts so I can create a pipeline for the blog. Perhaps more ambitiously, I decided that I could train a small model to produce text in the way I sound I write. That will be interesting!
 
 ## My day job and night job collided
 
@@ -78,22 +72,14 @@ For most of my career, my day job and my night job lived in separate rooms. At w
 
 This year the wall came down.
 
-The legal agent I built now runs in my business users' own Copilot. I wrote in the scorecard that usage is around 50%. The tools I test at work are the tools I talk about on stage. The arguments I make here are the ones I have to live with on Monday. Sometimes the blog is where I work out what I think about work. Sometimes work is where I find out the blog was wrong.
+As you can see from the foregoing, my building gained a ton of legitimacy and traction at work. Outside of work, these skills were strongly in demand and were highly appreciated. It has not translated into a new job (unlike in the States and other places, that job doesn’t seem to exist here), but it allowed me to hone my public speaking skills and presence. 
 
 That has been good for both, mostly. It has also made both harder to put down.
 
 The thing I keep coming back to is a slide from my July talk. I was talking about AI in compliance, and the line was that the always-on machine doesn't only whisper at your colleagues. It whispers at you.
 
-[HOUFU: the "AI was watching me" idea in your own words. Your note: "I was not working with AI but that AI was watching me. Not in a corporeal sense, but the access of data and openly sharing of opinions turn AIs powerful processing powers on me."]
+![](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/image-1.png)
 
-Personality-wise, I think I'm fine with that. I've chosen to share my opinions in public for years. I don't know if everyone else would be, and I don't think they've all been asked.
+*My favourite slide of the year. It says "The always-on machine doesn't only whisper at your colleagues. It whispers at you."*
 
-## I don't know what this means for me
-
-There are big changes everywhere. Every week there's a new model, a new agent, a new prediction about what happens to lawyers.
-
-When I look at my own future, I don't see them happening.
-
-I said in January that I worried my job could be gone tomorrow. It wasn't. In July I wrote about a job I didn't get, and asked whether that would change soon. I hope so. It feels the same now as it did then. I spoke more, built more and wrote less, and I still can't see where it leads for me.
-
-I don't really know. That's the honest end of the year.
+In that part of the presentation, I was talking about  analytics and the power of insight rendered by a very capable machine can produce interesting conclusions about the work you have to do but also about yourself. I’ve longed wondered how far I can go and how much more I can pull out of AI. I’m still excited every day, a bit tired and fearful. Do you feel the same way too?
