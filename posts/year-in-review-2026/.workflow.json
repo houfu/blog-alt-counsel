@@ -6,8 +6,31 @@
     "draft_sha": "6547ac369043",
     "pitch_sha": "f93c49df5bc0"
   },
-  "audit_rounds": [],
-  "review_rounds": [],
+  "audit_rounds": [
+    {
+      "n": 1,
+      "at": "2026-12-15T14:27:50.811Z",
+      "draft_sha": "6547ac369043",
+      "words": 1546,
+      "agents": [
+        "audit-substance",
+        "audit-tone"
+      ]
+    }
+  ],
+  "review_rounds": [
+    {
+      "n": 1,
+      "at": "2026-12-15T14:28:02.078Z",
+      "draft_sha": "6547ac369043",
+      "words": 1546,
+      "agents": [
+        "lawyer-coder-reviewer",
+        "inhouse-lawyer-reviewer",
+        "legal-tech-blog-reviewer"
+      ]
+    }
+  ],
   "length_audit": null,
   "overrides": []
 }
