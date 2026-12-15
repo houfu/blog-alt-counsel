@@ -80,3 +80,11 @@ What his edits show (voice preferences for future drafts):
 - Dangling "both" fixed. The slide quote now appears once (caption shortened, alt text added). The duplicate "wild year" removed.
 - SCCE spelled out; the mentoring line clarified ("four this year, each spending a month building a project", to be checked by Houfu). Typos fixed; ?ref added; alt text added.
 - Emma Robinson LinkedIn card kept: his own public post; flagged once.
+
+## Review round 1 synthesis — 2026-12-15
+
+All three reviewers: **partly serves me**. Consensus: "collided" is told, not shown; the "whispers at you" slide is orphaned from "limits in my mind"; the cadence numbers are missing; there seem to be two second brains; cut the Legora line. KEEP lines: welfare budget → budget line, Frankenstein, "hated how I sounded", the games line, the close. The full findings are in the reviewer memory files.
+
+**Applied (Houfu: "apply the ones which are straightforward"):** cut the Legora/AI-glasses sentence; "would talk" → "talked"; moved the scorecard card into the collision section after "legitimacy and traction at work" (it had read as "the rest of the year"); replaced the "intriguing" opener with "I'm still surprised I kept this blog going at that pace for so long."; added the cadence ("From January to August, I published two or three posts every month. In September I published once. In October, not at all." Verified from repo frontmatter); "in my experience" on the frontier-model claim; "Blogs may not be as popular"; dropped "the foregoing" and "beyond my expectations". 1,564 words, lint clean. Pushed to the Ghost draft.
+
+**Left for Houfu to write on Ghost:** one lived collision moment; whether the work and blog second brains are the same thing; the answer to August's "Ask me in December" (the hour a day, and company); the talk count; what "fearful" is about and whether "I had more to give" is the whisper winning; whether to keep the "environment… prepared to accept" line knowingly. Optional (Wei Lin): the January Jamie Tso GitHub bookend, "I wrote this one by hand", the irony of building more infrastructure, and the stage as the place he admitted being wrong.

@@ -10,13 +10,11 @@ post_id: "6b1aa2aa49e3b8000118894b"
 
 It's been a wild year. If you asked me at the beginning of 2026 whether I would be presenting my internal building efforts at a global meeting of colleagues, I would have smirked. I obviously would like to talk about what I built, but would others be interested in it?
 
-This year turned out to be a moment for me. I would talk about my legal review agent, as well as my second brain. Like Dr Frankenstein, I've cobbled these components together from whatever functions I could find in my Microsoft environment. However, others were also doing things, like giving rave reviews of Legora or using AI glasses to do presentations.
+This year turned out to be a moment for me. I talked about my legal review agent, as well as my second brain. Like Dr Frankenstein, I've cobbled these components together from whatever functions I could find in my Microsoft environment.
 
 Another aspect of what has changed this year for me is also legitimacy. Back in 2022, when I first implemented a document generator in my company, it was funded from my *welfare* budget. It was treated as a perk, a harmless side project. Now it's an official component of legal's budget and supported by the IT department.
 
 These are just small vignettes. Here's the rest of the year.
-
-[Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=day-job-night-job-collided)
 
 ## I started speaking in public
 
@@ -44,7 +42,7 @@ A great opportunity came when I was offered a chance to be a maintainer of [LQ.A
 
 [I'm the Official Cat Herder of a Legal AI Project](https://www.alt-counsel.com/official-cat-herder/?ref=day-job-night-job-collided)
 
-The way I achieved this objective beyond my expectations can be seen from my GitHub contribution profile. My GitHub activity used to be almost all commits. These days, much of my LQ work is code review and pull requests, which means I'm growing as a maintainer and not just a coder.
+You can see the change in my GitHub contribution profile. My GitHub activity used to be almost all commits. These days, much of my LQ work is code review and pull requests, which means I'm growing as a maintainer and not just a coder.
 
 ![My GitHub contribution activity for 2026, showing code review and pull requests alongside commits](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/image-2.png)
 
@@ -52,17 +50,17 @@ Do I think that being able to run an open source project, reviewing code and enc
 
 ## I ran out of infrastructure
 
-Perhaps one of the most intriguing things this year is how I managed to maintain this blog at such intensity for such a long time.
+I'm still surprised I kept this blog going at that pace for so long.
 
 This blog runs on what I call a writing machine: this repository, an AI coding agent, and a set of rules that grew around them. About two-thirds of the commits to this blog in 2026 were co-written with Claude. There are reviewer personas that remember what I rejected last time. There are hooks that stop a post from going out with formatting that breaks Ghost. There are research agents that give every post factual backing. In August I rebuilt my voice guide from six months of my own edits, mostly cuts.
 
-It worked, until the year filled up.
+It worked, until the year filled up. From January to August, I published two or three posts every month. In September I published once. In October, not at all.
 
 The machine made writing faster. It didn't make me more available. Speaking takes preparation. Maintaining takes an hour a day, sometimes a lot more. The day job takes the day. Now that I expect to build almost every hour, sometimes I just lie in bed deep in the night, wondering about the computer games I don’t play anymore.
 
-I also didn’t expect advancement in frontier models would work against me here. As frontier models become more tuned to coding and performing agentic tasks, their ability to generate readable content seems to have suffered. The more I tuned the workflow, the more I hated how I sounded here.
+I also didn’t expect advancement in frontier models would work against me here. As frontier models become more tuned to coding and performing agentic tasks, in my experience their ability to generate readable content seems to have suffered. The more I tuned the workflow, the more I hated how I sounded here.
 
-It’s definitely a problem. Blogs aren’t as popular as they were several years ago, but they have long been the nexus of where my thinking gets fleshed out, and the platform for action. The article for my policy suggestions started here before being fanned out to LinkedIn. My thinking and work on open source started with an article here too. This place is valuable.
+It’s definitely a problem. Blogs may not be as popular as they were several years ago, but they have long been the nexus of where my thinking gets fleshed out, and the platform for action. The article for my policy suggestions started here before being fanned out to LinkedIn. My thinking and work on open source started with an article here too. This place is valuable.
 
 So I’ve been feeling vexed about how to solve this. For now, I have settled on building more infrastructure by setting up a second brain to collect more of my thoughts so I can create a pipeline for the blog. Perhaps more ambitiously, I decided that I could train a small model to write the way I sound. I don't know yet if it will work.
 
@@ -72,7 +70,11 @@ For most of my career, my day job and my night job lived in separate rooms. At w
 
 This year the wall came down.
 
-As you can see from the foregoing, my building gained a ton of legitimacy and traction at work. Outside of work, these skills were in demand and appreciated, and they let me hone my public speaking and presence.
+My building gained a ton of legitimacy and traction at work.
+
+[Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=day-job-night-job-collided)
+
+Outside of work, these skills were in demand and appreciated, and they let me hone my public speaking and presence.
 
 Bringing the two together has been good for both, mostly. It has also made both harder to put down.
 
