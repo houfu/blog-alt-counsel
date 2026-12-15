@@ -65,3 +65,18 @@ What his edits show (voice preferences for future drafts):
 - **Brought the personal small model into scope.** The pitch had it out of scope; he chose to include it.
 - **Dropped the "I don't really know" close.** It now ends on "I'm still excited every day, a bit tired and fearful. Do you feel the same way too?" To be confirmed at the pitch checkpoint.
 - Lesson: my scaffolding sentences were mostly cut or orphaned ("That has been good for both, mostly" now has no antecedent). Draft less connective tissue for personal posts.
+
+## Pitch checkpoint and fixes — 2026-12-15
+
+**Pitch amended, confirmed by Houfu.** The opening is now day-job legitimacy, not the October gap. The close is now "excited, tired and fearful", not "I don't know". The personal small model is in scope.
+- *Why the pitch was wrong:* the opening was chosen from data (the cadence drop), not from a moment he lived; I left it as a placeholder. The close took his first statement ("I don't really know") as the conclusion, but writing the section produced a sharper one. Pitch-time check that would have caught it: ask for the lived opening moment and the closing feeling *before* locking the beats (voice principle 8: the user leads on vulnerability), rather than leaving [HOUFU] placeholders in the pitch.
+- His closing idea, in his words (chat, 2026-12-15): AI "showed me that the limits of my capabilities were in my mind and that I had more to give. It's unclear in my mind whether the environment I'm in is prepared to accept what I am capable of, but I'm ok with that, as long as I know that I have tried my best and any failure is not for want of trying." Added to the close, lightly edited.
+
+**Fixes applied (Houfu agreed: tread carefully about other people and what his employer might read):**
+- Boss line depersonalised ("It was treated as a perk, a harmless side project").
+- New-job line removed ("that job doesn't seem to exist here").
+- "Not many others like me" / "very unique skill" changed to an invitation ("needs a partner, talk to me").
+- Unsupported "90% commits" claim replaced with his own before/after.
+- Dangling "both" fixed. The slide quote now appears once (caption shortened, alt text added). The duplicate "wild year" removed.
+- SCCE spelled out; the mentoring line clarified ("four this year, each spending a month building a project", to be checked by Houfu). Typos fixed; ?ref added; alt text added.
+- Emma Robinson LinkedIn card kept: his own public post; flagged once.

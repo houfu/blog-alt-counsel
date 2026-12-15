@@ -44,16 +44,16 @@ For the first half of 2026 I published close to a post a week, with a lot of hel
 
 ## Beats
 
-- **Opening (150w):** December; the scorecard closed the predictions, and this is the other half. The October gap as the fact; the payoff stated early. [HOUFU: the opening moment]
+- **Opening (150w):** ~~The October gap as the fact~~ → *amended 2026-12-15:* day-job vignettes: presenting his builds at a global meeting of colleagues; legitimacy (2022 document generator paid from a welfare budget, now an official legal budget line).
 - **Speaker (350w):** Feb fear ("will the human being be able to convey it?"); notes-free delivery confirmed in July; the stage became where he admitted being wrong (Aug, Dec). Callback: "the longest time I will spend writing about public speaking." [HOUFU: how speaking feels now]
 - **Open source (350w):** Jan GitHub comparison; May "not on each other's code"; Aug cat herder, an hour a day; answers August's "Ask me in December." [HOUFU: did company come?]
 - **Sustainability (400w):** the writing machine (about 68% of commits co-written; the voice guide rebuilt from his edits) and the cadence drop; the second brain as the November bet, not yet proven.
 - **Integration (400w):** day job and night job collide (only details already public); AI was watching me, in his words; fine for him, not sure for others. [HOUFU: the line in his own words]
-- **Close (150w):** the same uncertainty as January, said plainly once. No plans, no teaser.
+- **Close (150w):** ~~the same uncertainty as January~~ → *amended 2026-12-15:* what AI showed him (the limits were in his mind; he had more to give); unsure his environment will accept it, OK as long as he tried; "excited every day, a bit tired and fearful. Do you feel the same way too?" No teaser.
 
 ## Out of scope
 
 - The predictions scorecard (published) and any 2027 plans (separate post).
-- Training a personal LLM; the peer comparison ("ahead of peers").
+- The peer comparison ("ahead of peers"). (*Amended 2026-12-15:* the personal small model is now IN, as one line in the infrastructure section, ending "I don't know yet if it will work.")
 - Technical walkthroughs of the writing machine, the second brain, Marshall or Zeeker.
 - Day-job details not already public; job-search detail beyond what he has already published.

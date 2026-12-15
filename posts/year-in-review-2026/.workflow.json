@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "pitch_checkpoint": {
+    "at": "2026-12-15T14:27:30.547Z",
+    "verdict": "Draft vs pitch: opening, close and personal-model scope diverged; Houfu confirmed the pitch was wrong, pitch amended 2026-12-15",
+    "draft_sha": "6547ac369043",
+    "pitch_sha": "f93c49df5bc0"
+  },
+  "audit_rounds": [],
+  "review_rounds": [],
+  "length_audit": null,
+  "overrides": []
+}
