@@ -88,3 +88,19 @@ All three reviewers: **partly serves me**. Consensus: "collided" is told, not sh
 **Applied (Houfu: "apply the ones which are straightforward"):** cut the Legora/AI-glasses sentence; "would talk" → "talked"; moved the scorecard card into the collision section after "legitimacy and traction at work" (it had read as "the rest of the year"); replaced the "intriguing" opener with "I'm still surprised I kept this blog going at that pace for so long."; added the cadence ("From January to August, I published two or three posts every month. In September I published once. In October, not at all." Verified from repo frontmatter); "in my experience" on the frontier-model claim; "Blogs may not be as popular"; dropped "the foregoing" and "beyond my expectations". 1,564 words, lint clean. Pushed to the Ghost draft.
 
 **Left for Houfu to write on Ghost:** one lived collision moment; whether the work and blog second brains are the same thing; the answer to August's "Ask me in December" (the hour a day, and company); the talk count; what "fearful" is about and whether "I had more to give" is the whisper winning; whether to keep the "environment… prepared to accept" line knowingly. Optional (Wei Lin): the January Jamie Tso GitHub bookend, "I wrote this one by hand", the irony of building more infrastructure, and the stage as the place he admitted being wrong.
+
+## Scheduled and final sync — 2026-12-16
+
+Houfu scheduled the post for **2026-12-17 01:18 UTC (09:18 SGT)**, slug `day-job-night-job-collided`. He chose excerpt option 2 ("In 2026 I spoke on stage…"), not the specifics-first option I recommended. Ghost content and metadata are synced back to the repo once (status: scheduled). This is the single final sync.
+
+**His final Ghost edits (voice preferences for future posts):**
+- Answered the "two second brains" question in four words: "my second brain *at work*".
+- Gave the talk count as "no less than 3 times… in a public space" (lower than my six; he counts only public stages).
+- Answered the LQ.AI question with a failure, not a number: he couldn't use LQ.AI at work because it "wasn't ready to endure day to day work", and he "felt quite despondent", but "still had fun". He did not answer August's hour-a-day question directly.
+- Wrote the collision himself: night-job skills let him "whip out something during the day"; open-source management made project management at work easier. "That's a shade of the new lawyer, I believe."
+- Replaced the "environment… prepared to accept" line (the employer risk) with a comparison to other jurisdictions: "or I am just in a place where these things are less important." Same feeling, less pointed at his employer.
+- Cut my leftover "Bringing the two together has been good for both" scaffolding entirely.
+- Declined to set up "fearful", and left the whisper/"more to give" tension unaddressed: his call, no more finessing.
+- Turned "co-existing" from italic to bold.
+
+**Process failure (mine):** my publish-lexical push on 2026-12-15 silently DROPPED the Emma Robinson LinkedIn bookmark line (its title contains "|", likely swallowed as a table row); the converter's dry-run output has no trace of it. My push also converted his inline link to the open-source post into a mid-sentence bookmark card, which left a stray "." (he fixed it by hand). Lesson: diff the Ghost content after every push, and fix the converter on a separate infra branch. The internal link he restored lost its `?ref=` (lint warning, harmless).

@@ -1,16 +1,27 @@
 ---
-title: "The Year My Day Job and Night Job Collided"
-slug: "day-job-night-job-collided"
-tags: ["AI", "LegalTech", "OpenSource", "WorkLifeBalance"]
-status: draft
+title: The Year My Day Job and Night Job Collided
+slug: day-job-night-job-collided
+tags:
+  - AI
+  - LegalTech
+  - OpenSource
+  - WorkLifeBalance
+status: scheduled
 featured: false
-github_folder: "year-in-review-2026"
-post_id: "6b1aa2aa49e3b8000118894b"
+github_folder: year-in-review-2026
+post_id: 6b1aa2aa49e3b8000118894b
+published_at: '2026-12-17T01:18:00.000Z'
+feature_image: >-
+  https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/YF_tf2.png
+custom_excerpt: >-
+  In 2026 I spoke on stage, maintained an open source project, and kept this
+  blog going until the year filled up. A look back at the first year my day job
+  and night job collided, and what AI showed me about my own limits.
 ---
 
 It's been a wild year. If you asked me at the beginning of 2026 whether I would be presenting my internal building efforts at a global meeting of colleagues, I would have smirked. I obviously would like to talk about what I built, but would others be interested in it?
 
-This year turned out to be a moment for me. I talked about my legal review agent, as well as my second brain. Like Dr Frankenstein, I've cobbled these components together from whatever functions I could find in my Microsoft environment.
+The answer exceeded my expectations. I talked about my legal review agent, as well as my second brain at work. Like Dr Frankenstein, I've cobbled these components together from whatever functions I could find in my Microsoft environment.
 
 Another aspect of what has changed this year for me is also legitimacy. Back in 2022, when I first implemented a document generator in my company, it was funded from my *welfare* budget. It was treated as a perk, a harmless side project. Now it's an official component of legal's budget and supported by the IT department.
 
@@ -20,13 +31,11 @@ These are just small vignettes. Here's the rest of the year.
 
 I did have a goal to do some public speaking in 2026. Maybe I would apply for some speaking slots and look out for opportunities. To be honest, I didn't expect it to happen so early, or so often.
 
-The obvious stat is that I took the stage more than a couple of times, seemingly out of obscurity and talking about AI, and about lawyers building with AI. My favourite talk was the one I gave to compliance professionals at the Society of Corporate Compliance and Ethics (SCCE) conference in Singapore. I also got to test an opportunity to use AI to map out and execute [over 200 slides for a one-hour talk](https://houfu.github.io/what-ai-demands/) complete with handouts and research.
+I took the stage in a public space no less than 3 times this year, seemingly out of obscurity and talking about AI, and about lawyers building with AI. My favourite talk was the one I gave to compliance professionals at the Society of Corporate Compliance and Ethics (SCCE) conference in Singapore. Here, I got an opportunity to use AI to map out and execute [over 200 slides for a one-hour talk](https://houfu.github.io/what-ai-demands/) complete with handouts and research.
 
-A familiar theme I wandered around was the lawyer *co-existing* with AI. I wrote the material on how lawyers were giving up applying their expertise to happily agreeing with their AI chatbot as well as suffering burnout due to the successful use of AI. I wrote that material in February and March this year — I was secretly glad it was still relevant in July!
+A familiar theme I wandered around was the lawyer **co-existing** with AI. I wrote the material on how lawyers were giving up applying their expertise to happily agreeing with their AI chatbot as well as suffering burnout due to the successful use of AI. I wrote that material in February and March this year — I was secretly glad it was still relevant in July!
 
 Besides the stage, I was also involved in one to one mentoring with senior lawyers from around the world both in law firms and in house departments. I took on four this year, each spending a month building a project. It’s great to be around and feel inspired by other lawyers who are just starting to build their own things.
-
-[“I hope you will be the one sharing screen from now on!” I sent that to Emma Robinson after one of our early check-ins at the LegalQuants AI Residency. By the end of Cohort 4, she was showing me… | Hou Fu Ang](https://lnkd.in/p/gQV7GDAU)
 
 Honestly when I started public speaking, I thought I would struggle at it, but it seems to be more natural than I expected.
 
@@ -36,7 +45,7 @@ I really wonder if I’d be able to find new opportunities to speak in 2027. I s
 
 ## I became a maintainer
 
-Another goal I wanted to accomplish this year was to be an open source maintainer. Specifically I wanted to do a project where I maintained someone else’s  code. This was part of my objective of [writing a post about legal open source like MikeOSS and others](https://www.alt-counsel.com/lawyers-not-on-each-others-code/?ref=day-job-night-job-collided). I knew even from the research that such opportunities will be rare.
+Another goal I wanted to accomplish this year was to be an open source maintainer. Specifically I wanted to do a project where I maintained someone else’s  code. This was part of my objective of writing [a post about legal open source like MikeOSS and others](https://www.alt-counsel.com/lawyers-not-on-each-others-code/). I knew even from the research that such opportunities will be rare.
 
 A great opportunity came when I was offered a chance to be a maintainer of [LQ.AI](https://legalquants.github.io/lq-ai/). I had benefited a lot from the LQ community so I was very grateful to give back. However, selfishly, this project provided a platform for me to work on advanced CI and open source project management, as well as cool stuff like writing my own harness and UI. It ain’t MikeOSS, but I’m proud to say we’ve been able to tap on the expertise and energy of many LQ members in making LQ.AI.
 
@@ -45,6 +54,8 @@ A great opportunity came when I was offered a chance to be a maintainer of [LQ.A
 You can see the change in my GitHub contribution profile. My GitHub activity used to be almost all commits. These days, much of my LQ work is code review and pull requests, which means I'm growing as a maintainer and not just a coder.
 
 ![My GitHub contribution activity for 2026, showing code review and pull requests alongside commits](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/image-2.png)
+
+While there have been several wins for me on this front, I haven’t been able to implement LQ.AI for myself at work. Open source projects have limits, and unfortunately the stage of its development right now meant that it wasn’t ready to endure day to day work. I felt quite despondent that it didn't work out that way but that doesn’t mean the software can’t make someone happy. I still had fun working with people all over the world to develop what is a pretty impressive piece of software.
 
 Do I think that being able to run an open source project, reviewing code and encouraging contributors is an important skill today? I think it is, even if I won’t put it on my CV just yet. There are still a lot of meaty challenges in LQ.AI for me to sink my teeth in, but if anybody in the legal fraternity in Singapore wants to do an open source project and needs a partner, talk to me.
 
@@ -70,13 +81,11 @@ For most of my career, my day job and my night job lived in separate rooms. At w
 
 This year the wall came down.
 
-My building gained a ton of legitimacy and traction at work.
+My building gained a ton of legitimacy and traction at work. I was more than ready with all the knowledge and skills I already acquired during my night job to whip out something during the day. Open source management also made other project management much easier. I was able to be confident enough to plan projects and work with owners to implement them. That’s a shade of the new lawyer, I believe.
 
 [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=day-job-night-job-collided)
 
 Outside of work, these skills were in demand and appreciated, and they let me hone my public speaking and presence.
-
-Bringing the two together has been good for both, mostly. It has also made both harder to put down.
 
 The thing I keep coming back to is a slide from my July talk. I was talking about AI in compliance, and the line was that the always-on machine doesn't only whisper at your colleagues. It whispers at you.
 
@@ -86,6 +95,6 @@ The thing I keep coming back to is a slide from my July talk. I was talking abou
 
 In that part of the presentation, I was talking about analytics. A very capable machine can draw interesting conclusions about the work you have to do, but also about you. I’ve long wondered how far I can go and how much more I can pull out of AI. What it showed me was that the limits of my capabilities were in my mind, and that I had more to give.
 
-It’s unclear to me whether the environment I’m in is prepared to accept what I’m capable of. I’m OK with that, as long as I know I’ve tried my best, and any failure is not for want of trying.
+When I look at how people in other jurisdictions are doing, I wonder whether I have truly explored everything that is possible with AI, or I am just in a place where these things are less important. I’m OK with that, as long as I know I’ve tried my best, and any failure is not for want of trying.
 
 I’m still excited every day, a bit tired and fearful. Do you feel the same way too?
