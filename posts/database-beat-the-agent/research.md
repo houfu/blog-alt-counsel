@@ -77,3 +77,10 @@ Read in full on GitHub, 24 December 2026: `skills/core/regulatory` in LegalQuant
 | 2 (eLitigation), 4 (courts) | **Not in the skill.** Added by Claude; it excludes case law |
 
 The short prompt has not been tested on any agent.
+
+## Raymond Sun, techieray training lab
+
+- Post: https://lnkd.in/p/gJFUrBZx (LinkedIn, about November 2026; read from Houfu's screenshot). The Global South line is what he has "learnt from experience", not a test result.
+- Repository read on GitHub, commit `d20a803` (23 November 2026): 50 tasks, 29 jurisdictions, 5 traps. Agents had web tools only.
+- Run on 22 November 2026: Fable 5.2 in Claude Code 40 of 50, 0 of 5 traps; GPT 6.2 Astra in Codex 37 of 50, 2 of 5 traps. One run each at default effort. The README says the difference is not significant (p = 0.51), so don't rank the two.
+- **The results do not show a regional gap.** Counted from his `scored.jsonl`, leaving out the traps: Africa 7/7 and 6/7, Europe 7/7 and 5/7, North America 7/7 and 7/7, Asia-Pacific 5/7 and 6/7. The samples are tiny.

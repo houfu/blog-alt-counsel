@@ -63,9 +63,13 @@ The best example I know is the regulatory skill in LegalQuants' open source plug
 
 I used it to check the status of the Workplace Fairness Act, Singapore's anti-discrimination law for employment. What I liked was that it kept finding and sourcing apart. Sourcing is reserved for official materials, which for legislation here means Singapore Statutes Online. Everything else it turned up was still there as something found. That helped me see what I could rely on, without being too quick to exclude the other materials.
 
-That matters more for a place like Singapore. Raymond Sun, who runs the Global AI Regulation Tracker, found that agents have difficulty looking for law outside the countries that usually get the attention. [HOUFU: link to where Raymond said this, and check I've put it fairly.] If the law is hard to find, an agent that throws things out early will miss it. It has to be greedy and discerning at the same time.
+Raymond Sun, who runs the Global AI Regulation Tracker, [says from experience](https://lnkd.in/p/gJFUrBZx) that it's easy for AI to curate news, but "not so easy to retrieve the correct primary source from the news, especially non-English sources in the Global South". He published a test of exactly that. The agent gets a short news alert and has to find the official document behind it, using only the web. Fable 5.2 solved 40 of the 50 tasks, and GPT 6.2 Astra solved 37.
 
-The skill comes with scripts that check every quote. If you just want the idea, here is a short version to paste into your own agent. The lines on cases are my addition, because the skill is about legislation:
+[techieray training lab](https://github.com/techie-ray/techieray_training_lab)
+
+Five of the tasks were traps about things that never happened. Fable caught none of them, and Astra caught two. So the agent has to be greedy, or it will miss law that is hard to find. It also has to be discerning, or it will hand you a source for a law that doesn't exist.
+
+Here is a short version of the skill to paste into your own agent. The lines on cases are my addition, because the skill is about legislation:
 
 ```text
 Research this question under Singapore law: [question]
@@ -73,10 +77,10 @@ Research this question under Singapore law: [question]
 1. Search widely to find what applies, including law firm articles,
    news and commentary. Keep a list of everything that may be
    relevant, even if it isn't official.
-2. Then open the official source for each one. For legislation, use Singapore
-   Statutes Online (sso.agc.gov.sg). For judgments, use eLitigation
-   (elitigation.sg). Quote only from those pages, never from a search
-   result, an article or memory.
+2. Then open the official source for each one. For legislation, use
+   Singapore Statutes Online (sso.agc.gov.sg). For judgments, use
+   eLitigation (elitigation.sg). Quote only from those pages, never
+   from a search result, an article or memory.
 3. For legislation, give the version date shown on the page. Check
    that the provision was in force on [date].
 4. For cases, name the court. Prefer the Court of Appeal over lower
@@ -84,7 +88,8 @@ Research this question under Singapore law: [question]
 5. Keep law and regulators' guidelines apart. Guidelines are not law.
 6. If you can't open an official source, mark that item "found, not
    confirmed". Don't quote someone else's copy instead.
-7. If you find nothing, tell me where you looked.
+7. If you find no official source, tell me where you looked. The
+   law may not exist, or may not have been passed.
 8. Give the answer first. End with links to every source, official
    ones listed separately.
 ```
@@ -103,6 +108,6 @@ To be fair, they did try to build up their citator functions. Whether a case is 
 
 So I think there's a stronger case now for LawNet to open itself to agents. It's a bit ridiculous to say so, because it is nowhere near that. There is a pilot API, but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. It's certainly not for your own agent.
 
-In November I said there was an obvious eval sitting in Zeeker: can an agent find the right sources of Singapore law? I still haven't written it. Now I'd want it to compare three agents: one with plain web search, one with the instructions above, and one with a true legal database. I'd mark finding and sourcing separately: did it turn up everything relevant, and did it rely only on what was official? I can try the first two. For the third, I'd need LawNet to let my agent in.
+In November I said there was an obvious eval sitting in Zeeker: can an agent find the right sources of Singapore law? I still haven't written it. Now I'd want it to compare three agents: one with plain web search, one with the instructions above, and one with a true legal database. Raymond's test is a good model, traps included. I'd mark finding and sourcing separately. I can try the first two. For the third, I'd need LawNet to let my agent in.
 
 For solo counsels and small teams, the second one is free to try today. I'd like to know how it goes for you.

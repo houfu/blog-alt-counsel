@@ -103,3 +103,10 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - "Raymund" is written as Raymond Sun, of the Global AI Regulation Tracker and LegalQuants. The finding was not located in a public search. One [HOUFU] marker asks for the link. Do not publish the claim without it.
 - "Greedy yet discerning" now shapes prompt rules 1 and 6, and the eval marks finding and sourcing separately. The eval wording is Claude's reading of his remark on question 3.
 - Added by Claude: "Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that."
+
+## 2026-12-24 (second session, continued): Raymond Sun's source
+
+- Houfu supplied the LinkedIn post, so the last [HOUFU] marker is closed. Raymond Sun confirmed.
+- His point is quoted as experience, not as a finding, because his published results show no regional gap (see research.md). "That matters more for a place like Singapore" was cut: his point is about non-English sources.
+- His traps shaped prompt rule 7 and the eval paragraph.
+- Still open: the Workplace Fairness Act assumption, what the skill told him about it, the "good law" line, pitch approval.
