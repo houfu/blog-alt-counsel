@@ -31,3 +31,33 @@ Read in full on the live page, appendices included, on 24 December 2026. An olde
 
 - IMDA and Scale, SG-LegalClarify: 19 models; average 53.8% of mandatory criteria without web search, 63.0% with. Page read 24 December 2026.
 - Zeeker, live on 24 December 2026: 11,110 judgments; Hansard index listed; no legislation among its six databases.
+
+## Legal database against web access (searched 24 December 2026)
+
+**Question (Houfu):** is there an independent study showing that an agent connected to Westlaw or Lexis outperforms web access?
+
+**Answer:** none found. Read through search results only: arxiv.org, huggingface.co, imda.gov.sg and vals.ai are blocked in this session. **Open each primary source before citing it.**
+
+### What the two studies in the draft compare
+
+| Study | Compares | Does not compare |
+|---|---|---|
+| Swiss (Niklaus and Hertner) | No server, court decisions server, OpenCaseLaw (`configs/study.yaml`, read on GitHub) | No web search condition |
+| SG-LegalClarify (IMDA and Scale, arXiv 2611.19643) | Closed-book 53.8%, web search 63.0% (average, mandatory criteria) | No legal database condition. The paper says providers' search tools differed. |
+
+### Closest evidence
+
+| Source | Finding | Independent? | Limit |
+|---|---|---|---|
+| Vals legal research report, Oct 2025, https://www.vals.ai/industry-reports/vlair-10-14-25 | 200 US questions. Accuracy: ChatGPT with web search 80%, legal tools 79-81%. Authoritativeness: 70% against 76% average | Yes | Alexi, Counsel Stack, Midpage. Market leaders absent. Whole products compared, not databases. |
+| "Asking For An Old Friend", ICAIL 2026, https://arxiv.org/abs/2605.23497 | Retrieval from a curated law corpus beat web search; web search favoured recent versions of the law | Yes, academic | German statutes, built to test changes over time. Researchers' own corpus. Figures vary by task: check the tables. |
+| OpenAI, Astra for Law, Sept 2026, https://openai.com/index/astra-for-law/ | Own legal index 54.0%, web search only 38.7%, 200 private Vals questions | No, vendor | US only. The product is also tuned for law, so not only the index differs. No Westlaw or Lexis content reported. |
+| LaborBench, 2026, https://arxiv.org/abs/2603.03300 | Westlaw AI 58%, Lexis+ AI 64%, basic retrieval 70%, authors' tool 83% (first three from secondary summaries) | Partly: authors' own tool | Statutory surveys. No web search arm found. |
+| CaseFacts, ACL 2026, https://arxiv.org/abs/2601.17230 | GPT-4o with web search did worse than without | Yes, academic | Checking claims against US Supreme Court cases |
+| Stanford, 2024, https://arxiv.org/abs/2405.20362 | Hallucinations: Lexis+ AI about 17%, Westlaw about 33%, GPT-4 about 43% | Yes | GPT-4 had no web search. Old products. |
+
+### LawNet partner API
+
+- Announced September 2026 as a pilot. "Selected" legal technology platforms can bring in LawNet **judgment** content, for users with active LawNet subscriptions. https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/
+- No published selection criteria, general release date, MCP server or route for a subscriber's own agent found.
+- The LegalOn partnership is separate: clause bank, precedents and guides, not judgments.

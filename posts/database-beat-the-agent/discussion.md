@@ -48,3 +48,24 @@
 
 - Fill or cut the two prompts. Re-check the study and the Zeeker count.
 - Decide on a members-only break, a feature image and the title.
+
+## 2026-12-24 (second session): his reaction, and a gap in the argument
+
+Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not been changed.
+
+### Houfu's words (use these; do not smooth)
+
+- On why the study supports his work: "web access has shown to make huge improvements in agent's work. This is in that Swiss Study and then in SGLawVerify (check the actual name of the IMDA study)". The name is **SG-LegalClarify**.
+- "The interesting question is whether it makes sense to connect to a true legal database. These cases don't really show that."
+- On LawNet: "I actually think this provides a stronger case for LawNet to open itself to agents (I can see that they have a limited trial?) but it's a bit ridiculous because they are nowhere near that and not certainly for your agents"
+
+### Correction to carry into the draft
+
+- The Swiss study did not test web access. It tested legal databases against nothing. SG-LegalClarify tested web search against nothing. Neither tests a legal database against the web, so his question stands. No independent Westlaw or Lexis comparison was found (see research.md).
+
+### Open, for Houfu
+
+- Whether his question becomes the turn of the post. That amends the pitch, which is still not approved.
+- The LawNet section: from "gets a point back" to the case for opening to agents.
+- The Marshall example, and the confirm-or-cut list above.
+- Accuracy fixes found: Zeeker's judgment text is searchable but not distributed; "Zeeker is free" was "free for now" in May.
