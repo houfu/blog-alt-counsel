@@ -100,7 +100,7 @@ You may see "found, not confirmed" quite often. Singapore Statutes Online tries 
 
 [The site's terms](https://sso.agc.gov.sg/Terms-of-Use) limit automated extraction to between 3am and 7am. They also say it is an unofficial version, and that the authoritative text is in the Gazette. So if your agent is refused, open the page yourself.
 
-This affects how I see the question. An agent can do without a commercial database only if the official sources let it in.
+So an agent can do without a commercial database only if the official sources let it in, and that isn't a given. A lot of official sources try to block agents, and some are not even aware of them, or don't care. I think that will change, although not necessarily for the better.
 
 Zeeker, which is free for now, helps with finding judgments. It indexes over 11,000 judgments, so an agent can search their full text and follow the link to the official copy. It doesn't have the statutes.
 

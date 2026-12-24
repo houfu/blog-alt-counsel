@@ -141,3 +141,5 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - "Tries to keep agents out" rests on his knowledge and the reported 403s, not on the 404 in this run.
 - The prompt now tells the agent not to work around a refusal.
 - Raymond Sun's quote was cut for length; his post is still linked.
+
+- On "An agent can do without a commercial database only if the official sources let it in", Houfu: "i think that is halfway there. a lot of official sources try to block and some are not even aware or care. i think that will change. (although not necessarily for the better i think)". Used almost verbatim. He hasn't said what "not for the better" would look like: ask, don't fill in.
