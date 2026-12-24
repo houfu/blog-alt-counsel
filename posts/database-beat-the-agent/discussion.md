@@ -147,3 +147,6 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
   - "Some will do so" is read as "some will let agents in": confirm.
   - Statutes Online is now credited for its terms; "just as there is for Statutes Online" was cut from the LawNet section.
   - The post says "soon" for Zeeker's statutes database. **At publishing, check whether it is live**, and whether the interest declared near the top should mention it.
+- Houfu confirmed: the MOM reply is dated 2026 (now used in the post); "do so" means let agents in.
+- **Publish now**, not after the statutes database: "my blog is not a development news log for zeeker". The "soon" line is cut. Applies to later posts too.
+- Backlink added: the November predictions post, beside the eval.
