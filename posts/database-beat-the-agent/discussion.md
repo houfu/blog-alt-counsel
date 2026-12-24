@@ -23,7 +23,6 @@
 ### Suggested by Claude, not his stated view: confirm or cut
 
 - "I don't think June was wrong": the argument that Harvey's benchmark fixes the reading, so only the harness could move.
-- "The bookcase gets a point back": the whole section.
 - Zeeker looks more like the court decisions server than like OpenCaseLaw.
 - "This study is a decent template for one."
 - The three questions under "Ask what it reads".
@@ -33,9 +32,12 @@
 
 1. His reaction on reading the study. Looked in: his saved note, LinkedIn posts, earlier posts.
 2. A real case of Marshall coming up short for want of a source. Looked in: LinkedIn posts, `2026-scorecard`, his SMU talk.
-3. Whether he agrees with the bookcase section.
+
+### User decisions
+
+- 2026-12-24: keep the section "The bookcase gets a point back" ("Keep it"). Suggested by Claude, accepted by Houfu; its prompt is removed from the draft.
 
 ### Before publishing
 
-- Fill or cut the three prompts. Re-check the study and the Zeeker count.
+- Fill or cut the two prompts. Re-check the study and the Zeeker count.
 - Decide on a members-only break, a feature image and the title.

@@ -78,8 +78,6 @@ In September I worried that LawNet was becoming a bigger bookcase: more content,
 
 If reading matters this much, the bookcase deserves more credit than I gave it. LawNet has the judgments, the legislation and the books in one place, which is closer to OpenCaseLaw than Zeeker is. The difference is that the agents in the study could open theirs. LawNet has a pilot API for selected legal tech platforms, and I don't have access to it.
 
-[HOUFU: this section is my suggestion, not something you've said. Keep it only if you agree that the study cuts against your September post.]
-
 ## Some reasons to go slowly
 
 Jonas Hertner, one of the two authors, develops and runs OpenCaseLaw. They disclose it. I should do the same: I run a legal database, so this is a convenient result for me.
