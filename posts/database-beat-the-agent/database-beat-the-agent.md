@@ -63,11 +63,11 @@ I asked it when Singapore's anti-discrimination law for employment takes effect.
 
 What I like is that it separates finding from sourcing. Sourcing is reserved for official materials. Everything else is still there as something found, so I'm not too quick to exclude it.
 
-Raymond Sun, a fellow LegalQuants member who runs the Global AI Regulation Tracker, [published a test](https://lnkd.in/p/gJFUrBZx) of the same skill. The agent gets a short news alert and has to find the official document behind it, using only the web.
+Raymond Sun, a fellow LegalQuants member who runs the Global AI Regulation Tracker, [published a test](https://lnkd.in/p/gJFUrBZx) that shows how hard this is. The agent gets a short news alert and has to find the official document behind it, using only the web.
 
 [techieray training lab](https://github.com/techie-ray/techieray_training_lab)
 
-Fable 5.2 solved 40 of the 50 tasks, and GPT 6.2 Astra 37. That was one run each, too close to rank them. Five of the tasks were traps about things that never happened, and one model caught none of them, the other two. So an agent has to be greedy yet discerning at the same time.
+Fable 5.2 solved 40 of the 50 tasks, and GPT 6.2 Astra 37. That was one run each, too close to rank them. Five of the tasks were traps about things that never happened, and one model caught none of them while the other caught two. So an agent has to be greedy yet discerning at the same time.
 
 Here is a short version of the skill to paste into your own agent. The lines on cases are my addition, because the skill is about legislation. My run above used the full skill, and I haven't tested this version yet:
 
