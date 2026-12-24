@@ -89,3 +89,17 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - Open Vals, the German statutes paper, OpenAI's page and SAL's release: their figures come from search results only.
 - Test the prompt on at least one agent.
 - Does the title still fit? The post now says the database's win over the web is unproven.
+
+## 2026-12-24 (second session, continued): his answers
+
+- **Title:** he asked for a change. Now "Does Your Agent Need a Legal Database?" (Claude's suggestion). Slug and `ref` values changed to match; the folder keeps its name.
+- **The skill:** "I have used the skill myself to check the employment law status of the Anti-Discrimination Act in Singapore. It distinguished between sourcing and finding, in that sourcing is reserved only for official materials. this helps me to distinguish between what i have found and yet not necessarily exclude too quickly other materials that are available."
+- **Raymond Sun:** "In the datasets space, Raymund Sun found that agents have difficulty looking for law in non traditional countries. so this is important to be greedy yet discerning at the same time. (This might have some bearing on question 3."
+- **His view:** "agents can get to the right answer without commercial legal databases. it's important for such databases to prove value by not being just there, which is something i didn;t like lawnet to be about. (to be fair, they did try to up their citatorish functions)"
+
+### How these were handled
+
+- "Anti-Discrimination Act" is written as the Workplace Fairness Act. Assumed: confirm.
+- "Raymund" is written as Raymond Sun, of the Global AI Regulation Tracker and LegalQuants. The finding was not located in a public search. One [HOUFU] marker asks for the link. Do not publish the claim without it.
+- "Greedy yet discerning" now shapes prompt rules 1 and 6, and the eval marks finding and sourcing separately. The eval wording is Claude's reading of his remark on question 3.
+- Added by Claude: "Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that."

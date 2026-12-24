@@ -1,6 +1,6 @@
 ---
-title: 'The Database Beat the Agent'
-slug: the-database-beat-the-agent
+title: 'Does Your Agent Need a Legal Database?'
+slug: does-your-agent-need-a-legal-database
 tags:
   - AI
   - LegalTech
@@ -11,17 +11,17 @@ featured: false
 github_folder: database-beat-the-agent
 custom_excerpt: >-
   Agents do much better at legal questions when they can look things up. Whether
-  they need a real legal database or just good instructions for searching the web
-  is a question I couldn't find an answer to.
+  they need a commercial legal database, or just good instructions for searching
+  the web, is a question nobody seems to have tested.
 ---
 
 I've spent a lot of this year arguing about harnesses. In June I ran over 2,200 legal benchmark tasks through two of them with the same model, and my own stack finished ten points behind the default one.
 
-[My Agent Did the Legal Work. The Benchmark Gave It Zero.](https://www.alt-counsel.com/my-agent-did-the-legal-work-the-benchmark-gave-it-zero/?ref=the-database-beat-the-agent)
+[My Agent Did the Legal Work. The Benchmark Gave It Zero.](https://www.alt-counsel.com/my-agent-did-the-legal-work-the-benchmark-gave-it-zero/?ref=does-your-agent-need-a-legal-database)
 
 This month a Swiss study pointed me at something else: what the agent gets to read. I saved the link with a one-line note: "This may support my work with zeeker", my collection of Singapore legal data.
 
-I thought so because letting an agent look things up has been shown to make a huge improvement to its work. The Swiss study shows it with legal databases, and a Singapore study shows it with web search. But the interesting question is whether it makes sense to connect an agent to a true legal database when it can already search the web. These studies don't really show that. Until someone does, I'd start by telling the agent which sources are official, and by asking LawNet to let agents in.
+I thought so because letting an agent look things up has been shown to make a huge improvement to its work. The Swiss study shows it with legal databases, and a Singapore study shows it with web search. But the interesting question is whether it makes sense to connect an agent to a true legal database when it can already search the web. These studies don't really show that. I think agents can get to the right answer without a commercial legal database, if you tell them how to treat what they find. It's for databases like LawNet to prove their value.
 
 ## Looking things up works
 
@@ -51,7 +51,7 @@ I went looking for an independent study showing that an agent connected to Westl
 - **[A study of German statutes](https://arxiv.org/abs/2605.23497) (2026):** searching a curated collection of the law beat searching the web. The web agent leaned towards newer versions of the law, even when the question turned on an older one.
 - **[OpenAI's Astra for Law](https://openai.com/index/astra-for-law/) (2026):** 54.0% with its own legal index, against 38.7% with web search only. That's OpenAI testing its own product.
 
-The web can get an agent to the right answer. Where it seems to fall short is on whether the source is authoritative, and whether it is the right version. Those are things a lawyer would tell a trainee to check, so I'd tell the agent too.
+So I think agents can get to the right answer without a commercial legal database. Where these studies show the web falling short is on whether the source is authoritative, and whether it is the right version. You can tell an agent to check both.
 
 ## Tell the agent what the web is for
 
@@ -61,18 +61,19 @@ The best example I know is the regulatory skill in LegalQuants' open source plug
 
 [The regulatory skill, LegalQuants](https://github.com/LegalQuants/lq-plugin-oss/tree/main/skills/core/regulatory)
 
-So law firm notes and search results are for finding the law, and never for quoting it. The skill makes the agent prove which version it is reading. It also knows Singapore: it goes to Singapore Statutes Online, and treats MAS and PDPC guidelines as influential but not law.
+I used it to check the status of the Workplace Fairness Act, Singapore's anti-discrimination law for employment. What I liked was that it kept finding and sourcing apart. Sourcing is reserved for official materials, which for legislation here means Singapore Statutes Online. Everything else it turned up was still there as something found. That helped me see what I could rely on, without being too quick to exclude the other materials.
 
-[HOUFU: one or two lines on using this skill yourself. What did you ask it, and what did it do that a plain web search didn't?]
+That matters more for a place like Singapore. Raymond Sun, who runs the Global AI Regulation Tracker, found that agents have difficulty looking for law outside the countries that usually get the attention. [HOUFU: link to where Raymond said this, and check I've put it fairly.] If the law is hard to find, an agent that throws things out early will miss it. It has to be greedy and discerning at the same time.
 
 The skill comes with scripts that check every quote. If you just want the idea, here is a short version to paste into your own agent. The lines on cases are my addition, because the skill is about legislation:
 
 ```text
 Research this question under Singapore law: [question]
 
-1. Search widely to find what applies. Law firm articles, news and
-   commentary are fine for this step only.
-2. Then open the official source. For legislation, use Singapore
+1. Search widely to find what applies, including law firm articles,
+   news and commentary. Keep a list of everything that may be
+   relevant, even if it isn't official.
+2. Then open the official source for each one. For legislation, use Singapore
    Statutes Online (sso.agc.gov.sg). For judgments, use eLitigation
    (elitigation.sg). Quote only from those pages, never from a search
    result, an article or memory.
@@ -81,8 +82,8 @@ Research this question under Singapore law: [question]
 4. For cases, name the court. Prefer the Court of Appeal over lower
    courts, and look for later cases that disagree.
 5. Keep law and regulators' guidelines apart. Guidelines are not law.
-6. If you can't open an official source, say so and stop there. Don't
-   use someone else's copy.
+6. If you can't open an official source, mark that item "found, not
+   confirmed". Don't quote someone else's copy instead.
 7. If you find nothing, tell me where you looked.
 8. Give the answer first. End with links to every source, official
    ones listed separately.
@@ -90,16 +91,18 @@ Research this question under Singapore law: [question]
 
 Rule 6 matters more than it looks. The skill's notes say Statutes Online refuses some automated requests, and there are many law firm copies of any Act, "all of which look fine".
 
-## The best case for LawNet is one I can't test
+## Being there isn't enough
 
 Good instructions only get an agent as far as what it can open. Zeeker helps with part of that. It indexes 11,110 judgments, so an agent can search their full text and follow the link to the official copy. It doesn't have the statutes.
 
-LawNet has judgments, legislation and books in one place, which makes it the nearest thing Singapore has to OpenCaseLaw. In September I worried it was only becoming a bigger bookcase. I now think there's a stronger case for it to open that bookcase to agents.
+LawNet has judgments, legislation and books in one place, which makes it the nearest thing Singapore has to OpenCaseLaw. But if an agent can get to the right answer without it, a commercial database has to prove its value by more than just being there. That's what I didn't like about LawNet in September.
 
-[Will LawNet become Just A Bigger Bookcase?](https://www.alt-counsel.com/the-bigger-bookcase/?ref=the-database-beat-the-agent)
+[Will LawNet become Just A Bigger Bookcase?](https://www.alt-counsel.com/the-bigger-bookcase/?ref=does-your-agent-need-a-legal-database)
 
-It's a bit ridiculous to say so, because it is nowhere near that. There is a pilot API, but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. It's certainly not for your own agent.
+To be fair, they did try to build up their citator functions. Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that.
 
-In November I said there was an obvious eval sitting in Zeeker: can an agent find the right sources of Singapore law? I still haven't written it. Now I'd want it to compare three agents: one with plain web search, one with the instructions above, and one with a true legal database. I can try the first two. For the third, I'd need LawNet to let my agent in.
+So I think there's a stronger case now for LawNet to open itself to agents. It's a bit ridiculous to say so, because it is nowhere near that. There is a pilot API, but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. It's certainly not for your own agent.
+
+In November I said there was an obvious eval sitting in Zeeker: can an agent find the right sources of Singapore law? I still haven't written it. Now I'd want it to compare three agents: one with plain web search, one with the instructions above, and one with a true legal database. I'd mark finding and sourcing separately: did it turn up everything relevant, and did it rely only on what was official? I can try the first two. For the third, I'd need LawNet to let my agent in.
 
 For solo counsels and small teams, the second one is free to try today. I'd like to know how it goes for you.

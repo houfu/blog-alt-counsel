@@ -3,7 +3,7 @@ word_budget: 1300          # field note; shorter than the 1,600-2,000 blog range
 budget_tolerance: 10
 primary_audience: marcus
 secondary_audience: [sarah]
-thesis_keywords: [web, database, official, LawNet]
+thesis_keywords: [web, database, LawNet]
 protected_lines: []
 voice: {lane: learning-in-public, moves: [specific-lived-numbers, neither-is-wrong, return-to-solo-counsel]}
 interrogation:
@@ -28,16 +28,14 @@ target_date: ~
 
 The standing idea is the pitch he picked on 21 December 2026, "The database beat the agent". Its hook: "I've spent a lot of this year arguing about harnesses. A Swiss study says the bigger lever was what the agent gets to read."
 
-**Title:** The Database Beat the Agent (as picked; not marked settled)
-**Thesis:** Letting an agent look things up clearly helps. Nobody has independently shown that a true legal database beats the web, so tell your agent how to treat web sources, and ask LawNet to open up so the question can be tested.
+**Title:** Does Your Agent Need a Legal Database? (Houfu asked for a change on 24 December; this wording is Claude's)
+**Thesis:** Letting an agent look things up clearly helps. Agents can get to the right answer without a commercial legal database if they are greedy in finding and strict in sourcing. Such a database has to prove its value by more than being there.
 **Spine:** The interesting question is whether it makes sense to connect an agent to a true legal database when it can already search the web.
 **Emotional core (user's words):** "The interesting question is whether it makes sense to connect to a true legal database. These cases don't really show that."
 
 ## Pitch
 
-Amended 24 December 2026, awaiting Houfu's approval.
-
-A Swiss study gave agents legal databases and their scores jumped. A Singapore benchmark gave models web search and theirs rose too. I run a legal database, so I wanted this to support my work. But neither study asks the interesting question: is a true legal database better than the web? I looked for independent evidence on Westlaw or Lexis and found none. What exists suggests the web falls short on authority and version rather than on accuracy. Those can be put into instructions. LegalQuants' regulatory skill shows how: search widely to find the law, but rely only on the official publisher. Readers get a short prompt for Singapore law. The result also makes a stronger case for LawNet to open to agents, though it is nowhere near that today.
+A Swiss study gave agents legal databases and their scores jumped. A Singapore benchmark gave models web search and theirs rose too. I run a legal database, so I wanted this to support my work. But neither study asks the interesting question: is a true legal database better than the web? I looked for independent evidence on Westlaw or Lexis and found none. What exists suggests the web falls short on authority and version rather than on accuracy. Those can be put into instructions. LegalQuants' regulatory skill shows how: search widely to find the law, but rely only on the official publisher. Readers get a short prompt for Singapore law. So a commercial database has to prove its value by more than being there, which makes a stronger case for LawNet to open to agents.
 
 ## Beats
 
