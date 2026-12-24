@@ -96,13 +96,13 @@ Research this question under Singapore law: [question]
 
 ## The official source has to let the agent in
 
-You may see "found, not confirmed" quite often. Singapore Statutes Online tries to keep agents out. In my run, the usual address for the Act returned an error. The agent got the original Act from another official page, but it couldn't confirm the current version, and it said so.
+You may see "found, not confirmed" quite often. In my run, the usual Singapore Statutes Online address for the Act returned an error. The agent got the original Act from another official page, but it couldn't confirm the current version, and it said so.
 
-[The site's terms](https://sso.agc.gov.sg/Terms-of-Use) limit automated extraction to between 3am and 7am. They also say it is an unofficial version, and that the authoritative text is in the Gazette. So if your agent is refused, open the page yourself.
+Statutes Online is a very curious case. It blocks robots aggressively, but it also has some of the more progressive terms around. [They allow automated extraction](https://sso.agc.gov.sg/Terms-of-Use), between 3am and 7am and on conditions, and they are clear about the boundaries of the data. The site is an unofficial version, for example, and the authoritative text is in the Gazette. If your agent is refused, open the page yourself.
 
-So an agent can do without a commercial database only if the official sources let it in, and that isn't a given. A lot of official sources try to block agents, and some are not even aware of them, or don't care. I think that will change, although not necessarily for the better.
+So an agent can do without a commercial database only if the official sources let it in, and that isn't a given. A lot of official sources try to block agents, and some are not even aware of them, or don't care. I think that will change, although not necessarily for the better. More official sites will block agents once they notice them. But some will let them in, because governments at some level try to promote open access to information.
 
-Zeeker, which is free for now, helps with finding judgments. It indexes over 11,000 judgments, so an agent can search their full text and follow the link to the official copy. It doesn't have the statutes.
+Zeeker, which is free for now, helps with finding judgments. It indexes over 11,000 of them, so an agent can search their full text and follow the link to the official copy. It doesn't have the statutes yet, but it will soon have its own statutes database.
 
 ## What LawNet has to prove
 
@@ -112,7 +112,7 @@ LawNet, the Singapore Academy of Law's subscription service, has judgments, legi
 
 To be fair, LawNet did try to build up its citator, which tells you how later cases treated a judgment. Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that.
 
-But if my agent can get close with the web, I'll only notice what LawNet adds when the agent can reach it. So I think there's a stronger case now for LawNet to open itself to agents, just as there is for Statutes Online. It's a bit ridiculous to say so, because LawNet is nowhere near that. There is [a pilot API](https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/), but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. I found nothing in it for your own agent.
+But if my agent can get close with the web, I'll only notice what LawNet adds when the agent can reach it. So I think there's a stronger case now for LawNet to open itself to agents. It's a bit ridiculous to say so, because LawNet is nowhere near that. There is [a pilot API](https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/), but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. I found nothing in it for your own agent.
 
 There's an obvious eval here, and I still haven't written it. Raymond's test is a good model, traps included. I'd compare plain web search, web search with the instructions above, and the same again with a commercial database. I can try the first two. For the third, I'd need LawNet to let my agent in.
 

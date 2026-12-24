@@ -143,3 +143,7 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - Raymond Sun's quote was cut for length; his post is still linked.
 
 - On "An agent can do without a commercial database only if the official sources let it in", Houfu: "i think that is halfway there. a lot of official sources try to block and some are not even aware or care. i think that will change. (although not necessarily for the better i think)". Used almost verbatim. He hasn't said what "not for the better" would look like: ask, don't fill in.
+- Houfu: "more official sites will block agents once they notice them but some will do so because government at some level try to promote open access to information. SSO is a very curious case. yes, they do aggressively block robots, but they have some of the more progressive terms that make it more permissive and more clear about the boundaries of the data (zeeker will soon feature its own statutes database within the next few weeks)".
+  - "Some will do so" is read as "some will let agents in": confirm.
+  - Statutes Online is now credited for its terms; "just as there is for Statutes Online" was cut from the LawNet section.
+  - The post says "soon" for Zeeker's statutes database. **At publishing, check whether it is live**, and whether the interest declared near the top should mention it.
