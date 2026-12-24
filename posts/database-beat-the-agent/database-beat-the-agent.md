@@ -59,15 +59,17 @@ The best example I know is the regulatory skill in LegalQuants' open source plug
 
 [The regulatory skill, LegalQuants](https://github.com/LegalQuants/lq-plugin-oss/tree/main/skills/core/regulatory)
 
-I used it to check the status of the Workplace Fairness Act, Singapore's anti-discrimination law for employment. What I liked was that it kept finding and sourcing apart. Sourcing is reserved for official materials. Everything else is still there as something found, so I wasn't too quick to exclude it.
+I asked it when Singapore's anti-discrimination law for employment takes effect. It said the Workplace Fairness Act is expected to take effect at the end of 2027, going by the Ministry of Manpower. It also said it couldn't verify an exact date, because the Act leaves that to a notice in the Gazette. An announced timeline is not a commencement date, and it kept the two apart.
 
-Raymond Sun, a fellow LegalQuants member who runs the Global AI Regulation Tracker, [says from experience](https://lnkd.in/p/gJFUrBZx) that it's easy for AI to curate news, but "not so easy to retrieve the correct primary source from the news". He published a test where the agent gets a short news alert and has to find the official document behind it, using only the web.
+What I like is that it separates finding from sourcing. Sourcing is reserved for official materials. Everything else is still there as something found, so I'm not too quick to exclude it.
+
+Raymond Sun, a fellow LegalQuants member who runs the Global AI Regulation Tracker, [published a test](https://lnkd.in/p/gJFUrBZx) of the same skill. The agent gets a short news alert and has to find the official document behind it, using only the web.
 
 [techieray training lab](https://github.com/techie-ray/techieray_training_lab)
 
 Fable 5.2 solved 40 of the 50 tasks, and GPT 6.2 Astra 37. That was one run each, too close to rank them. Five of the tasks were traps about things that never happened, and one model caught none of them, the other two. So an agent has to be greedy yet discerning at the same time.
 
-Here is a short version of the skill to paste into your own agent. The lines on cases are my addition, because the skill is about legislation. I haven't tested this version yet:
+Here is a short version of the skill to paste into your own agent. The lines on cases are my addition, because the skill is about legislation. My run above used the full skill, and I haven't tested this version yet:
 
 ```text
 Research this question under Singapore law: [question]
@@ -85,14 +87,20 @@ Research this question under Singapore law: [question]
    courts. Look for later cases that disagree, and say that you
    can't confirm a case is still good law.
 5. Say which sources are law and which are only guidelines.
-6. If you can't open the official source, mark the item "found, not
-   confirmed" and give me the link to check myself.
+6. If a site refuses you, don't work around it. Mark the item "found,
+   not confirmed" and give me the link to check myself.
 7. If you find no official source, say where you looked. Don't assume
    the law or case exists.
 8. Give the answer first, then links to every source.
 ```
 
-You may see "found, not confirmed" quite often. The skill's notes say Statutes Online refuses some automated requests. There are many law firm copies of any Act, "all of which look fine", so open the official page yourself.
+## The official source has to let the agent in
+
+You may see "found, not confirmed" quite often. Singapore Statutes Online tries to keep agents out. In my run, the usual address for the Act returned an error. The agent got the original Act from another official page, but it couldn't confirm the current version, and it said so.
+
+[The site's terms](https://sso.agc.gov.sg/Terms-of-Use) limit automated extraction to between 3am and 7am. They also say it is an unofficial version, and that the authoritative text is in the Gazette. So if your agent is refused, open the page yourself.
+
+This affects how I see the question. An agent can do without a commercial database only if the official sources let it in.
 
 Zeeker, which is free for now, helps with finding judgments. It indexes over 11,000 judgments, so an agent can search their full text and follow the link to the official copy. It doesn't have the statutes.
 
@@ -104,7 +112,7 @@ LawNet, the Singapore Academy of Law's subscription service, has judgments, legi
 
 To be fair, LawNet did try to build up its citator, which tells you how later cases treated a judgment. Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that.
 
-But if my agent can get close with the web, I'll only notice what LawNet adds when the agent can reach it. So I think there's a stronger case now for LawNet to open itself to agents. It's a bit ridiculous to say so, because LawNet is nowhere near that. There is [a pilot API](https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/), but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. I found nothing in it for your own agent.
+But if my agent can get close with the web, I'll only notice what LawNet adds when the agent can reach it. So I think there's a stronger case now for LawNet to open itself to agents, just as there is for Statutes Online. It's a bit ridiculous to say so, because LawNet is nowhere near that. There is [a pilot API](https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/), but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. I found nothing in it for your own agent.
 
 There's an obvious eval here, and I still haven't written it. Raymond's test is a good model, traps included. I'd compare plain web search, web search with the instructions above, and the same again with a commercial database. I can try the first two. For the third, I'd need LawNet to let my agent in.
 

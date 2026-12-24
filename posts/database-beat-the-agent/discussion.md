@@ -132,3 +132,12 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - **Applied:** see the reviewer's memory file. Zeeker moved next to the prompt.
 - **Waiting for Houfu:** run the prompt once on a real question; what the skill sourced and only found on the Workplace Fairness Act; what changed in LawNet's citator.
 - **Beyond the pitch:** vendor comparisons of database connectors against web search in finance (edgar.tools, Daloopa); a link to connect Zeeker.
+
+## 2026-12-24 (second session, continued): his run of the skill
+
+- Houfu: "i just ran it today. so you can see what it did. i know that SSO tries to block agents, so that's an interesting finding that might affect how we see things".
+- The Act example now reports the real result. New section: "The official source has to let the agent in".
+- **Written by Claude, confirm:** "An agent can do without a commercial database only if the official sources let it in", and "just as there is for Statutes Online". This narrows the approved thesis.
+- "Tries to keep agents out" rests on his knowledge and the reported 403s, not on the 404 in this run.
+- The prompt now tells the agent not to work around a refusal.
+- Raymond Sun's quote was cut for length; his post is still linked.

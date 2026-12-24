@@ -84,3 +84,20 @@ The short prompt has not been tested on any agent.
 - Repository read on GitHub, commit `d20a803` (23 November 2026): 50 tasks, 29 jurisdictions, 5 traps. Agents had web tools only.
 - Run on 22 November 2026: Fable 5.2 in Claude Code 40 of 50, 0 of 5 traps; GPT 6.2 Astra in Codex 37 of 50, 2 of 5 traps. One run each at default effort. The README says the difference is not significant (p = 0.51), so don't rank the two.
 - **The results do not show a regional gap.** Counted from his `scored.jsonl`, leaving out the traps: Africa 7/7 and 6/7, Europe 7/7 and 5/7, North America 7/7 and 7/7, Asia-Pacific 5/7 and 6/7. The samples are tiny.
+
+## Houfu's run of the regulatory skill, 24 December 2026 (his screenshot)
+
+- Asked: "I am curious when does the Employment law rule for anti discrimination in Singapore takes effect". Took 1m 24s.
+- Answer: Workplace Fairness Act 2025, expected at the end of 2027; exact commencement date not verified; section 1 leaves it to a Gazette notification; Tripartite Guidelines apply meanwhile.
+- Difficulties it reported: the standard Statutes Online address returned **HTTP 404**; the gazetted Act came from another official address; its version check didn't recognise the Acts Supplement page, so it stopped before checking quotes. A 404 isn't proof of blocking: the skill has no route for Acts not yet in force.
+- **Not verified:** it cites a MOM parliamentary reply of 4 November **2026**. Searches found the Dispute Resolution Bill passed on 4 November **2025**, and a MOM reply of 7 October 2026 giving end-2027. The date is left out of the post.
+
+## Singapore Statutes Online and agents
+
+From search extracts and a third-party review; the site is blocked in this session. **Open the terms before publishing.**
+
+- Terms of Use: automated extraction only from 3am to 7am Singapore time, without disruption or getting around security. https://sso.agc.gov.sg/Terms-of-Use
+- FAQ: the site is an unofficial version; the authoritative text is in the Government Gazette. https://sso.agc.gov.sg/Help/FAQ
+- Whether an agent opening one page for a question is "extraction" is unclear. kevanwee/sg-legalresearch-skill (reviewed 20 October 2026) reads the terms as having no exemption for agents, but allows it as the maintainer's own policy.
+- The same review and LegalQuants' `sg.md` report 403 errors.
+- eLitigation: that review says its terms give no permission for automated access.
