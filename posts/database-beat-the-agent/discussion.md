@@ -37,6 +37,13 @@
 
 - 2026-12-24: keep the section "The bookcase gets a point back" ("Keep it"). Suggested by Claude, accepted by Houfu; its prompt is removed from the draft.
 
+### Next session starts here
+
+- Houfu wants to draft this post in a code session in this repository. Work on branch `claude/project-thread-kbii29`; the draft is not on `main`.
+- Start with the two [HOUFU] prompts: ask him, don't fill them in. Then the suggested lines listed above.
+- The pitch is not approved yet. Settle it before the audit round and the reviewers.
+- `npm install` is needed before the linter runs.
+
 ### Before publishing
 
 - Fill or cut the two prompts. Re-check the study and the Zeeker count.
