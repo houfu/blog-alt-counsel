@@ -150,3 +150,10 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - Houfu confirmed: the MOM reply is dated 2026 (now used in the post); "do so" means let agents in.
 - **Publish now**, not after the statutes database: "my blog is not a development news log for zeeker". The "soon" line is cut. Applies to later posts too.
 - Backlink added: the November predictions post, beside the eval.
+
+## 2026-12-24 (second session, continued): Sarah, round 2 of 2
+
+- **Verdict:** serves me. Fixes applied are listed in her memory file. Both reviewer rounds are used.
+- **For Houfu:** does one page opened for one question count as "automated extraction" under the Statutes Online terms? The post doesn't say.
+- **Beyond the pitch:** should a team that already pays for LawNet keep it; how to install the LegalQuants skill.
+- **Not possible from this session:** publishing to Ghost (no credentials) and opening the outside sources (blocked).
