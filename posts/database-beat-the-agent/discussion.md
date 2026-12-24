@@ -69,3 +69,23 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - The LawNet section: from "gets a point back" to the case for opening to agents.
 - The Marshall example, and the confirm-or-cut list above.
 - Accuracy fixes found: Zeeker's judgment text is searchable but not distributed; "Zeeker is free" was "free for now" in May.
+
+## 2026-12-24 (second session, continued): pitch amended and draft rewritten
+
+- Houfu: "i think it'd be helpful for readers to know how to instruct their agents to search the web. the lq-plugin-oss regulary skill has a good example of how to balance searching the wide web with authority and precedence".
+- **Why the first pitch was wrong:** untested diagnosis. It took "database against nothing" as proof that a database is the lever, without asking what the study left out. Asking "compared with what?" at pitch time would have caught it.
+- Rewritten around his question. New: the evidence gap, the regulatory skill, a copyable prompt, LawNet as the case for opening to agents.
+- Cut: "I don't think June was wrong", Marshall (he had no example to hand), the paired-servers result, the three questions, the list of Singapore pieces.
+
+### Written by Claude in his voice: confirm or cut
+
+- "The web can get an agent to the right answer. Where it seems to fall short is on whether the source is authoritative..."
+- Rules 2 (eLitigation) and 4 (courts) of the prompt, which the post calls "my addition".
+- The eval comparing three agents, and needing LawNet for the third.
+- "The best example I know is the regulatory skill".
+
+### Before publishing
+
+- Open Vals, the German statutes paper, OpenAI's page and SAL's release: their figures come from search results only.
+- Test the prompt on at least one agent.
+- Does the title still fit? The post now says the database's win over the web is unproven.

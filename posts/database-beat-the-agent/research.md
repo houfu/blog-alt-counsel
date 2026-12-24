@@ -61,3 +61,19 @@ Read in full on the live page, appendices included, on 24 December 2026. An olde
 - Announced September 2026 as a pilot. "Selected" legal technology platforms can bring in LawNet **judgment** content, for users with active LawNet subscriptions. https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/
 - No published selection criteria, general release date, MCP server or route for a subscriber's own agent found.
 - The LegalOn partnership is separate: clause bank, precedents and guides, not judgments.
+
+## LegalQuants regulatory skill
+
+Read in full on GitHub, 24 December 2026: `skills/core/regulatory` in LegalQuants/lq-plugin-oss, commit `fa5a668` (16 September 2026), Apache-2.0.
+
+| Prompt rule in the draft | Source |
+|---|---|
+| 1, 2: search to find, official publisher to quote | `SKILL.md`, "The one rule" (quoted in the post) |
+| 3: version and commencement | `references/version-check.md`, `jurisdictions/sg.md` |
+| 5: guidelines are not law | `jurisdictions/sg.md` |
+| 6: no fallback to a law firm copy | `SKILL.md` step 3; `jurisdictions/sg.md` ("of which there are many and all of which look fine") |
+| 7: say where you looked | `references/discovery.md`, "Four kinds of nothing" |
+| 8: answer first, links at the end | `SKILL.md`, "What this produces" and step 7 |
+| 2 (eLitigation), 4 (courts) | **Not in the skill.** Added by Claude; it excludes case law |
+
+The short prompt has not been tested on any agent.

@@ -3,17 +3,16 @@ word_budget: 1300          # field note; shorter than the 1,600-2,000 blog range
 budget_tolerance: 10
 primary_audience: marcus
 secondary_audience: [sarah]
-thesis_keywords: [harness, statutes, Zeeker, read]
+thesis_keywords: [web, database, official, LawNet]
 protected_lines: []
 voice: {lane: learning-in-public, moves: [specific-lived-numbers, neither-is-wrong, return-to-solo-counsel]}
 interrogation:
-  diagnosis: "Holds, with a limit. OpenCaseLaw added 14.7-21.8 points; the widest same-database harness gap was 9.7. But the court-decisions server alone added only about 5-13, so a weaker database does not always beat a harness change. The authors say so too."
+  diagnosis: "The first pitch read the Swiss study as proof that connecting a legal database is the lever. Houfu tested that: it compares databases with nothing, and SG-LegalClarify compares web search with nothing. Neither shows a legal database beats the web."
   differentiation: "He ran the harness half of this experiment himself in June, runs the Singapore database it speaks to, and built an agent on the same open model. A news summary has none of those."
   framing_risk: "Mike finished last: say it was tested outside its intended use. LawNet: give credit. Hertner's interest: state it as disclosed, and declare his own."
   subject: "What an agent gets to read. Zeeker is the local case, not the subject."
 must_link:
   - my-agent-did-the-legal-work-the-benchmark-gave-it-zero
-  - 2026-predictions-full-time
   - the-bigger-bookcase
 mode: field-note
 origin: planned
@@ -30,27 +29,27 @@ target_date: ~
 The standing idea is the pitch he picked on 21 December 2026, "The database beat the agent". Its hook: "I've spent a lot of this year arguing about harnesses. A Swiss study says the bigger lever was what the agent gets to read."
 
 **Title:** The Database Beat the Agent (as picked; not marked settled)
-**Thesis:** For legal research, what an agent gets to read moved the result more than the harness around it, and statutes were the biggest part of that.
-**Spine:** But those gaps opened up only once there was something to read.
-**Emotional core (user's words):** "This may support my work with zeeker" [HOUFU: more, if there is more]
+**Thesis:** Letting an agent look things up clearly helps. Nobody has independently shown that a true legal database beats the web, so tell your agent how to treat web sources, and ask LawNet to open up so the question can be tested.
+**Spine:** The interesting question is whether it makes sense to connect an agent to a true legal database when it can already search the web.
+**Emotional core (user's words):** "The interesting question is whether it makes sense to connect to a true legal database. These cases don't really show that."
 
 ## Pitch
 
-I've spent a lot of this year arguing about harnesses. In June my own stack lost to a default one by ten points on the same model. Then a Swiss study ran one open model in five harnesses on 518 hard law exam questions, with and without a legal database. With nothing to read, the five harnesses finished within three points of each other. With a full database, every one gained 15 to 22. Statutes alone recovered about 80% of that gain. June wasn't wrong: Harvey's benchmark fixes what the agent reads, so only the harness could move. But the result points at my own project. Zeeker has the judgments and not the statutes, and I had to borrow those to build Marshall. The caveats are real: a co-author runs the winning database, and an AI did the marking without a human check. For a small team that will never tune a harness, choosing what the agent can open is the part within reach.
+Amended 24 December 2026, awaiting Houfu's approval.
+
+A Swiss study gave agents legal databases and their scores jumped. A Singapore benchmark gave models web search and theirs rose too. I run a legal database, so I wanted this to support my work. But neither study asks the interesting question: is a true legal database better than the web? I looked for independent evidence on Westlaw or Lexis and found none. What exists suggests the web falls short on authority and version rather than on accuracy. Those can be put into instructions. LegalQuants' regulatory skill shows how: search widely to find the law, but rely only on the official publisher. Readers get a short prompt for Singapore law. The result also makes a stronger case for LawNet to open to agents, though it is nowhere near that today.
 
 ## Beats
 
-- **Opening (150w):** June's harness result, the study, his note, the payoff stated.
-- **One model, five harnesses (260w):** set-up, three-row table, gaps appear only with sources.
-- **June wasn't wrong (110w):** fixed documents against open research.
-- **Statutes (260w):** 80% against 51-59%; Zeeker's gap; Marshall; two servers paired.
-- **The bookcase (110w):** the study cuts against September's LawNet post.
-- **Go slowly (230w):** both conflicts of interest, limits, tokens, IMDA, the eval not written.
-- **Ask what it reads (180w):** three questions, pair two sources, the Singapore pieces.
+- **Opening (170w):** June, the study, his note, his question.
+- **Looking things up works (240w):** Swiss table, statutes, SG-LegalClarify, conflicts of interest.
+- **Nobody has shown me the database beats the web (210w):** the gap, three closest studies.
+- **Tell the agent what the web is for (380w):** the skill's rule, the prompt.
+- **LawNet (300w):** Zeeker's limits, the case for opening, the eval, soft close.
 
 ## Out of scope
 
-- The exam-year finding (more searches for past law, no measurable gain).
-- Ranking the five harnesses, or why Mike finished last.
-- Any Zeeker roadmap or plan.
-- Marshall's architecture.
+- Ranking the harnesses, or the June argument at length.
+- Marshall, and pairing two servers.
+- Any Zeeker roadmap.
+- How the skill's scripts work.
