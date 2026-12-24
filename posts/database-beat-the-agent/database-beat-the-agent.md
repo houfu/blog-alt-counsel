@@ -21,7 +21,7 @@ I've spent a lot of this year arguing about harnesses, the programs around a mod
 
 This month a Swiss study pointed me at something else: what the agent gets to read. I saved the link with a one-line note: "This may support my work with zeeker", my collection of Singapore legal data.
 
-It does show how much an agent gains from looking things up. But the interesting question is whether it makes sense to connect an agent to a commercial legal database like LawNet when it can already search the web. The study doesn't really show that. I think agents can get to the right answer without one, if you tell them how to treat what they find.
+It does show how much an agent gains from looking things up. But the interesting question is whether it makes sense to connect an agent to a commercial legal database like LawNet when it can already search the web. I think agents can get to the right answer without one, if you tell them how to treat what they find.
 
 ## Looking things up works
 
@@ -35,9 +35,9 @@ Joel Niklaus and Jonas Hertner put one open model, Qwen 3.8 27B, into five harne
 
 [The legal database matters more than the agent harness](https://huggingface.co/blog/joelniklaus/lexam-hard-agents)
 
-With nothing to read, the choice of harness barely registered. With OpenCaseLaw, every harness gained at least 14.7 points, and the choice of harness started to matter too.
+With nothing to read, the choice of harness barely registered. With OpenCaseLaw, every harness gained at least 14.7 points, and the choice of harness started to matter too. That fits what I saw in June, when both of mine had documents to read.
 
-For Singapore, there is [SG-LegalClarify](https://www.imda.gov.sg/resources/blog/blog-articles/imda-and-scale-advance-ai-evaluation-with-new-legal-reasoning-benchmark), the benchmark from IMDA and Scale. With web search, 19 models went from meeting 53.8% of the mandatory marking criteria to 63.0% on average.
+For Singapore, there is [SG-LegalClarify](https://www.imda.gov.sg/resources/blog/blog-articles/imda-and-scale-advance-ai-evaluation-with-new-legal-reasoning-benchmark), the benchmark from IMDA and Scale. With web search, 19 models went from meeting 53.8% of the mandatory marking criteria to 63.0% on average, though the search tools differed between providers.
 
 Some reasons to go slowly. The Swiss study is a blog post, most of its questions are on Swiss law, and an AI did the marking. Hertner develops and runs OpenCaseLaw, which the authors disclose. I run a legal database too, though not a commercial one.
 
@@ -49,7 +49,7 @@ One study compares legal databases with nothing. The other compares web search w
 - **[A study of German statutes](https://arxiv.org/abs/2605.23497) (2026):** searching the researchers' own collection of the law beat searching the web, on questions built to test changes in the law. The web agent leaned towards newer versions, even when the question turned on an older one.
 - **[OpenAI's Astra for Law](https://openai.com/index/astra-for-law/) (2026):** it passed 54.0% of 200 US questions, against 38.7% for the general model with web search only. That's OpenAI testing its own product, which is also tuned for law.
 
-Two of these favour a curated collection over the web, so I can't say the question is settled. But neither tested Westlaw, Lexis or anything like LawNet. And two of the gaps, authority and version, are things you can tell an agent to check.
+Two of these favour a curated collection over the web, so I can't say the question is settled. But neither tested Westlaw, Lexis or anything like LawNet. And two of the gaps, authority and version, are things you can at least tell an agent to check.
 
 ## Tell the agent what the web is for
 
@@ -65,7 +65,7 @@ Raymond Sun, a fellow LegalQuants member who runs the Global AI Regulation Track
 
 [techieray training lab](https://github.com/techie-ray/techieray_training_lab)
 
-The two models he tried solved 40 and 37 of the 50 tasks. That was one run each, too close to rank them. Five of the tasks were traps about things that never happened, and the models caught none and two of them. So an agent has to be greedy yet discerning at the same time.
+Fable 5.2 solved 40 of the 50 tasks, and GPT 6.2 Astra 37. That was one run each, too close to rank them. Five of the tasks were traps about things that never happened, and one model caught none of them, the other two. So an agent has to be greedy yet discerning at the same time.
 
 Here is a short version of the skill to paste into your own agent. The lines on cases are my addition, because the skill is about legislation. I haven't tested this version yet:
 
@@ -80,9 +80,10 @@ Research this question under Singapore law: [question]
    - guidelines: the regulator's own website
    Quote only from these, never from a search result or memory.
 3. For legislation, give the version date shown on the page. Check
-   that the provision was in force on [date].
+   that the provision was in force on [the date that matters, or today].
 4. For cases, name the court. Prefer the Court of Appeal over lower
-   courts, and look for later cases that disagree.
+   courts. Look for later cases that disagree, and say that you
+   can't confirm a case is still good law.
 5. Say which sources are law and which are only guidelines.
 6. If you can't open the official source, mark the item "found, not
    confirmed" and give me the link to check myself.
@@ -93,17 +94,17 @@ Research this question under Singapore law: [question]
 
 You may see "found, not confirmed" quite often. The skill's notes say Statutes Online refuses some automated requests. There are many law firm copies of any Act, "all of which look fine", so open the official page yourself.
 
+Zeeker, which is free for now, helps with finding judgments. It indexes over 11,000 judgments, so an agent can search their full text and follow the link to the official copy. It doesn't have the statutes.
+
 ## What LawNet has to prove
 
-Zeeker, which is free for now, helps a bit here. It indexes over 11,000 judgments, so an agent can search their full text and follow the link to the official copy. It doesn't have the statutes.
-
-LawNet, the Singapore Academy of Law's subscription service, has judgments, legislation and books in one place. If an agent can get to the right answer without it, that isn't enough. I didn't want LawNet to be about just being there.
+LawNet, the Singapore Academy of Law's subscription service, has judgments, legislation and books in one place. But if an agent can get to the right answer without it, just being there isn't enough.
 
 [Will LawNet become Just A Bigger Bookcase?](https://www.alt-counsel.com/the-bigger-bookcase/?ref=does-your-agent-need-a-legal-database)
 
 To be fair, LawNet did try to build up its citator, which tells you how later cases treated a judgment. Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that.
 
-So there's a stronger case now for LawNet to open itself to agents. It's a bit ridiculous to say so, because it is nowhere near that. There is [a pilot API](https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/), but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. I found nothing in it for your own agent.
+But if my agent can get close with the web, I'll only notice what LawNet adds when the agent can reach it. So I think there's a stronger case now for LawNet to open itself to agents. It's a bit ridiculous to say so, because LawNet is nowhere near that. There is [a pilot API](https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/), but it covers judgments, for selected legal tech platforms, whose users need a LawNet subscription. I found nothing in it for your own agent.
 
 There's an obvious eval here, and I still haven't written it. Raymond's test is a good model, traps included. I'd compare plain web search, web search with the instructions above, and the same again with a commercial database. I can try the first two. For the third, I'd need LawNet to let my agent in.
 

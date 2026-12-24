@@ -17,7 +17,17 @@
       ]
     }
   ],
-  "review_rounds": [],
+  "review_rounds": [
+    {
+      "n": 1,
+      "at": "2026-12-24T02:47:26.035Z",
+      "draft_sha": "99fffefedf72",
+      "words": 1142,
+      "agents": [
+        "legal-tech-blog-reviewer"
+      ]
+    }
+  ],
   "length_audit": null,
   "overrides": []
 }

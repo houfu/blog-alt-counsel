@@ -125,3 +125,10 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - Added: Swiss-law and blog-post caveats, "too close to rank them", Raymond Sun's LegalQuants link, Zeeker not commercial and "free for now".
 - Cut: the statutes 80% result, repeated statements of the thesis, the Global South clause of Raymond's quote.
 - Not applied: CaseFacts (kept in research.md); a separate heading for the eval.
+
+## 2026-12-24 (second session, continued): Marcus, round 1 of 2
+
+- **Verdict:** serves me; he would forward it. What earned it: the declared interest, "I can't say the question is settled", and finding against sourcing.
+- **Applied:** see the reviewer's memory file. Zeeker moved next to the prompt.
+- **Waiting for Houfu:** run the prompt once on a real question; what the skill sourced and only found on the Workplace Fairness Act; what changed in LawNet's citator.
+- **Beyond the pitch:** vendor comparisons of database connectors against web search in finance (edgar.tools, Daloopa); a link to connect Zeeker.
