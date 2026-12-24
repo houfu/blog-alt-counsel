@@ -110,3 +110,18 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - His point is quoted as experience, not as a finding, because his published results show no regional gap (see research.md). "That matters more for a place like Singapore" was cut: his point is about non-English sources.
 - His traps shaped prompt rule 7 and the eval paragraph.
 - Still open: the Workplace Fairness Act assumption, what the skill told him about it, the "good law" line, pitch approval.
+
+## 2026-12-24 (second session, continued): pitch approved, review starts
+
+- Houfu: "yes the Workplace Fairness Act, keep the line, pitch approved". The kept line ("Whether a case is still good law...") is now protected in the pitch.
+- He did not say what the skill told him about the Act's status, so the draft doesn't either.
+- Frontmatter tidied to fit the approved pitch: "neither is wrong" dropped from the voice moves, differentiation and framing risk updated.
+
+## 2026-12-24 (second session, continued): audit round applied
+
+- **Main fix:** "agents can get to the right answer" followed three studies, two of which favour a curated collection over the web. It is now stated as his view, and the post says the question isn't settled.
+- **Factual slip fixed:** June was over 2,200 runs, not 2,200 tasks (the June post's own discussion.md records the same correction).
+- **Prompt fixed:** rule 2 barred quoting the regulators' guidelines that rule 5 asks about; rule 7 now covers cases. The post says the short version is untested: test it, then remove that sentence.
+- Added: Swiss-law and blog-post caveats, "too close to rank them", Raymond Sun's LegalQuants link, Zeeker not commercial and "free for now".
+- Cut: the statutes 80% result, repeated statements of the thesis, the Global South clause of Raymond's quote.
+- Not applied: CaseFacts (kept in research.md); a separate heading for the eval.

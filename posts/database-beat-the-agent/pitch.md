@@ -4,12 +4,12 @@ budget_tolerance: 10
 primary_audience: marcus
 secondary_audience: [sarah]
 thesis_keywords: [web, database, LawNet]
-protected_lines: []
-voice: {lane: learning-in-public, moves: [specific-lived-numbers, neither-is-wrong, return-to-solo-counsel]}
+protected_lines: ["Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that."]
+voice: {lane: learning-in-public, moves: [specific-lived-numbers, return-to-solo-counsel]}
 interrogation:
   diagnosis: "The first pitch read the Swiss study as proof that connecting a legal database is the lever. Houfu tested that: it compares databases with nothing, and SG-LegalClarify compares web search with nothing. Neither shows a legal database beats the web."
-  differentiation: "He ran the harness half of this experiment himself in June, runs the Singapore database it speaks to, and built an agent on the same open model. A news summary has none of those."
-  framing_risk: "Mike finished last: say it was tested outside its intended use. LawNet: give credit. Hertner's interest: state it as disclosed, and declare his own."
+  differentiation: "He runs a legal database, yet argues agents can do without a commercial one. Readers get a distinction from his own use (finding against sourcing) and a prompt for Singapore law."
+  framing_risk: "LawNet: give credit. Hertner's interest: state it as disclosed, and declare his own."
   subject: "What an agent gets to read. Zeeker is the local case, not the subject."
 must_link:
   - my-agent-did-the-legal-work-the-benchmark-gave-it-zero

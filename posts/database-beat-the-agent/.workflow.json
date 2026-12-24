@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "pitch_checkpoint": {
+    "at": "2026-12-24T02:47:23.762Z",
+    "verdict": "Post-audit draft still on approved pitch; thesis now framed as his view, not as proven by the studies",
+    "draft_sha": "99fffefedf72",
+    "pitch_sha": "31e21962048e"
+  },
+  "audit_rounds": [
+    {
+      "n": 1,
+      "at": "2026-12-24T02:44:58.256Z",
+      "draft_sha": "010cadd100c2",
+      "words": 1243,
+      "agents": [
+        "audit-substance"
+      ]
+    }
+  ],
+  "review_rounds": [],
+  "length_audit": null,
+  "overrides": []
+}
