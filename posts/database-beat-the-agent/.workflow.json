@@ -1,10 +1,10 @@
 {
   "version": 1,
   "pitch_checkpoint": {
-    "at": "2026-12-24T03:02:05.408Z",
-    "verdict": "On the approved pitch, narrowed by Houfu: agents can do without a commercial database only if official sources let them in",
-    "draft_sha": "4ca1080fcb6e",
-    "pitch_sha": "31e21962048e"
+    "at": "2026-12-24T03:15:59.727Z",
+    "verdict": "On the amended pitch: thesis, scope and emotional core match. Pitch updated to carry Houfu's narrowing (only if official sources let agents in) and the new section; no change to his prose",
+    "draft_sha": "f9e213fc2017",
+    "pitch_sha": "5282a86584e8"
   },
   "audit_rounds": [
     {
@@ -38,5 +38,11 @@
     }
   ],
   "length_audit": null,
-  "overrides": []
+  "overrides": [
+    {
+      "gate": "reviewer-round-cap",
+      "at": "2026-12-24T03:15:59.761Z",
+      "reason": "Houfu asked for Wei Lin after Marcus and Sarah used both rounds: 'Run Wei Lin'. His standing preference is all three reviewers on every post."
+    }
+  ]
 }
