@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "pitch_checkpoint": {
+    "at": "2026-12-24T03:15:59.727Z",
+    "verdict": "On the amended pitch: thesis, scope and emotional core match. Pitch updated to carry Houfu's narrowing (only if official sources let agents in) and the new section; no change to his prose",
+    "draft_sha": "f9e213fc2017",
+    "pitch_sha": "5282a86584e8"
+  },
+  "audit_rounds": [
+    {
+      "n": 1,
+      "at": "2026-12-24T02:44:58.256Z",
+      "draft_sha": "010cadd100c2",
+      "words": 1243,
+      "agents": [
+        "audit-substance"
+      ]
+    }
+  ],
+  "review_rounds": [
+    {
+      "n": 1,
+      "at": "2026-12-24T02:47:26.035Z",
+      "draft_sha": "99fffefedf72",
+      "words": 1142,
+      "agents": [
+        "legal-tech-blog-reviewer"
+      ]
+    },
+    {
+      "n": 2,
+      "at": "2026-12-24T03:02:07.551Z",
+      "draft_sha": "4ca1080fcb6e",
+      "words": 1397,
+      "agents": [
+        "inhouse-lawyer-reviewer"
+      ]
+    }
+  ],
+  "length_audit": null,
+  "overrides": [
+    {
+      "gate": "reviewer-round-cap",
+      "at": "2026-12-24T03:15:59.761Z",
+      "reason": "Houfu asked for Wei Lin after Marcus and Sarah used both rounds: 'Run Wei Lin'. His standing preference is all three reviewers on every post."
+    }
+  ]
+}
