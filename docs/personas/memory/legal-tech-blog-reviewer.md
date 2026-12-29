@@ -129,3 +129,10 @@ Persistent memory for the legal-tech-blog-reviewer agent. **Read this before eve
 - Verdict: partly serves me (honesty real; Marshall claims run ahead of the evidence).
 - Unique catches: Marshall unevaluated while the post preaches evals and criticises private evaluation — raised to Houfu; P2 causal logic inverted ("predictable enough that evals worth it") — ADOPTED as "predictable enough, and cheap enough to test"; hosted vs local ambiguity — ADOPTED (local on a SGD 6k MacBook Pro, or OpenRouter); "AI tools tend to get it right" too flat — ADOPTED as "in my own checking"; "many of them made by other lawyers" overcounts — ADOPTED (LQ.AI reframed, close rewritten); grading own prediction with own project — raised to Houfu; Marshall on Google Drive undercuts "build on each other's code" — raised to Houfu (repo is private).
 - Cuts adopted: Microsoft diffusion stat, courts-disregarding-evidence line, training-tracks clause. Declined: cutting the Cowork/Spellbook sentence (it is a declared fact-then-undercut voice move); cutting "it was a roller coaster" from the intro (Houfu's own emotional-core words).
+
+### 2026-12-24 — database-beat-the-agent (round 1)
+
+- **Verdict:** serves me. Self-declared interest, honest counter-evidence, usable prompt; an untested prompt keeps it short of a workshop reference.
+- **Unique catches:** prompt rule 4 against the post's own line on good law → APPLIED; "agents don't need LawNet, so LawNet should open" skipped its middle step → APPLIED; "caught none and two of them" → FIXED; June result never squared with the Swiss one → APPLIED; search tools differed in SG-LegalClarify → APPLIED; Workplace Fairness Act anecdote has no outcome → with Houfu; run the prompt once and report it → with Houfu.
+- **Standing asks:** none of substance.
+- **Settled/rejected:** none this round. The Raymond Sun quote was kept: Houfu brought the source himself.

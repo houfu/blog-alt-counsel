@@ -103,3 +103,10 @@ Persistent memory for the inhouse-lawyer-reviewer agent. **Read this before ever
 - Verdict: partly — the equaliser scene and "meat computers" made her feel targeted, not lectured; comprehension gap where the argument needs her.
 - Unique catches: (1) Harvey and Legora named without the functional grounding CoCounsel/Protégé get; the NUS–Harvey / SMU–Legora parallel reads as two unrelated things. (2) Priced Harvey (~$1,200–2,800/seat/month mid-market) and CoCounsel ($300–600+/user/month): one seat is 2–19x her $150 budget, so "probably higher prices" understates. (Her figures, not verified by Claude.)
 - Standing asks: cost and Monday-CTA explicitly checked and judged correctly absent for reflective commentary — a good precedent for this post type.
+
+### 2026-12-24 — database-beat-the-agent (round 2 of 2)
+
+- **Verdict:** serves me, conditional on the prompt fix (applied).
+- **Unique catches:** the short prompt's quotable sources left out Parliament and ministry pages, so it couldn't reproduce the post's own Workplace Fairness Act answer → APPLIED, with "an announced date is not a commencement date"; traps restated as 2 of 10 → APPLIED; Zeeker unlinked in the body (repeat of sg-law-cookies) → APPLIED; Statutes Online's 3am to 7am window against office-hours use → with Houfu.
+- **Standing asks:** compliance with site terms.
+- **Settled/rejected:** the June harness line stays (Marcus asked for it, and he is the primary audience). Houfu publishes without waiting for Zeeker features: "my blog is not a development news log for zeeker".
