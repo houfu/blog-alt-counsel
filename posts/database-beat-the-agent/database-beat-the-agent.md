@@ -6,7 +6,7 @@ tags:
   - LegalTech
   - Singapore
   - zeeker
-status: draft
+status: published
 featured: false
 github_folder: database-beat-the-agent
 custom_excerpt: >-
@@ -17,6 +17,7 @@ custom_excerpt: >-
 post_id: 6b2d4a3ac8b34a0001c54f54
 feature_image: >-
   https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/photo-1542722577-bdee40a0ee89.jpeg
+published_at: '2026-12-29T00:53:57.000Z'
 ---
 
 Most of the year so far I've been fighting about harnesses — the programs which run the loop and call the tools on the model. In June, I ran a legal benchmark on two of them and the same model, for over 2200 runs in total, and my stack was 10 points behind the default one.
