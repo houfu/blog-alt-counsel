@@ -1,0 +1,441 @@
+# Research: 2027 legal AI predictions — what peers have predicted so far
+
+**Date:** 29 December 2026
+**Query:** Survey what peers have predicted for legal tech / legal AI in 2027 to date, group the predictions into themes, and compare with 2026 predictions (Houfu's five and the wider field).
+**Regional Focus:** Singapore/ASEAN first, then global
+**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu has predictions in mind that are not recorded here.
+
+---
+
+## Summary
+
+About 35 sources published between 2 and 29 December 2026 were collected; the two Artificial Lawyer roundups alone carry 34 contributors. The field has moved from "agents will transform legal work" (January 2026) to "prove it worked, and show who checked it" (December 2026). Three themes are new this year and were absent from the January 2026 landscape: cybersecurity and vendor "bad day" risk, the junior training pipeline, and do-it-yourself building inside legal teams.
+
+The field is still written by vendors and BigLaw innovation heads for each other. Almost nothing is aimed at solo counsel or small teams, nobody has published a Singapore legal AI predictions list, and very few predictors grade their own past calls.
+
+---
+
+## How to read this file
+
+Read level is marked on every source, because a prediction quoted from a headline is weaker than one read in context.
+
+- **Full** — page read in full
+- **Partial** — page truncated, paywalled or only partly read
+- **Snippet** — search result or extracted passage only; verify before quoting
+
+Regional context: ✅ Singapore/ASEAN | ⚠️ US/UK/EU-centric | 🌍 Global or APAC-wide
+
+**Vendor** marks a source that sells into the trend it predicts.
+
+---
+
+## Part 1: Who has predicted what
+
+### Legal roundups and peer lists
+
+| Source | Date | Read | Region | Notes |
+|---|---|---|---|---|
+| [Artificial Lawyer Predictions 2027, Part One](https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/) | 15 Dec | Full | ⚠️ | 13 contributors noted, mostly vendor founders and BigLaw innovation heads |
+| [Artificial Lawyer Predictions 2027, Part Two](https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/) | 16 Dec | Full | ⚠️ | 21 more contributors noted; includes Daniel Lewis's self-scored 2026 calls |
+| [The Artificial Lawyer Christmas Message](https://www.artificiallawyer.com/2026/12/17/the-artificial-lawyer-christmas-message/) | 17 Dec | Full | ⚠️ | Richard Tromans's top stories of 2026 |
+| [Predictions For The Business Of Law In 2027](https://www.forbes.com/sites/josephandrew/2026/12/27/predictions-for-the-business-of-law-in-2027) — Forbes, Joseph Andrew | 27 Dec | Full | ⚠️ | Meta-roundup: 72 predictions from 15 publications in 8 categories |
+| [2026/27 Reflections and Predictions: The vendor view](https://legaltechnology.com/2026-27-reflections-and-predictions-the-vendor-view) — Legal IT Insider | 24 Dec | Partial | ⚠️ | Vendor. Category structure and first entries read |
+| [AI, DIY and ROI: The year in legaltech reviewed](https://www.globallegalpost.com/news/ai-diy-and-roi-the-year-in-legaltech-reviewed-predictions-for-the-year-ahead-237995174) — Global Legal Post | 18 Dec | Full | 🌍 | Analysts and academics, including HKU's Brian Tang |
+| [The AI Law Professor: the year ahead](https://www.thomsonreuters.com/en/institute/articles/ai-law-professor-year-ahead) — Thomson Reuters Institute, Tom Martin | 21 Dec | Full | ⚠️ | Three predictions written to be checkable |
+| [What lawyers can expect from legal technology in 2027](https://nydailyrecord.com/2026/12/18/what-lawyers-can-expect-from-legal-technology-in-2027-legal-loop) — Nicole Black | 18 Dec | Full | ⚠️ | US bar and court focus |
+| [5 Predictions For The Legal World In 2027](https://davidlat.substack.com/p/5-predictions-for-the-legal-world-in-2027) — David Lat | Dec | Full | ⚠️ | BigLaw structure; one AI prediction. Scored 5 of 7 for 2026 |
+| [AI is top challenge for law firms in 2027](https://www.reuters.com/legal/government/ai-is-top-challenge-law-firms-2027-new-report-says-2026-12-10) — Reuters on the Citi Hildebrandt 2027 Client Advisory | 10 Dec | Full | ⚠️ | Survey data from large US/UK firms |
+| [Harvey sets out predictions for AI use in law firms in 2027](https://law-week.com/harvey-sets-out-predictions-for-ai-use-in-law-firms-in-2027) — Law Week | 14 Dec | Full | ⚠️ | Vendor. Automated report of a press release; secondary |
+| [Legal AI in 2027: Five Predictions for the Legal Office](https://www.lexisnexis.com/news/en/five-predictions-for-the-legal-office-in-2027) — LexisNexis | 2 Dec | Full | ⚠️ | Vendor. In-house angle |
+| [2027 Legal Tech Trends Report](https://www.netdocuments.com/blog/context-lives-here-the-2027-legal-tech-trends-report-is-live) — NetDocuments | 8 Dec | Full | ⚠️ | Vendor. Seven trends |
+| [Legal Tech Trends 2027: Legal AI Has to Prove It Worked](https://www.haqq.ai/blog/legal-tech-trends-2027) — HAQQ | 21 Dec | Partial | 🌍 | Vendor. 19 trends; useful as a statistics digest |
+| [4 Predictions I May Regret](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) — Legal Engineering 101, Elly Meenan | 24 Dec | Partial | ⚠️ | Only the first of four predictions retrieved |
+| [The Year the Questions Changed](https://judgeschlegel.substack.com/p/the-year-the-questions-changed) — Judge Scott Schlegel | 28 Dec | Partial | ⚠️ | Year-end reflection from the bench; no numbered forecast in the part read |
+| [From MCP to MSOs: Grading My 2026 Legal Tech Predictions and Calling 2027](https://www.legaltechnologyhub.com/contents/from-mcp-to-msos-grading-my-2026-legal-tech-predictions-and-calling-2027) — Legaltech Hub | Dec | Not read | ⚠️ | Paywalled. A scorecard plus 10 predictions exists |
+
+### Peer scorecards of 2026 predictions
+
+| Source | Read | Region | Result |
+|---|---|---|---|
+| [Daniel Lewis (LegalOn) on LinkedIn](https://www.linkedin.com/posts/dlewis4_im-getting-asked-for-2027-legal-tech-ai-activity-7538279139099815936-Tucq), repeated in AL Part Two | Full | ⚠️ | Models 4x better: 10/10. Several $500m acquisitions: 2/10. No AGI replacing lawyers: 7/10 |
+| [2026 AI & Legal Technology: The Year In Review](https://www.jdsupra.com/legalnews/2026-ai-legal-technology-the-year-in-7386588) — HSF Kramer via JD Supra | Full | 🌍 Australia | Two hits, three directionally right, one too early (agents) |
+| [How Accurate Were Our 2026 AI Predictions?](https://www.forbes.com/sites/robtoews/2026/12/20/how-accurate-were-our-2026-ai-predictions) — Rob Toews, Forbes | Partial | 🌍 | Six right, four wrong. His 2027 list was not out as of 29 Dec |
+| David Lat (link above) | Full | ⚠️ | Five of seven, two outstanding |
+| [AI predictions for 2026: what came true](https://tokensandtrillions.com/experts/2026) — Tokens & Trillions | Snippet | 🌍 | 75 predictions tracked: 21 right, 5 on track, 9 mixed, 10 too early, 15 off track, 15 wrong |
+| [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/) — Houfu | Full | ✅ | Calibrated on two of four ranked |
+
+### Singapore, ASEAN and APAC
+
+| Source | Date | Read | Region | Notes |
+|---|---|---|---|---|
+| [Expect more cyberattacks on firms like yours in 2027](https://loop.northbridgelab.com/p/expect-more-cyberattacks-on-firms) — Northbridge Lab, Warren Tan | 24 Dec | Full | ✅ | Vendor (sells AI software to law firms). The only Singapore legal-sector piece framed as a 2027 prediction |
+| [Singapore law firms rethink junior roles as AI automates routine work](https://sbr.com.sg/professional-serviceslegal/exclusive/singapore-law-firms-rethink-junior-roles-ai-automates-routine-work) — Singapore Business Review | ~21 Dec | Full | ✅ | Hiring data and three firms' positions |
+| [State of the market 2026](https://www.legalbusinessonline.com/features/state-market-2026) — Asian Legal Business | 28 Dec | Full (Singapore and AI passages) | ✅ | Managing partners on 2027 |
+| [Singapore Chief Justice Calls for Greater Collaboration to Safeguard the Rule of Law](https://www.prnewswire.com/news-releases/singapore-chief-justice-calls-for-greater-collaboration-to-safeguard-the-rule-of-law-302975231.html) — release on the Robin Cooke Lecture | 28 Dec | Full | ✅ | Lecture delivered 2 Dec. [Full speech](https://www.judiciary.gov.sg/news-and-resources/news/news-details/chief-justice-sundaresh-menon--speech-at-the-robin-cooke-lecture-2026) read as snippet only |
+| [The CLI 2027 Future of Law Report: What it means for Singapore](https://otp.sg/the-cli-2027-future-of-law-report-what-it-means-for-singapore) — otp.sg | 14 Dec | Full | ✅ | Secondary source on the Centre for Legal Innovation report and on Singapore's existing rules. Check primaries before quoting |
+| [From AI Hype to Business Reality: Tech Leaders Predict Southeast Asia's 2027 Trends](https://www.crnasia.com/news/2026/artificial-intelligence/from-ai-hype-to-business-reality-tech-leaders-predict-southe) — CRN Asia | 21 Dec | Partial | ✅ | Vendor executives. Introduction and first two entries read |
+| [The 2027 AI predictions bonanza](https://www.frontier-enterprise.com/the-2027-ai-predictions-bonanza) — Frontier Enterprise | 11 Dec | Snippet | 🌍 APAC | KPMG AI Pulse figures |
+| [Top IT predictions for APAC in 2027](https://www.computerweekly.com/news/366655843/Top-IT-predictions-for-APAC-in-2027) — Computer Weekly | 15 Dec | Snippet | 🌍 APAC | |
+| Forrester 2027 Asia Pacific predictions, [as reported](https://www.linkedin.com/posts/biztechreports_one-in-three-large-enterprises-will-face-activity-7535810769813200897-9qNb) | 7 Dec | Snippet | 🌍 APAC | Shadow agents |
+
+### General AI
+
+| Source | Date | Read | Region | Notes |
+|---|---|---|---|---|
+| [What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts](https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts) | 18 Dec | Full | ⚠️ | Same source Houfu opened the 2026 post with |
+| [Soaring AI Costs, Pricey Hires to Vex Law Leaders Most in 2027](https://news.bloomberglaw.com/business-and-practice/soaring-ai-costs-pricy-hires-to-vex-law-leaders-most-in-2027) — Bloomberg Law | 10 Dec | Snippet | ⚠️ | Citi data |
+| [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027) — TechCrunch | 28 Dec | Snippet | ⚠️ | Labs moving up the stack |
+| [How Long Can You Leave the AI Alone?](https://thegeekinreview.substack.com/p/how-long-can-you-leave-the-ai-alone) — The Geek in Review | Dec | Snippet | ⚠️ | Task-horizon framing; ACC adoption figure |
+
+---
+
+## Part 2: Emerging themes
+
+Eleven themes, ordered roughly by how many independent voices carry them. "2026 baseline" refers to the seven-theme landscape in `posts/2026-predictions/research.md` (3 January 2026).
+
+### Theme 1: Prove it worked
+
+**The prediction:** 2027 is the year legal AI is judged on outcomes and cost. Finance joins the conversation. Token spend gets budgeted and rationed.
+
+**Who says it:** Ned Gannon (GCs will ask which matters moved faster and what outside spend was saved), Avaneesh Marwaha (judged by revenue, not hours saved), Adam Nguyen ("from FOMO to ROI"), Horace Wu ("Stop selling us magic"), Beau Wysong, NetDocuments ("Tokenmaxxing will shift to tokenomics"), HAQQ ("the cost of a correct answer"), HSF Kramer (from how much AI teams use to what they achieve), IDC's Ryan O'Leary in Global Legal Post (labs raise token prices, so firms and corporates limit usage), CRN Asia (rising token costs already hold back Southeast Asian deployments).
+
+**Evidence behind it:**
+- 43% of respondents save three or more hours a week, but only 5% track value systematically across AI initiatives (CLI, via HSF Kramer). 🌍
+- 8% of in-house leaders say AI projects came with a dedicated budget, down from 18% in 2025 (HAQQ digest). ⚠️
+- 7% of in-house teams have AI "consistently deployed, optimized and measured" against 82% using it (Axiom via Lawyers Weekly, in HAQQ). ⚠️
+- Large firms spent 0.25% of revenue on AI in 2025, about $5.57M each, up from 0.11%; nearly 60% expect costs to at least double by 2028 (Citi). ⚠️
+- Gartner: by 2028 more than 35% of legal departments' new legaltech spend will be tied to AI consumption (via Global Legal Post). 🌍
+- Global Legal Post's own assessment: "little, if any, evidence" so far that AI raises profitability for firms or legal teams.
+
+**Dissent:** None on direction. Winston Weinberg (Harvey) frames compute as a resource to acquire, not ration.
+
+**2026 baseline:** "End of hype, measurement era" (Stanford HAI, Forrester). Same demand, one year later. The new element is token cost as the forcing function.
+
+**Houfu's 2026 call:** P5, performative adoption. Verdict "Holding". Peers now use his word: Wu writes of "FOMO and theatre", Richard Mabey of "more innovation theatre".
+
+### Theme 2: Checking the AI becomes the job, the budget line and the liability
+
+**The prediction:** Oversight replaces capability as the question. The sanctionable failure moves from a fake citation to a failure to supervise.
+
+**Who says it:** Jerry Levine ("Checking AI's work becomes its own job and its own budget line"; "Sanctions will move from fake citations to supervision"), Jennifer Hill ("The risk moves from outright hallucinations to subtle errors"), LexisNexis (general AI cites a real case for the wrong argument, so keep a record of what was relied on and checked), Harvey's Joe Cohen and Melina Efstathiou (professional indemnity insurers ask how agents are supervised and audited), Paul Walker (buyers ask about audit trails and permissions), Tom Martin (a bar or court rule that names hidden instructions and AI agents), HSF Kramer ("The next phase is assurance"), Judge Schlegel (the judge who signs the order owns it; "AI slop" shifts the reading burden to courts and opponents).
+
+**Evidence behind it:**
+- Damien Charlotin's database listed 2,441 court decisions with AI-fabricated content on 17 December 2026, 1,629 of them in the US (HAQQ digest). It stood at 700+ when the 2026 post was written.
+- 46% of firms say AI output needs additional supervision and 45% spend more time checking (BigHand, via HSF Kramer). ⚠️
+- 67.3% would require human approval for every action before allowing agents in litigation workflows (IDC for Relativity, via HSF Kramer). 🌍
+- 48% of professionals worry about AI's effect on independent judgment (Thomson Reuters Future of Professionals 2026). ⚠️
+- ✅ Singapore: two lawyers ordered to pay S$5,000 each in personal costs in *Tan Hai Peng v Tan Cheong Joo* [2026] SGHC 49; personal costs again in *Goh Chin Cheng v Choco Up SG Pte Ltd* [2026] SGHCR 13 (both via otp.sg; verify against the judgments). The court guide says a user cannot rely on a second AI tool to verify.
+
+**Dissent:** Nicole Black expects courts to roll back AI-disclosure mandates. Riana Pfefferkorn (Stanford) expects more restrictions on AI in filings. Both can be true in different courts.
+
+**2026 baseline:** "Hallucinations persist despite RAG" plus ethics-rule governance. The shift is from wrong output to unowned output.
+
+**Houfu's 2026 call:** P4, the hallucination paradox. Verdict "Right, but not how I expected". The field has converged on "manageable through process". The cost of that process is the open part.
+
+### Theme 3: Labs against legal vendors
+
+**The prediction:** General AI and the model companies squeeze specialist legal vendors. Point solutions consolidate or close. Microsoft regains ground by already being installed.
+
+**Who says it:** Kira Unger ("Companies stop paying for a second AI"), Electra Japonas (the "prompt bundle with a login screen" struggles; "significant consolidation"), Elly Meenan ("a particularly uncomfortable year to be a point solution"), Alex Baker in Global Legal Post (a "nice interface" on a general model will struggle), John Craske ("Microsoft wins the quiet majority"), Matt Pollins ("Microsoft Copilot makes a comeback"), Raymond Blyd (funding grinds to a halt), Paul Walker, Nick Fleisher, Adam Nguyen, TechCrunch.
+
+**Evidence behind it:** NetDocuments counts five of the largest technology companies launching legal AI products in under seven months. Legaltech share prices fell in February on this fear and then recovered (Global Legal Post). Freshfields partnered with Anthropic to build tools that may be licensed to other firms.
+
+**Dissent:**
+- Daniel Lewis predicted several $500m acquisitions for 2026 and scores himself 2/10. Consolidation was the consensus call last year too, and it did not arrive at that scale.
+- The money went the other way: Harvey at a $15.5B valuation after a $550M round, Legora $550M at $8.8B.
+- Meenan: labs do not yet replace operational platforms.
+- Weinberg: the legal market gets bigger.
+- Noah Waisberg: 80% that growth continues, 20% that something goes badly wrong.
+
+**2026 baseline:** Harvey's $8B valuation was the headline; labs shipping legal products was not a theme.
+
+**Houfu's 2026 call:** P1, contract review moves out of Word. Verdict "Fail", because AI moved into Word. Craske and Pollins now predict for 2027 what the scorecard reported for 2026.
+
+### Theme 4: Context is the asset
+
+**The prediction:** Models are cheap and interchangeable. The advantage is what an organisation has written down: knowledge, playbooks, its own agreements.
+
+**Who says it:** Paulina Grnarova ("Context is the asset. Models are cheap"), NetDocuments ("Context will be your most valuable AI asset"), Electra Japonas ("Playbooks will be the bottleneck of 2027"), Isabel Parker (firms will spend more on cleaning and protecting data than on tokens), Horace Wu (intelligence is cheap, data is not), Katja Nikolaus (a system of record that models read and write through MCP), John Craske (someone buys a firm for its data), HSF Kramer ("where authoritative context sits, how it travels with the work").
+
+**Evidence behind it:** 17% of respondents say their data is fully AI-ready (CLI). 🌍
+
+**Caveat:** The loudest voices sell document management, knowledge management or search. **Vendor.**
+
+**2026 baseline:** Absent. Retrieval appeared only as a hallucination fix.
+
+**Houfu's 2026 call:** Not a prediction, but the scorecard's through-line: "The work went to whoever had the context." Same word, different owner. Peers mean the firm's document store, which is an asset to manage. The scorecard means the person in the business who holds the facts, which moves the work to them.
+
+### Theme 5: Agents do the work, and the work moves
+
+**The prediction:** Agents handle routine legal work on bounded workflows. Business teams deal with the agent directly and lawyers supervise.
+
+**Who says it:** Richard Mabey ("Business teams will engage directly with agents who will resolve work and triage to a human lawyer only where necessary"), Kira Unger (legal configures rather than does), Alex Zilberman (agents take work that went to outside counsel), Paul Walker (at least one top-50 firm and one large in-house team run agents on live matters), Scott Stevenson (NDAs become the first agent-to-agent negotiated contracts), Annie Datesh (first firm-to-client system integrations), Antti Innanen (proactive, computer-using agents), Salesforce (2027 "a turning point" for agents in ASEAN; snippet).
+
+**Counter-evidence and brakes:**
+- HSF Kramer scored its own 2026 agent prediction "too early": 86% use or pilot AI, 19% are redesigning services.
+- Gartner's forecast that over 40% of agentic AI projects are cancelled by end-2027 is still live.
+- 🌍 APAC: 55% of regional companies use agentic AI but only 39% have defined the high-risk decisions agents should not make (KPMG AI Pulse, snippet). Forrester expects one in three large APAC enterprises to find at least ten employee-built shadow agents (snippet).
+- Melina Efstathiou expects the first public story of an agent error on a live matter.
+- Kira Unger: "Negotiation gets slower before it gets faster."
+
+**2026 baseline:** Theme 1 of the January 2026 landscape, "agentic AI as paradigm shift". The 2027 version is narrower: bounded workflows, approvals, logs, a named supervisor.
+
+**Houfu's 2026 call:** P1 again. The scorecard reported business users running a legal agent in their own Copilot while he verifies, and found no external parallel in November. A month later Mabey and Unger predict it, CLI reports clients doing more of their own research and drafting, and otp.sg's advice to in-house teams is to "decide what goes to self-service". None of them says who bears the cost of review once the work has moved.
+
+### Theme 6: Pricing, firm structure and outside capital
+
+**The prediction:** Fixed fees become the default for repeatable work, AI-native firms multiply, outside capital enters, and more large firms fail or merge.
+
+**Who says it:** Jen Berrent, Matt Pollins (ten or more firms announce AI-native divisions; the AI Firm Index passes 100), Jake Sendar, Steve Harber (private equity invests in an Am Law 200 firm), Tom Martin (an Am Law 100 outside-capital deal that names AI), David Lat (more dissolutions and rescue mergers), Brian Tang (an AI-native firm on the cusp of the Global 200 on revenue per lawyer), Harvey's Joe Cohen (top US rates pass $10,000 an hour; token costs appear on invoices), Jenifer Swallow (work brought in-house rises from 10–20% to 40–50%).
+
+**Evidence behind it:** Baker McKenzie moved off billable time as its default in 2026, which Tromans calls the most important story since ChatGPT. Weil, Gotshal & Manges collapsed. 75% of large firms expect AI to affect the billable-hour model by 2028 and 2% expect no change (Citi). 57% of corporate legal leaders say firms invoked AI to justify higher rates while 8% saw tangible AI savings (Axiom, via Forbes).
+
+**Dissent:** Ned Gannon: "What won't happen… anything too dramatic." Cohen himself says most fees stay hourly or fixed.
+
+**2026 baseline:** "The billable hour's slow death", filed by Above the Law under "should come true but won't". The difference is that 2026 supplied real events, so the 2027 calls are bolder.
+
+**Relevance:** The largest theme by volume and the least relevant to solo counsel, except as buyers: rates justified by AI, token charges on invoices, and the insourcing claim.
+
+✅ Singapore: Rajah & Tann's Ng Kim Beng calls 2027 "a possible watershed", with clients wanting to see AI in proposals and fee quotes. JERA's Angela Yuen expects pricing models to change in 2027 (both ALB). Success-linked fees need checking against Singapore's contingency and conditional fee rules (otp.sg).
+
+### Theme 7: The junior pipeline
+
+**The prediction:** Firms hire fewer juniors and have to teach judgment deliberately, because the work that taught it is automated.
+
+**Who says it:** Catriona Wolfenden, Jerry Levine, Jennifer Hill, LexisNexis ("teach judgment on purpose"), Tom Martin (redesigned first-year programmes), Harvey's Omar Puertas, Judge Schlegel (how will they "learn where to put the chalk mark"), Stanford's James Landay (acceptance that AI hits early-career jobs) and Diyi Yang.
+
+**Evidence behind it:** 67% of large firms expect proportionally fewer first-years in 2028 than 2025 (Citi). 41% of firms say AI reduced junior hiring (BigHand; lead, not independently read). Only 8% of CLI respondents are very or extremely confident in graduate readiness.
+
+✅ **Singapore, where this is the loudest local theme:**
+- Legal job postings fell 14% year on year in October, after a 30% fall a year earlier (Foundit, via SBR).
+- Of 20 firms in SBR's 2027 Legal Firm Survey, seven grew lawyer headcount, nine shrank and four held.
+- Dentons Rodyk says it is redesigning training "rather than using technology simply to hire fewer junior lawyers". WongPartnership appointed August as AI partner in November.
+- Sreenivasan Narayanan SC: AI can already handle the work of a lawyer in their first three years, but firms still need lawyers with three to five years' experience, who have to be trained somewhere (ALB).
+- The Chief Justice named a "capacity gap" in the Robin Cooke Lecture on 2 December and stressed that younger lawyers must keep developing essential skills.
+
+**2026 baseline:** Present only as "upskilling". Not one of the seven January 2026 themes.
+
+### Theme 8: Security and the bad day
+
+**The prediction:** AI-enabled attacks escalate, firms lock down, and at least one large provider has a public failure.
+
+**Who says it:** Paul Walker (incidents make firms lock down, slowing AI rollouts), Isabel Parker (unlock knowledge for AI, then lock it down against AI-enabled attack), Noah Waisberg (a 20% chance something goes badly wrong, such as a frontier lab breach or training on customer data), John Craske (one big AI provider has "a very bad day"; concentration risk), Nicole Black (a return to wet signatures and in-person wire verification), Stanford's Jennifer King (30 years of security debt comes due) and Mykel Kochenderfer (more agent incidents; calls for an investigation body), Computer Weekly APAC, Rubrik in CRN Asia (prevention gives way to resilience).
+
+✅ **Singapore has the strongest version:**
+- The Cyber Security Agency raised the national threat alert level. Its chief executive's open letter of 23 December said AI had made "even smaller organisations worthwhile targets".
+- Monthly incidents since September averaged three times the January–August level; at least 33 were publicly reported between late October and 23 December.
+- A major Singapore law firm was fined $247,000 after a breach affecting more than 100,000 people.
+- All via Northbridge Lab, whose author sells to law firms. Confirm against CSA and PDPC primaries.
+
+**2026 baseline:** Absent from the legal predictions surveyed in January 2026. This is the clearest new theme.
+
+### Theme 9: Do-it-yourself building in legal teams
+
+**The prediction:** Lawyers build their own tools in volume. Maintenance, consistency and accountability become the problem.
+
+**Who says it:** Electra Japonas ("Vibecoding will spread through legal teams. It will produce lots of useful tools that disagree with each other"), Jennifer Hill ("DIY builds the front door, but not the whole house"), Raymond Blyd (vibe-coded startups collapse; legal engineers have a good year), Omar Puertas (the Legal Engineer becomes a standard role), Kara Peterson (power shifts from vendors to consumers), Kira Unger (firms split into those that build and those that compete on price), Judge Schlegel (after an agent built his website he could not maintain it without the agent, and ran out of credits: "My agents were holding me hostage").
+
+**Evidence behind it:** Global Legal Post put "DIY" in its year-review headline. Kirkland, Linklaters, A&O Shearman and Freshfields are building or co-building.
+
+**2026 baseline:** Absent. The January 2026 research listed the builder perspective as a gap.
+
+**Note:** This is the theme closest to the blog's lawyer-builder readers and to Marshall. Peers treat it as a risk to manage. Nobody in the survey writes about it as a builder.
+
+### Theme 10: Courts, regulators and the public
+
+**The prediction:** Courts, not legislatures, do most of the rule-making, and self-represented litigants with AI become a court-management problem.
+
+**Who says it:** Riana Pfefferkorn (courts must guide self-represented litigants; "no AI use at all" is not viable), Tom Martin (prompt-injection rule), Nicole Black (mandatory technology CLE), David Lat (the US Supreme Court takes its first major AI case), Melina Efstathiou (an English court endorses AI-assisted disclosure), Stanford's Angèle Christin (protests against AI grow).
+
+**Evidence behind it:** The EU moved stand-alone high-risk AI Act duties to 2 December 2027 (HAQQ digest). A Connecticut court sanctioned a litigant in August 2026 for hidden instructions in a filing.
+
+✅ Singapore: the Ministry of Law's guide (6 March 2026) is non-binding; the Ministry is considering CPD points earmarked for AI; the Chief Justice's "access gap" framing is that "there must be different pathways to justice, and not all of them need to lead to a courtroom". Leads not independently read: *Adamas v Richz* [2026] SGMC 131 (AI-enlarged photograph disregarded) and the Competition and Consumer Commission's eight AI principles.
+
+**2026 baseline:** "Governance and regulation" centred on ABA Opinion 512 and the EU AI Act's August 2026 date. That date slipped. Courts filled the space.
+
+### Theme 11: Evals and independent scores
+
+**The prediction:** Buyers want independent measures of what tools can do, and vendors resist.
+
+**Who says it:** HAQQ (independent scores), Paulina Grnarova (ask "what's actually in production"), James Landay (neutral auditors), Raymond Sun ("Evals are the 'realest' data moat"; lead, not independently read).
+
+**Evidence behind it:** Stanford HAI reported a rise in benchmark gag clauses on 8 December (headline only). ✅ IMDA and Scale published SG-LegalClarify, a benchmark of 19 models on 1,860 scenarios across 10 legal domains (lead, not independently read). Daniel Lewis cites METR for models getting 8–10x better in 2026.
+
+**Strength:** Thin. Among the 34 Artificial Lawyer contributors noted, none predicts that practitioners will test models themselves.
+
+**Houfu's 2026 call:** P2, the jagged frontier. Verdict "Wrong", with "write your own evals" as the stated next step. The field has not caught up with that step.
+
+---
+
+## Part 3: 2026 to 2027
+
+### How the field's themes moved
+
+| January 2026 theme | What 2026 did to it | December 2026 version |
+|---|---|---|
+| Agentic AI as paradigm shift | Agents arrived; workflow change scored "too early" | Bounded workflows with approvals, logs and a named supervisor |
+| End of hype, measurement era | In-house use roughly doubled; measurement did not | "Prove it worked": cost per correct answer, token budgets |
+| Billable hour's slow death | Baker McKenzie moved; Weil collapsed | Fixed fees, outside capital, more failures |
+| Adoption 23% to 52% | Overshot (87% of corporate legal departments, FTI/Relativity) | Adoption is no longer the question; redesign and weekly use are |
+| Hallucinations persist | 700+ decisions became 2,441 | Subtle errors; supervision as the failure |
+| Governance and regulation | EU high-risk duties slipped to December 2027 | Courts, insurers and clients set the rules |
+| ASEAN leapfrogs to agents | Regulated, not leapfrogged | Token cost and security as brakes; shadow agents |
+| Not present | | New: security, junior pipeline, context, DIY building, labs against vendors |
+
+### Houfu's five against the 2027 field
+
+| 2026 prediction | Verdict (25 Nov 2026) | Where peers are for 2027 |
+|---|---|---|
+| P1: Contract review moves to agents, no Word | Fail | Peers predict what the scorecard observed: Microsoft wins by being installed; business teams go direct to agents |
+| P2: The jagged frontier won't get better | Wrong | Peers who bet on capability won (Lewis 10/10). Risk talk moved to subtle errors. Practitioner evals barely appear |
+| P3: Real usage stays under 20% | Decisively wrong | Usage is settled. The contested numbers are redesign (19%) and measured deployment (7%) |
+| P4: Hallucination paradox unsolved but manageable | Right, unexpectedly | Consensus. The new argument is who pays for checking and who is liable for not checking |
+| P5: Most adoption is theatre; ASEAN won't leapfrog | Holding | Mainstream. "Theatre" is now the vendors' own word |
+
+### A pattern in who was right (interpretation, not a finding)
+
+Predictions that capability would improve came true, often by more than predicted (Lewis, and Toews on the Anthropic IPO and chips). Predictions that institutions would change quickly mostly did not: consolidation (Lewis 2/10), agents reshaping workflows (HSF Kramer "too early"), AGI talk fading (Toews "wrong"). Houfu's card is the mirror image: wrong where he bet against capability (P2, P3), right where he bet on organisational inertia (P4, P5). If that pattern holds, the safer 2027 calls are about what people and institutions will be slow to do.
+
+---
+
+## Part 4: Gaps — what nobody is predicting
+
+1. **Solo counsel and small teams.** One comment on a LinkedIn post and one table row on otp.sg. Every roundup assumes an innovation team.
+2. **A Singapore or ASEAN legal AI forecast.** Institutional statements and trade press exist. No practitioner has published a list.
+3. **Who pays for review when the business runs the agent.** The move is predicted; the cost allocation is not.
+4. **Practitioner-run evals.** Vendors and academics mention independent scores. Nobody predicts lawyers testing models on their own work.
+5. **Open-weight and local models in legal.** Landay mentions sovereignty. No legal list does.
+6. **Metered AI against lawyer-built tools.** Metering is widely predicted. Nobody connects it to who funds an in-house build.
+7. **Legal information infrastructure.** Nothing on case law and statute access for agents, in any jurisdiction.
+8. **Self-represented litigants.** Pfefferkorn, Schlegel and the Chief Justice only.
+9. **Self-scoring.** Six predictors were found grading their own 2026 calls, five of them in legal. The largest roundup does not ask contributors to.
+
+---
+
+## Statistics & Data Points
+
+- **87% of corporate legal departments use generative AI, up from 44%** — FTI Consulting and Relativity General Counsel Report, 11 March 2026, via HSF Kramer and HAQQ | ⚠️
+- **41% of law firms and 47% of corporate legal departments use GenAI in their workflow, up from 28% and 23%** — Thomson Reuters Institute 2026 AI in Professional Services Report, via Tom Martin | ⚠️ | Different definition from the FTI figure; do not combine
+- **94% of firms using or exploring generative AI, up from 80%; firms under 100 lawyers average four sanctioned AI tools** — ILTA 2026 Technology Survey, via NetDocuments | ⚠️
+- **86% use or pilot AI; 19% are redesigning services; 17% say data is fully AI-ready; 5% track value systematically** — Centre for Legal Innovation 2027 Future of Law Report (321 responses, 23 countries; roundtables in Australia and New Zealand) | 🌍
+- **100% of law firm participants adopted new AI tools last year; 47% do not intend to invest in new tools next year** — Ari Kaplan Advisors, forthcoming, via Beau Wysong in AL Part Two | ⚠️
+- **0.25% of revenue spent on AI in 2025 (about $5.57M per large firm), up from 0.11%** — Citi Hildebrandt, via Reuters | ⚠️
+- **67% of large firms expect proportionally fewer first-year associates in 2028 than 2025; 48% say AI has already affected pricing; 75% expect it to affect the billable hour by 2028** — Citi Hildebrandt, via Reuters | ⚠️
+- **57% of 750 corporate legal leaders say firms invoked AI to justify higher rates; 8% saw tangible AI savings; 56% have brought work back in-house** — Axiom, via Forbes | ⚠️
+- **2,441 court decisions with AI-fabricated content on 17 December 2026 (1,629 US)** — Damien Charlotin's database, via HAQQ | 🌍
+- **Harvey valued at $15.5B after a $550M round; Legora raised $550M at $8.8B** — via HAQQ and Global Legal Post | ⚠️
+- **Singapore legal job postings down 14% year on year in October** — Foundit Insights Tracker, via SBR | ✅
+- **Seven of 20 Singapore firms grew lawyer headcount, nine shrank, four held** — SBR 2027 Legal Firm Survey | ✅
+- **Singapore monthly cyber incidents since September at three times the January–August level; a law firm fined $247,000** — CSA and PDPC, via Northbridge Lab | ✅ | Confirm against primaries
+- **55% of APAC companies use agentic AI; 39% have defined the high-risk decisions agents should not make** — KPMG AI Pulse, via Frontier Enterprise | 🌍 | Snippet
+- **Productivity Solutions Grant for the legal sector covers 50% of first-year costs, capped at S$45,000 a year** — Minister's reply of 6 May 2026, via otp.sg | ✅ | Confirm against primary
+
+---
+
+## Expert Quotes & Perspectives
+
+> "Business teams will engage directly with agents who will resolve work and triage to a human lawyer only where necessary."
+>
+> — Richard Mabey, Juro, in [Artificial Lawyer Predictions 2027, Part One](https://www.artificiallawyer.com/2026/12/15/artificial-lawyer-predictions-2027-part-one/)
+
+> "Companies stop paying for a second AI."
+>
+> — Kira Unger, Miramis, in Part One
+
+> "Vibecoding will spread through legal teams. It will produce lots of useful tools that disagree with each other."
+>
+> — Electra Japonas, SimpleDocs, in Part One
+
+> "Microsoft wins the quiet majority. Most lawyers' first real agent will come from Redmond, not a legal tech start-up, because it is already in the building and already past infosec."
+>
+> — John Craske, in Part One
+
+> "Context is the asset. Models are cheap."
+>
+> — Paulina Grnarova, DeepJudge, in [Part Two](https://www.artificiallawyer.com/2026/12/16/artificial-lawyer-predictions-2027-part-two/)
+
+> "Checking AI's work becomes its own job and its own budget line."
+>
+> — Jerry Levine, Leah, in Part Two
+
+> "DIY builds the front door, but not the whole house."
+>
+> — Jennifer Hill, ThoughtRiver, in Part Two
+
+> "The next competitive question is not who has AI. It is who can redesign legal delivery around it."
+>
+> — HSF Kramer, in [2026 AI & Legal Technology: The Year In Review](https://www.jdsupra.com/legalnews/2026-ai-legal-technology-the-year-in-7386588)
+
+> "For several years, we worried about what artificial intelligence might say. This year, we started worrying about what it might do."
+>
+> — Judge Scott Schlegel, in [The Year the Questions Changed](https://judgeschlegel.substack.com/p/the-year-the-questions-changed)
+
+> "Being small, or being in Singapore, no longer keeps a firm off anyone's list."
+>
+> — Warren Tan, in [Expect more cyberattacks on firms like yours in 2027](https://loop.northbridgelab.com/p/expect-more-cyberattacks-on-firms)
+
+---
+
+## Jurisdictional Flags
+
+⚠️ **Pricing, outside capital and firm failures** — US/UK-centric
+Management services organisations, Am Law rankings and partner runs are US structures. Singapore has its own licensing review under way (Qualifying Foreign Law Practice licences renewed to end-2027) and its own limits on success-linked fees.
+
+⚠️ **Court rules and sanctions** — US-centric
+The disclosure-mandate debate, state bar rules and the Supreme Court prediction are US matters. Singapore's position is a court user guide (no advance declaration unless asked) plus personal costs orders.
+
+⚠️ **Adoption statistics** — mixed definitions
+"Use", "use or explore" and "use in workflow" give 41%, 87% and 94% in the same year. No Singapore-wide adoption figure was found.
+
+⚠️ **Junior hiring data** — different markets
+Citi and BigHand cover large US/UK firms. The Singapore figures are a job-postings tracker and a 20-firm survey, neither of which isolates AI as the cause.
+
+⚠️ **Limited regional data**
+No Singapore or ASEAN practitioner predictions list was found. ALB Asia's December issue asks teams about their biggest expected shift in 2027 and was not read.
+
+---
+
+## Alt-Counsel Angle
+
+The field describes a world with innovation teams, panel firms and procurement. Read from a one-lawyer department, the same themes become different questions:
+
+- **Prove it** is easy to say when someone else measures. A solo counsel is the user, the buyer and the evaluator.
+- **Checking becomes a budget line** assumes a budget. With one lawyer, checking is the remaining job.
+- **Labs against vendors** is good news at this end of the market: the general tool already paid for is the one peers expect to win.
+- **Security** is the theme where small size stopped being protection, on Singapore's own regulator's account.
+- **DIY building** is treated by peers as a governance risk. It is also the only route to custom tooling at $50 rather than $50K.
+
+Candidate ground where a solo-counsel list would not be "another predictions list" (from the gap analysis; to be tested against what Houfu has in mind): who pays for review once the business runs the agent, practitioner-run evals and local models, metered AI against self-built tools, small-team security, and Singapore's legal information infrastructure.
+
+---
+
+## Additional Sources for Follow-Up
+
+### Not yet read
+- [Legal Engineering 101: 4 Predictions I May Regret](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) — predictions two to four
+- Legaltech Hub scorecard and 10 predictions (paywalled)
+- Rob Toews's 2027 predictions (not published as of 29 December)
+- ALB Asia, December 2026 issue — "biggest shift you expect for your legal team in 2027"
+- Centre for Legal Innovation, 2027 Future of Law Report (primary; includes a view for sole practitioners)
+- Chief Justice's Robin Cooke Lecture, full text
+- Gartner, 2027 Leadership Vision for General Counsel
+- Salesforce's 2027 ASEAN predictions, as the direct follow-up to the "leapfrog" claim Houfu bet against
+- Vietnam AI Law commencement dates in 2027 (search result only)
+- Rest of the Legal IT Insider vendor view and the CRN Asia roundup
+
+### Leads to verify before use
+- IMDA and Scale, SG-LegalClarify benchmark
+- *Adamas v Richz* [2026] SGMC 131
+- BigHand's 41% junior-hiring figure
+- Spellbook, State of Contracts Report 2027
+- Dated events: lawnet.sg sunset on 1 December 2026; LIFT pilot closing in Q1 2027
+
+---
+
+## Research Notes
+
+- **Method:** Singapore/ASEAN searches first, then global. Roughly 20 searches restricted to the past month, 35 pages fetched. Leads also came from Houfu's reading notes; only the public sources they pointed to are recorded here. Private notes and members-only community discussions are left out of this file.
+- **Skill deviation:** The research skill expects a locked thesis and outline. This run was a survey requested before the pitch, so there is no section mapping and no "Available, not used" list yet. When a pitch exists, at most three findings from this file should change its beats.
+- **Timing:** Several regular predictors publish in early January (Artificial Lawyer resumes on 6 January). A refresh is due if drafting starts more than a week from this date.
+- **Dead ends:** A search for Jordan Furlong, Zach Abramowitz and Peter Duffy 2027 predictions returned nothing. Two Singapore LinkedIn posts surfaced by search (a year-end reflection and a Law Society Council welcome) held no predictions.
+- **Source bias:** Of the legal sources, most are vendors or vendor-adjacent. The independent ones are Global Legal Post, Reuters/Citi, Thomson Reuters Institute, Nicole Black, David Lat, Judge Schlegel, HSF Kramer and Stanford HAI.
