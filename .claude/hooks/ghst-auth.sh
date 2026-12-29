@@ -13,8 +13,9 @@ if ! command -v ghst &> /dev/null; then
   exit 0
 fi
 
-# Check if already authenticated
-if ghst auth status &> /dev/null; then
+# Check if already authenticated. `ghst auth status` exits 0 even with no site
+# configured, so look for an active site instead of trusting the exit code.
+if ghst auth status --json 2> /dev/null | grep -q '"active": *"'; then
   exit 0
 fi
 

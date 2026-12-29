@@ -20,14 +20,13 @@ Authentication happens automatically at session start via `.claude/hooks/ghst-au
 
 ### Jina AI Server
 
-Provides web search, URL reading, image search, and other Jina AI capabilities.
+Provides web search, URL reading, image search, and other Jina AI capabilities. This is Jina's official hosted server at `https://mcp.jina.ai/v1`, so there is nothing to install.
 
 **Available tools:**
 - `mcp__jina__read_url` - Extract and convert web content to markdown
 - `mcp__jina__search_web` - Search the web for information
 - `mcp__jina__search_images` - Search for images
 - `mcp__jina__search_arxiv` - Search academic papers
-- `mcp__jina__expand_query` - Expand search queries for better results
 - `mcp__jina__sort_by_relevance` - Rerank documents by relevance
 
 **Setup:**
@@ -38,6 +37,7 @@ Provides web search, URL reading, image search, and other Jina AI capabilities.
    JINA_API_KEY=your_api_key_here
    ```
    `.mcp.json` references it as `${JINA_API_KEY}`.
+3. In a Claude Code cloud environment, set `JINA_API_KEY` in the environment's variables and add `mcp.jina.ai` to its allowed hosts.
 
 ## Adding New MCP Servers
 
@@ -65,4 +65,4 @@ Provides web search, URL reading, image search, and other Jina AI capabilities.
 ## References
 
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/)
-- [Jina MCP Server](https://github.com/jina-ai/mcp-server-jina)
+- [Jina MCP Server](https://github.com/jina-ai/MCP)
