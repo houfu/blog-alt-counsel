@@ -316,3 +316,16 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - Synced from the Ghost draft (`updated_at` 2026-12-29T00:52:07.000Z): the bold on "each", the double space, the repeated "for now", and the missing space after "start." are fixed in his text.
 - Houfu on the remaining pre-flight points: "ok i think the rest are fine". The Swiss article link text and the opening stay as he wrote them.
 - The alt text on the two charts is in the repo only; Ghost still has none on them or on the feature image.
+
+## 2026-12-29: published
+
+- Live, members-only, at https://www.alt-counsel.com/does-your-agent-need-a-legal-database/ (`published_at` 2026-12-29T00:53:57Z). The repo matches Ghost block for block. Logged out, the page loads and nothing after the members-only break shows.
+- Alt text is now in Ghost on both charts and the feature image, so the earlier entry saying it isn't is out of date. Feature image: a fisherman casting a net.
+- **Published as he wrote it, after the pre-flight list:** the opening's "on the internet", the Swiss article's link text, no mention that Hertner runs OpenCaseLaw, "nobody has tested". Settled: don't raise again on this post.
+- **Possible correction:** "the same model using web search alone" in the OpenAI paragraph should be "the general model".
+- **Not checked by Claude:** the Statutes Online terms (3am to 7am), and whether the ChatGPT and LinkedIn links open logged out.
+
+### For next time
+
+- What an agent can reach was the finding that changed the post, and it came from his own run of the skill, after the pitch was approved. Ask for a real run before drafting.
+- Three sessions worked on this post. The Ghost sync needs the "alt-counsel" cloud environment, which has the credentials: start there.
