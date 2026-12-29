@@ -299,3 +299,7 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - Claude asked whether LawNet as "the equaliser" for small firms (September post) still matters here. Houfu: "yeah im looking at that from those stakes and it feels that this need is ignored. i noted that in the recent law society elections there was a proposal to form a cabal to negotiate prices with law tech providers". He then supplied Jimmy Yim SC's post as the source.
 - Claude advised against "cabal" in print. Nothing has been added to the post: he edits in Ghost.
 - **Open:** who is ignoring the need; whether the good-law idea returns or the pitch's protected line is dropped (the PR check fails until then); alt text for two images.
+
+## 2026-12-29: second sync from Ghost
+
+- Body, excerpt and feature image synced word for word from the Ghost draft (`updated_at` 2026-12-29T00:46:50.000Z, still a draft); only the LawNet section and the excerpt changed in wording. Ghost was only read.

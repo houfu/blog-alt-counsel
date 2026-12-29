@@ -1,5 +1,5 @@
 ---
-title: 'Does Your Agent Need a Legal Database?'
+title: Does Your Agent Need a Legal Database?
 slug: does-your-agent-need-a-legal-database
 tags:
   - AI
@@ -10,10 +10,13 @@ status: draft
 featured: false
 github_folder: database-beat-the-agent
 custom_excerpt: >-
-  Agents do better at legal questions when they can look things up. I went
-  looking for proof that they need a commercial legal database to do it, and
-  couldn't find any.
-post_id: "6b2d4a3ac8b34a0001c54f54"
+  Agents do better at legal work when they can look things up. But do they need
+  a commercial legal database, or is the web enough? I looked for proof, found
+  less than I expected, and ended up with a prompt, a problem with official
+  sources, and a question for LawNet.
+post_id: 6b2d4a3ac8b34a0001c54f54
+feature_image: >-
+  https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/photo-1542722577-bdee40a0ee89.jpeg
 ---
 
 Most of the year so far I've been fighting about harnesses — the programs which run the loop and call the tools on the model. In June, I ran a legal benchmark on two of them and the same model, for over 2200 runs in total, and my stack was 10 points behind the default one.
@@ -113,8 +116,10 @@ Having all the judgments, legislation and books you need to practise law is grea
 
 [Will LawNet become Just A Bigger Bookcase?](https://www.alt-counsel.com/the-bigger-bookcase/?ref=does-your-agent-need-a-legal-database)
 
-The studies above show that having access to the broader net counts, and if you can get the agent to figure out what to do with the broad (and somewhat unreliable) nature of the information it found, then good enough is within reach.
+The studies above show that having access to the broader net counts, and if you can get the agent to figure out what to do with the broad (and somewhat unreliable) nature of the information it found, then I think good enough for a first pass is within reach.
 
-All these challenges mean that a service like LawNet needs to prove that it can provide more than a curated list of reading materials. To be fair, LawNet recently implemented citator features across all its databases and allowed some commercial agents to API access. So it seems that we are going to need some time before LawNet gets anywhere close to letting your agents into their service. In the meantime, I would suggest that the net is a great place to start.
+All these challenges mean that a service like LawNet needs to prove that it can provide more than a curated list of reading materials. To be fair, LawNet has introduced a citator, which tells you how later cases and materials treated a judgment. Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that. LawNet is also [piloting API access](https://sal.org.sg/articles/singapore-academy-of-law-announces-legalweek-asia-partnership-with-law-com-to-build-asias-flagship-legaltech-conference-unveils-ai-powered-lawnet-upgrades-at-techlaw-fest-2026/) for selected legal tech platforms. But it is going to take some time before LawNet gets anywhere close to letting your own agent in.
 
-If you are a solo counsel or working in a small team, you can try the prompt on any agent that can access the web today (including a chatbot with web access enabled). Choose a question you already know the answer to and ask it once with the prompt and once without. See what it found and what it sourced. I am curious to hear how it does for you.
+For a small firm, LawNet was the equaliser. Now smaller firms need help just to afford the AI tools. Jimmy Yim SC, who was recently elected to the Law Society's Council, [has proposed](https://www.linkedin.com/feed/update/urn:li:activity:7540615227789389824/) collective bargaining with AI providers to bring down the cost for smaller firms and sole practitioners. But a cheaper agent still can't open LawNet, and that part of the need feels ignored.
+
+In the meantime, I would suggest that the net is a great place to start.If you are a solo counsel or working in a small team, you can try the prompt on any agent that can access the web today (including a chatbot with web access enabled). Choose a question you already know the answer to and ask it once with the prompt and once without. See what it found and what it sourced. I am curious to hear how it does for you.
