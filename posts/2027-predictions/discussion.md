@@ -12,6 +12,23 @@ No framing or scope decisions yet. Houfu's three predictions are recorded below 
 
 These are the user's own words. Any rewording from here on is a decision to log.
 
+### Decision: Prediction 3 is about the user's personality (2026-12-29, Session 1)
+
+**Claude's Analysis:**
+- "Skills" became a product noun in 2026, so the sentence could mean the AI's personality or the person's. Claude set out both readings with the evidence for each.
+
+**Claude's Recommendation:**
+None. Claude noted that the AI reading would chain the three predictions together, and asked.
+
+**User Decision:**
+The personality of the user, lawyers included.
+
+**Rationale:**
+Not given beyond the clarification.
+
+**Outcome:**
+✅ Research on prediction 3 redone for this reading. The field says "judgment" and treats it as teachable; "personality" is the distinctive and harder claim. Singapore's response so far (AIxLegal, competency framework, possible AI CPD points) is all skills-based, which is both the local angle and a framing risk.
+
 ### Decision: Survey before pitch (2026-12-29, Session 1)
 
 **Claude's Analysis:**
@@ -83,13 +100,13 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - ✅ Worked: gap list gives a first answer to the differentiation question for the pitch: almost nothing for solo counsel, no Singapore practitioner list, few self-scorers
 - ✅ Worked: prediction 1 has strong 2026 evidence and a Singapore angle (the Ministry of Law's Copilot module for small firms)
 - Open: prediction 2 runs against the field and carries two bets (hype recedes; builders lose room); "hiding" has three readings
-- Open: prediction 3 is ambiguous between the AI's personality and the lawyer's; "skills" is now a product noun
+- Settled: prediction 3 means the user's personality, lawyers included (see audit trail). Open: whether it decides who uses AI or how good the result is, and which traits
 - ❌ Didn't: Legal Engineering 101 is paywalled after the first of four predictions, in the email too; Legaltech Hub's scorecard is paywalled; Rob Toews's 2027 list was not yet published
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new)
 
 ### Next Steps
-- Brainstorming, one question at a time: first, which reading of prediction 3
+- Brainstorming, one question at a time: next, what personality decides in prediction 3 (use or results)
 - Then what "hiding" means in prediction 2, and what lived experience sits behind each prediction (Houfu supplies it)
 - Give each prediction a test that can be scored in December 2027, then pitch
 - Refresh research if drafting starts after 5 January 2027; several regular predictors publish in early January

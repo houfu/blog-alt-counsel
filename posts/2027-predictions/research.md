@@ -369,19 +369,37 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 
 ### Prediction 3: Personality, not skills
 
-**Ambiguous as given.** "Skills" became a product noun in 2026: Microsoft counts "more than 20 legal-specific skills" and OpenAI "47 custom skills". Two readings:
+**Clarified by Houfu (29 Dec):** the personality of the user, lawyers included. Not the AI's.
 
-**Reading A, the AI's personality.** When four platforms ship near-identical skills, how a model behaves is what is left to choose on.
-- For: LawNext's "essentially the same model" observation; The Information, "Customers Can Switch Models Easily. They're Choosing Anthropic Anyway" (10 Dec, headline and snippet only).
-- Tension: Paulina Grnarova's "Models are cheap" treats models as interchangeable. Reading A says they are not.
-- No legal peer in the survey predicts this.
+"Skills" here means AI skills: prompting, building, certificates, tool training.
 
-**Reading B, the lawyer's personality.** AI skills (prompting, building, certificates) stop being the differentiator; who the lawyer is does.
-- For: the junior-pipeline theme; CLI's "human judgement will be the differentiator"; Gallup (1 Dec, snippet) finds two-thirds of employers say AI changed what they look for in entry-level hires without reducing the value of durable human skills; the Thomson Reuters Institute ran a piece on lawyer personality traits and AI resistance (15 Dec, snippet).
-- Against: Gartner expects 75% of hiring processes to include AI proficiency tests or certifications by 2027 (snippet).
-- Peers say "judgment", not "personality". Judgment is something peers believe can be taught on purpose. Personality is a harder claim.
+**What the field says instead:** judgment, taste and critical thinking, and it treats all three as skills to be taught.
+- Legal peers: "teach judgment on purpose" (LexisNexis); redesigned first-year programmes (Tom Martin); "human judgement will be the differentiator" (CLI, 90% rate human review very or extremely important).
+- General: Ethan Mollick names taste as a human differentiator ([The Overhang](https://www.oneusefulthing.org/p/the-overhang), 18 Sep, snippet). Microsoft's 2026 Work Trend Index respondents put quality control of AI output (50%) and critical thinking at the top of the human skills that matter more (snippet). NPR, 2 Dec: "New hires need critical-thinking skills more than AI tricks" (headline).
+- The distinctive part of the prediction is the word. Judgment and taste are trainable on the field's account. Personality is a trait, so the claim implies training will not close the gap.
 
-**What would make it checkable:** depends on the reading.
+**Support for the trait reading:**
+- ⚠️ [Thomson Reuters Institute, 15 Dec](https://www.thomsonreuters.com/en/institute/articles/lawyer-personality-traits) (read in full): "Many firms treat AI adoption as a training problem, but Dr. Richard's research points to a deeper obstacle." Dr Larry Richard, a psychologist who studies lawyers, locates the obstacle in the threat response to constant uncertainty and in lawyers' low resilience. He names abstract reasoning and urgency as the lawyer traits AI feeds. He also reports, from client anecdotes, that billable hours have risen since AI arrived, largely from verification.
+- 🌍 Studies on the Big Five and generative AI: openness, conscientiousness and extraversion predict use, neuroticism predicts less (Jiang 2026; snippet). MIT Sloan reported on 31 August that pairings of human and AI personalities change the quality of work (snippet). Neither is about lawyers.
+- Training has a weak record on its own terms: 49% of employees taught themselves AI in the past year and 16% received formal company training (Cegos 2026, via a statistics digest; snippet).
+
+**Evidence against:**
+- Skills demand is rising, not falling. Job postings requiring AI fluency rose nearly sevenfold in two years (McKinsey Global Institute, January 2026; snippet). Gartner expects 75% of hiring processes to include AI proficiency tests or certifications by 2027 (snippet). The AI certification market passed $4 billion in 2026 (snippet).
+- Gallup (1 Dec, snippet) finds employers still value durable human skills most, which supports "not AI skills" but says skills, not personality.
+
+✅ **Singapore, where the prediction cuts against the institutional response:**
+- AIxLegal by SAL launched on 20 August 2026, supported by IMDA, to equip lawyers "with the skills to use AI tools practically and responsibly"; AIxLegal by SCCA covers in-house counsel ([IMDA](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-ai-fluency-programmes-for-legal-professionals), snippet).
+- SAL has a competency framework and the Ministry of Law is considering CPD points earmarked for AI (otp.sg).
+- Every one of these is a skills answer.
+
+**Framing risk:** A post saying "not skills" lands months after SAL, SCCA and IMDA launched skills programmes. It could read as a criticism of them unless the post says what training is still for.
+
+**Open:**
+- Whether personality decides who uses AI at all, or how good the result is once they do. The evidence differs: Richard and the Big Five studies are about use; Mollick's taste argument is about results.
+- Which traits.
+- What a reader does with a claim about traits. The blog offers frameworks, and "be a different person" is not one.
+
+**What would make it checkable:** not yet defined. A trait claim is harder to score than a market claim.
 
 ### Sources added for Part 5
 
@@ -395,7 +413,11 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 | [Firms look to cut down on token spending](https://finance.yahoo.com/technology/ai/articles/firms-look-cut-down-token-223140151.html) — Yahoo Finance | 23 Dec | Snippet | ⚠️ |
 | [Customers Can Switch Models Easily. They're Choosing Anthropic Anyway](https://www.theinformation.com/newsletters/applied-ai/customers-can-switch-models-easily-choosing-anthropic-anyway) — The Information | 10 Dec | Snippet | ⚠️ |
 | [AI Is Changing Hiring, but Human Skills Still Valued Most](https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx) — Gallup | 1 Dec | Snippet | ⚠️ |
-| [What do a lawyer's personality traits reveal about AI resistance?](https://www.thomsonreuters.com/en/institute/articles/lawyer-personality-traits) — Thomson Reuters Institute | 15 Dec | Snippet | ⚠️ |
+| [What do a lawyer's personality traits reveal about AI resistance?](https://www.thomsonreuters.com/en/institute/articles/lawyer-personality-traits) — Thomson Reuters Institute | 15 Dec | Full | ⚠️ |
+| [New AI Fluency Programmes for Legal Professionals](https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/new-ai-fluency-programmes-for-legal-professionals) — IMDA | 20 Aug | Snippet | ✅ |
+| [What personality pairings most improve human–AI collaboration](https://mitsloan.mit.edu/press/what-personality-pairings-most-improve-human-ai-collaboration) — MIT Sloan | 31 Aug | Snippet | ⚠️ |
+| [The Overhang](https://www.oneusefulthing.org/p/the-overhang) — Ethan Mollick | 18 Sep | Snippet | ⚠️ |
+| [Human skills will matter more than ever in the age of AI](https://www.mckinsey.com/mgi/media-center/human-skills-will-matter-more-than-ever-in-the-age-of-ai) — McKinsey Global Institute | 6 Jan | Snippet | 🌍 |
 
 ---
 
