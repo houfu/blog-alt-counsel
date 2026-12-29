@@ -303,3 +303,10 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 ## 2026-12-29: second sync from Ghost
 
 - Body, excerpt and feature image synced word for word from the Ghost draft (`updated_at` 2026-12-29T00:46:50.000Z, still a draft); only the LawNet section and the excerpt changed in wording. Ghost was only read.
+
+## 2026-12-29: pre-flight checks
+
+- The pitch now follows his Ghost text: protected line back to the 24 December wording, word budget 1600, eval beat dropped. Raising the budget was Claude's call; he can reverse it by cutting.
+- Alt text is in the repo but **not yet in Ghost**. Claude wrote it from the captions without seeing the charts.
+- Checked against the Swiss article: the 14.7 points, the real title ("matters more than"), no web search condition, and Hertner's disclosure in Appendix A.
+- **Raised with him, not changed:** "on the internet" in the opening; no mention that Hertner runs OpenCaseLaw; "the same model" for OpenAI; the article's title; the "2 out of 10" sentence; two paragraphs joined at the end; small slips.

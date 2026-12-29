@@ -1,11 +1,11 @@
 ---
-word_budget: 1500          # was 1300; raised 25 Dec 2026 to track his finished voice desk text (1,569 words). Claude may not cut his prose.
+word_budget: 1600          # was 1300, then 1500; raised 29 Dec 2026 to track his Ghost text (1,723 words). Claude may not cut his prose.
 budget_tolerance: 10
 primary_audience: marcus
 secondary_audience: [sarah]
 thesis_keywords: [web, database, LawNet]
-# 25 Dec 2026: tracks his finished voice desk text. Was: "Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that."
-protected_lines: ["Deciding whether a case is still good law is not straightforward from a search engine, and it'd be nice if my agent could do this."]
+# 29 Dec 2026: back to the 24 Dec wording, which he pasted into Ghost. The voice desk version ("Deciding whether a case is still good law is not straightforward...") is gone from his text.
+protected_lines: ["Whether a case is still good law is hard to work out from a web search, and I'd love my agent to have that."]
 voice: {lane: learning-in-public, moves: [specific-lived-numbers, return-to-solo-counsel]}
 interrogation:
   diagnosis: "The first pitch read the Swiss study as proof that connecting a legal database is the lever. Houfu tested that: it compares databases with nothing, and SG-LegalClarify compares web search with nothing. Neither shows a legal database beats the web."
@@ -45,7 +45,7 @@ A Swiss study gave agents legal databases and their scores jumped. A Singapore b
 - **I couldn't find proof that you need Westlaw or Lexis (210w):** the gap, three closest studies.
 - **Tell the agent what the web is for (380w):** the skill's rule, his run on the Workplace Fairness Act, Raymond Sun's test, the prompt.
 - **The official source has to let the agent in:** the Statutes Online error in his run, its terms, his view on official sites and agents, what Zeeker covers. Added 24 December after his run of the skill; it takes its words from the beats around it, inside the same budget.
-- **What LawNet has to prove (300w):** the citator, the case for opening, the eval, soft close.
+- **What LawNet has to prove (400w):** the citator and good law, the pilot API, small firms and the equaliser, soft close. (29 December 2026: he cut the eval.)
 
 ## Out of scope
 

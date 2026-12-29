@@ -33,7 +33,7 @@ It does show how much more effective the agent can get by looking things up on t
 
 Joel Niklaus and Jonas Hertner recently published an article titled [The legal database is more important than the agent harness](https://huggingface.co/blog/joelniklaus/lexam-hard-agents). They used one open-source model, Qwen 3.8 27B (one of my favourites), in five harnesses and then fed them 518 hard law exam questions.
 
-![](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/image-3.png)
+![Chart of average scores for five agent harnesses on 518 legal tasks, without a legal server and with OpenCaseLaw. Every harness gains at least 14.7 points with OpenCaseLaw.](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/image-3.png)
 
 Average score of each harness without a legal server (hollow) and with OpenCaseLaw (filled). Capped lines show 95% bootstrap intervals, estimated by repeatedly sampling from the 518 tasks. Each arrow marks a harness's gain from OpenCaseLaw, given in points on the right. The dashed line is the single model call without tools. [[Source](https://huggingface.co/blog/joelniklaus/lexam-hard-agents)]
 
@@ -41,7 +41,7 @@ With [OpenCaseLaw](https://opencaselaw.ch/?lang=en), an open record of Swiss law
 
 The value of Web search is also demonstrable closer to home. The headline finding of [SG-LegalClarify](https://www.imda.gov.sg/resources/blog/blog-articles/imda-and-scale-advance-ai-evaluation-with-new-legal-reasoning-benchmark) is that models frequently fail to recognise when they need more information and leave substantial room for improvement when tested in question answering for the Singapore legal jurisdiction. However it is also clear from its findings that plain, native web search does improve performance. **19 models improved from 53.8% to 63.0% on average in meeting the mandatory marking criteria on the Singapore benchmark from IMDA and Scale**.
 
-![](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/CleanShot-2026-12-25-at-12.09.31-PM.png)
+![Chart of SG-LegalClarify results for 19 AI models with and without web search. All 19 improve with web search, by varying amounts.](https://storage.ghost.io/c/33/4e/334edc26-d66c-4112-a0d8-6528c3cd17c4/content/images/2026/12/CleanShot-2026-12-25-at-12.09.31-PM.png)
 
 SGLegalClarify's results show that all 19 models improve with web search with varying gains. [Source: [https://arxiv.org/pdf/2611.19643](https://arxiv.org/pdf/2611.19643)]
 
