@@ -279,3 +279,17 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - **His to fix in the Ghost editor:** the three paragraphs split around bookmark cards (Zeeker, the pilot API, the eval), the block quote that arrived as a ">" paragraph, and the three plain link lines (Swiss study, regulatory skill, techieray lab) if he wants cards.
 - **Not done:** the commit and the push to PR #59 wait for his word. The converter fix is a proposed session, not started.
 - Expect the Ghost text to diverge from the repo from here: he said he will fix the flagged lines himself.
+
+## 2026-12-29: synced his Ghost edits back to the repo
+
+- Body copied word for word from the Ghost draft (post id `6b2d4a3ac8b34a0001c54f54`, `updated_at` 2026-12-29T00:00:32.000Z, still a draft, visibility members). Ghost was only read. Frontmatter needed no changes. The text matches Ghost's once formatting is stripped.
+- **His wording changes since b7b912e (user decisions, not evaluated here):**
+  - Opening: unchanged. A members-only break now follows the heading "Looking things up works".
+  - Looking things up works: the score table is replaced by a captioned chart; the Swiss article is an inline link instead of a card; "my favourite" is "one of my favourites"; OpenCaseLaw is introduced as "an open record of Swiss law similar to Zeeker"; the gain is "astronomical to say the least"; the comparison with his June finding is gone. The SG-LegalClarify paragraph is rewritten around its headline finding, with a second captioned chart. The "A word of caution" paragraph (blog post, AI marking, Hertner's interest, his own database) is gone.
+  - Westlaw or Lexis: "LawNet" is now "a specialised legal database (like LawNet)", "less known" is "less familiar". The point about sources being reliable and correct moved to open the next section, with "An obvious fix: tell an agent to check it."
+  - Tell the agent: "I help maintain LQ.AI" is now "I contributed `$my-lq-moment` to that plugin"; the skill and his Workplace Fairness Act run are linked inline; the techieray training lab link is gone; the note that the compact prompt is untested and that the comments on cases are his is replaced by a pointer to the LQ Plugin. The prompt is unchanged.
+  - Official source: "in 2027 things will be different"; adds security and load as reasons for blocking; Zeeker now links to data.zeeker.sg, statutes are "something I am working on", and other Singapore law sites are mentioned.
+  - What LawNet has to prove: rewritten. The good-law sentence, the case for opening to agents, the pilot API link and the eval paragraph are gone. The closing paragraph is unchanged.
+- **Not representable in markdown:** the two image captions are plain paragraphs under their images; bookmark card metadata and trailing spaces are dropped.
+- **Lint: 1 error, 1 warning, left alone.** The pitch's `protected_lines` sentence ("Deciding whether a case is still good law...") is no longer in his text, so the pitch needs amending or he restores the line. Both images have empty alt text, as on Ghost.
+- Ghost's copy has no "View on GitHub" footer.
