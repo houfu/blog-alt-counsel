@@ -101,3 +101,9 @@ From search extracts and a third-party review; the site is blocked in this sessi
 - Whether an agent opening one page for a question is "extraction" is unclear. kevanwee/sg-legalresearch-skill (reviewed 20 October 2026) reads the terms as having no exemption for agents, but allows it as the maintainer's own policy.
 - The same review and LegalQuants' `sg.md` report 403 errors.
 - eLitigation: that review says its terms give no permission for automated access.
+
+## Group buying of legal AI tools for small firms
+
+- **Jimmy Yim SC, LinkedIn, December 2026** (screenshot from Houfu, 29 December 2026): submitted two papers to the Law Society Council on 7 and 9 December 2026. One objective: "Collective bargaining with reputable AI providers to secure reduced costs for legal AI tools for members, particularly smaller firms and sole practitioners." He says the proposals may or may not be accepted. https://www.linkedin.com/feed/update/urn:li:activity:7540615227789389824/
+- Background, search extracts only: Mohamed Ibrahim Mohamed Yakub, on the same slate, campaigned on group access to technology tools (https://lawsoccouncil2027.com/meet-the-slate). Yim was elected in October 2026; Ibrahim is not on the Law Gazette's list of new members.
+- **Unconfirmed:** a 2025 Law Society survey (55 respondents) where 80% were reportedly interested in negotiating bulk discounts together.

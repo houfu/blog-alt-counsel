@@ -293,3 +293,9 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 - **Not representable in markdown:** the two image captions are plain paragraphs under their images; bookmark card metadata and trailing spaces are dropped.
 - **Lint: 1 error, 1 warning, left alone.** The pitch's `protected_lines` sentence ("Deciding whether a case is still good law...") is no longer in his text, so the pitch needs amending or he restores the line. Both images have empty alt text, as on Ghost.
 - Ghost's copy has no "View on GitHub" footer.
+
+## 2026-12-29: the stakes in the LawNet section
+
+- Claude asked whether LawNet as "the equaliser" for small firms (September post) still matters here. Houfu: "yeah im looking at that from those stakes and it feels that this need is ignored. i noted that in the recent law society elections there was a proposal to form a cabal to negotiate prices with law tech providers". He then supplied Jimmy Yim SC's post as the source.
+- Claude advised against "cabal" in print. Nothing has been added to the post: he edits in Ghost.
+- **Open:** who is ignoring the need; whether the good-law idea returns or the pitch's protected line is dropped (the PR check fails until then); alt text for two images.
