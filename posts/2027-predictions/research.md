@@ -3,7 +3,7 @@
 **Date:** 29 December 2026
 **Query:** Survey what peers have predicted for legal tech / legal AI in 2027 to date, group the predictions into themes, and compare with 2026 predictions (Houfu's five and the wider field).
 **Regional Focus:** Singapore/ASEAN first, then global
-**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu has predictions in mind that are not recorded here.
+**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5.
 
 ---
 
@@ -49,7 +49,7 @@ Regional context: ✅ Singapore/ASEAN | ⚠️ US/UK/EU-centric | 🌍 Global or
 | [Legal AI in 2027: Five Predictions for the Legal Office](https://www.lexisnexis.com/news/en/five-predictions-for-the-legal-office-in-2027) — LexisNexis | 2 Dec | Full | ⚠️ | Vendor. In-house angle |
 | [2027 Legal Tech Trends Report](https://www.netdocuments.com/blog/context-lives-here-the-2027-legal-tech-trends-report-is-live) — NetDocuments | 8 Dec | Full | ⚠️ | Vendor. Seven trends |
 | [Legal Tech Trends 2027: Legal AI Has to Prove It Worked](https://www.haqq.ai/blog/legal-tech-trends-2027) — HAQQ | 21 Dec | Partial | 🌍 | Vendor. 19 trends; useful as a statistics digest |
-| [4 Predictions I May Regret](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) — Legal Engineering 101, Elly Meenan | 24 Dec | Partial | ⚠️ | Only the first of four predictions retrieved |
+| [4 Predictions I May Regret](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) — Legal Engineering 101, Elly Meenan | 24 Dec | Partial | ⚠️ | Free preview only, on the web and in the emailed edition: the first of four predictions ("The Great Unsubscribe"). Predictions two to four are paywalled |
 | [The Year the Questions Changed](https://judgeschlegel.substack.com/p/the-year-the-questions-changed) — Judge Scott Schlegel | 28 Dec | Partial | ⚠️ | Year-end reflection from the bench; no numbered forecast in the part read |
 | [From MCP to MSOs: Grading My 2026 Legal Tech Predictions and Calling 2027](https://www.legaltechnologyhub.com/contents/from-mcp-to-msos-grading-my-2026-legal-tech-predictions-and-calling-2027) — Legaltech Hub | Dec | Not read | ⚠️ | Paywalled. A scorecard plus 10 predictions exists |
 
@@ -312,6 +312,93 @@ Predictions that capability would improve came true, often by more than predicte
 
 ---
 
+## Part 5: Houfu's three predictions against the survey
+
+Shared on 29 December 2026, after the survey. Recorded as given:
+
+1. The battle for Legal Tech in 2027 is now Microsoft against everyone else.
+2. The Legal builder goes back to hiding (less focus and hype around AI).
+3. Personality, not skills, becomes important in AI.
+
+This part tests each against Parts 1 to 4 and a targeted search. It is a test, not a pitch. Sources added for this part are listed at the end of it.
+
+### Prediction 1: Microsoft against everyone else
+
+**What 2026 supplied** ([LawNext, 15 Oct 2026](https://www.lawnext.com/2026/10/microsoft-launches-copilot-for-legal-becoming-the-fourth-ai-giant-in-five-months-to-build-out-a-legal-vertical.html), read in full, ⚠️):
+- Microsoft released a Legal Agent in Word on 30 April (early-access programme) and made Copilot for Legal generally available on 15 October: more than 20 legal-specific skills in Word and Cowork, plus plugins from more than two dozen legal tech partners.
+- It was the fourth AI company in five months to launch a legal offering, after Anthropic's Claude for Legal (12 May), Google's Gemini Enterprise for Legal (25 August) and OpenAI's Astra for Law (17 September). Amazon Quick for Legal went live on 15 July (snippet).
+- "All four follow essentially the same model": legal skills or agents, connectors into specialist products, and a promise that lawyers need not leave the platform.
+- "What sets Microsoft's offering apart is the obvious, which is that lawyers already live in Word."
+- Microsoft's own numbers from six months of the Legal Agent: more than 1,800 users, nearly 100,000 edits, about seven in ten suggestions kept. No independent benchmark result was released.
+- Clyde & Co says Copilot adoption is approaching 90% and every colleague gets a premium licence.
+
+**Peer support:** John Craske ("Microsoft wins the quiet majority"), Matt Pollins ("Microsoft Copilot makes a comeback"), Elly Meenan ("Could we achieve the same outcome with something we already own?"). The 2026 scorecard's P1 verdict is first-hand evidence for the same claim.
+
+**Where peers frame it differently:** The field's version is labs against vendors, with Microsoft as one of four or five platforms. Richard Tromans calls it a "battle for centrality" among OpenAI, Anthropic, Google, Microsoft and Amazon. Kira Unger's "second AI" line names Claude, ChatGPT and Gemini, not Copilot. Making Microsoft the single pole is the distinctive part.
+
+**Complications to test before pitching:**
+- Much of "everyone else" is already inside Microsoft. Harvey, Legora and DeepJudge are Copilot partner plugins, and Harvey has been available inside Microsoft 365 Copilot since June. OpenAI made ChatGPT for Word generally available. The contest may be inside Word, not against it.
+- The visible holdouts are the research publishers. Westlaw, CoCounsel and LexisNexis are absent from Microsoft's partner list and present with one or more of the other three.
+- "Comeback" (Pollins) implies Copilot was behind in 2026. The peers predict the win; they do not report it.
+- Teams on Google Workspace face a different incumbent.
+
+✅ **Singapore:** The Ministry of Law, Lupl and Microsoft launched "Copilot for SG Law Firms" on the Legal Technology Platform on [11 September 2024](https://www.mlaw.gov.sg/newsroom/news/enhanced-productivity-for-law-firms-in-singapore-with-the-legal-technology-platform) (snippet). The Ministry's 2026 guide names Microsoft Copilot among basic tools at its first adoption stage (snippet). The Singapore Academy of Law's prompt engineering guide was developed with Microsoft (Chief Justice's lecture). For small Singapore firms, Microsoft is already the officially supported default.
+
+**What would make it checkable:** not yet defined. Candidates: a research publisher joins Microsoft's partner list; a specialist vendor repositions as a Copilot plugin first; Microsoft publishes legal usage that exceeds a named specialist's.
+
+### Prediction 2: The legal builder goes back to hiding
+
+**This runs against the field.** Electra Japonas expects vibecoding to spread through legal teams. Harvey's Omar Puertas expects the Legal Engineer to become a standard role. Raymond Blyd expects legal engineers to have a good year. Global Legal Post put "DIY" in its year-review headline. Hackathons continue, including a LexisNexis Asia AI Hackathon in 2026 (snippet).
+
+**Threads that support it:**
+- Platforms now ship what builders made by hand. Microsoft's 20-plus legal skills cover playbook review and tracked-change redlining; OpenAI launched with 47 custom skills and nine community plugins.
+- Maintenance. Jennifer Hill: "DIY builds the front door, but not the whole house." Judge Schlegel: "My agents were holding me hostage." Elly Meenan, on operationalising a contract-review build across a company: "But now you're now building a legal tech company?"
+- Metering. Meta will give employees monthly token budgets from January 2027; McKinsey will limit staff AI spending to reduce "mindless" token usage; Uber capped agentic coding tools at $1,500 per person per tool per month; Apple reportedly lowered daily caps from $300 to $200 (all snippets). IDC's Ryan O'Leary expects the same in law.
+- Lockdown. Paul Walker expects cyber incidents to slow AI rollouts; Forrester expects one in three large APAC enterprises to find at least ten unmanaged employee-built agents.
+- Money. Blyd also expects funding to stall and vibe-coded startups to collapse.
+
+**Two different bets sit in the one sentence:**
+- *Hype recedes.* This is the kind of call that lost in 2026. Rob Toews scored his "AGI discourse fades" prediction as his most wrong; adoption overshot; Anthropic listed in November. Evidence the other way exists (public backlash, token caps) but it is thinner.
+- *Builders lose room or visibility.* This is a call about institutional behaviour, the kind that held in 2026.
+
+**Open:** what "hiding" means. Three readings fit the evidence differently: less visibility (the attention moves on, building continues quietly), less permission (budgets and security push building out of sight), or less need (the installed tool is good enough).
+
+**Framing risk:** The blog's lawyer-builder readers are the subject. A builder community could read the sentence as dismissal.
+
+**What would make it checkable:** not yet defined.
+
+### Prediction 3: Personality, not skills
+
+**Ambiguous as given.** "Skills" became a product noun in 2026: Microsoft counts "more than 20 legal-specific skills" and OpenAI "47 custom skills". Two readings:
+
+**Reading A, the AI's personality.** When four platforms ship near-identical skills, how a model behaves is what is left to choose on.
+- For: LawNext's "essentially the same model" observation; The Information, "Customers Can Switch Models Easily. They're Choosing Anthropic Anyway" (10 Dec, headline and snippet only).
+- Tension: Paulina Grnarova's "Models are cheap" treats models as interchangeable. Reading A says they are not.
+- No legal peer in the survey predicts this.
+
+**Reading B, the lawyer's personality.** AI skills (prompting, building, certificates) stop being the differentiator; who the lawyer is does.
+- For: the junior-pipeline theme; CLI's "human judgement will be the differentiator"; Gallup (1 Dec, snippet) finds two-thirds of employers say AI changed what they look for in entry-level hires without reducing the value of durable human skills; the Thomson Reuters Institute ran a piece on lawyer personality traits and AI resistance (15 Dec, snippet).
+- Against: Gartner expects 75% of hiring processes to include AI proficiency tests or certifications by 2027 (snippet).
+- Peers say "judgment", not "personality". Judgment is something peers believe can be taught on purpose. Personality is a harder claim.
+
+**What would make it checkable:** depends on the reading.
+
+### Sources added for Part 5
+
+| Source | Date | Read | Region |
+|---|---|---|---|
+| [Microsoft Launches Copilot for Legal, Becoming the Fourth AI Giant in Five Months to Build Out a Legal Vertical](https://www.lawnext.com/2026/10/microsoft-launches-copilot-for-legal-becoming-the-fourth-ai-giant-in-five-months-to-build-out-a-legal-vertical.html) — LawNext | 15 Oct | Full | ⚠️ |
+| [Introducing Microsoft Copilot for legal](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246) — Microsoft | 15 Oct | Snippet | 🌍 |
+| [Microsoft Launches Its Own Legal Agent For Word](https://www.artificiallawyer.com/2026/04/30/microsoft-launches-its-own-legal-agent-for-word) — Artificial Lawyer | 30 Apr | Snippet | ⚠️ |
+| [Enhanced Productivity for Law Firms in Singapore with the Legal Technology Platform](https://www.mlaw.gov.sg/newsroom/news/enhanced-productivity-for-law-firms-in-singapore-with-the-legal-technology-platform) — Ministry of Law | 11 Sep 2024 | Snippet | ✅ |
+| [Meta Sets Monthly AI Token Budgets for Employees](https://www.technology.org/2026/12/17/meta-monthly-ai-token-budgets-employees-january-five-role-groups) — Technology.org | 17 Dec | Snippet | ⚠️ |
+| [Firms look to cut down on token spending](https://finance.yahoo.com/technology/ai/articles/firms-look-cut-down-token-223140151.html) — Yahoo Finance | 23 Dec | Snippet | ⚠️ |
+| [Customers Can Switch Models Easily. They're Choosing Anthropic Anyway](https://www.theinformation.com/newsletters/applied-ai/customers-can-switch-models-easily-choosing-anthropic-anyway) — The Information | 10 Dec | Snippet | ⚠️ |
+| [AI Is Changing Hiring, but Human Skills Still Valued Most](https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx) — Gallup | 1 Dec | Snippet | ⚠️ |
+| [What do a lawyer's personality traits reveal about AI resistance?](https://www.thomsonreuters.com/en/institute/articles/lawyer-personality-traits) — Thomson Reuters Institute | 15 Dec | Snippet | ⚠️ |
+
+---
+
 ## Statistics & Data Points
 
 - **87% of corporate legal departments use generative AI, up from 44%** — FTI Consulting and Relativity General Counsel Report, 11 March 2026, via HSF Kramer and HAQQ | ⚠️
@@ -412,7 +499,7 @@ Candidate ground where a solo-counsel list would not be "another predictions lis
 ## Additional Sources for Follow-Up
 
 ### Not yet read
-- [Legal Engineering 101: 4 Predictions I May Regret](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) — predictions two to four
+- [Legal Engineering 101: 4 Predictions I May Regret](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) — predictions two to four are behind the paywall; the emailed edition is the same free preview
 - Legaltech Hub scorecard and 10 predictions (paywalled)
 - Rob Toews's 2027 predictions (not published as of 29 December)
 - ALB Asia, December 2026 issue — "biggest shift you expect for your legal team in 2027"
