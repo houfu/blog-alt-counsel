@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-No framing or scope decisions yet. Houfu's three predictions are recorded below as given; none has been refined, tested to a checkable form or pitched.
+No pitch yet. Houfu's three predictions are recorded below as first given, followed by the detail he added on 30 December. Wording, tests and the reading of prediction 2 are still open.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -11,6 +11,51 @@ No framing or scope decisions yet. Houfu's three predictions are recorded below 
 3. Personality, not skills, becomes important in AI.
 
 These are the user's own words. Any rewording from here on is a decision to log.
+
+### Decision: Prediction 1 is about what is already inside, not features (2026-12-30, Session 1)
+
+**Claude's Analysis:**
+- Claude had tested it as a platform contest (Copilot for Legal against the other AI companies' legal offerings) and listed "specialists are already Copilot plugins" as a complication.
+
+**Claude's Recommendation:**
+None on the framing. On the test: pair Houfu's own-desk count with one outside number (ILTA's full-rollout share for Copilot, 19% in 2026), and fix the own-desk bar now because he controls that outcome.
+
+**User Decision:**
+"This isn't so much about XXX for Legal (though it probably contributes)." The feature race between legal tech companies and frontier labs was the story of the last year. Once Copilot is closer to frontier quality, the threat is that it "can already access lots of confidential data in the firm's ecosystem". "New vendors will have to fight what's already inside."
+
+**Rationale:**
+His own building: "i can already center much of my own building using Copilot". His 2027 goal at work is an always-on agent inside Copilot that triages and reads his email and updates SharePoint. He is not sure how to test the prediction and suggested counting his connections and agents.
+
+**Outcome:**
+Open. No test chosen. Research found that Copilot already runs the frontier labs' models, so which gap he means is open, and that Microsoft began rolling out an always-on agent product in November 2026.
+
+### Decision: Prediction 3 is tested by what happens around it (2026-12-30, Session 1)
+
+**Claude's Analysis:**
+- A trait claim is hard to score. Baselines found: Law360 Pulse (training and use up, positive feeling down), the April mass-call survey and the Law Society's sustainability study.
+
+**Claude's Recommendation:**
+Score the consequence (training rises and lawyers' unhappiness with AI rises anyway) and argue personality as the explanation. Test the diagnosis first: the Law Society study rejected an explanation based on who lawyers are and chose a structural one.
+
+**User Decision:**
+"My test would focus on things around it. For example, opposition against AI hardens, governments and regulators take more action." He is not sure training will fall, and suggests tracking lawyers' unhappiness.
+
+**Rationale:**
+"This is really controversial because in Singapore, it is treated as a reskilling initiative, however if this is not solved by skills then what do we do?"
+
+**Outcome:**
+Open. Diagnosis and thresholds not settled.
+
+### Prediction 2: refinement requested (2026-12-30, Session 1)
+
+**Claude's Analysis:**
+- Eight readings of "goes back to hiding" (research.md Part 5). Claude thinks two are wrong: the audience leaves because hype fades, and builders quit.
+
+**Claude's Recommendation:**
+Reading 1, "behind the firewall": building moves inside the employer's tenant, where it cannot be shown. It is built from Houfu's account of prediction 1 and needs his confirmation that it matches his experience. Drop "less hype" as a scored claim.
+
+**User Decision:**
+Pending. He asked: "Help me refine this one."
 
 ### Decision: Prediction 3 is about the user's personality (2026-12-29, Session 1)
 
@@ -54,6 +99,7 @@ He wants to see where the field is before testing his own predictions against it
 - Grouped predictions into 11 themes, each compared with the January 2026 landscape and with Houfu's five 2026 calls
 - Collected peer scorecards of 2026 predictions
 - Tested Houfu's three predictions against the survey plus a targeted search (research.md Part 5)
+- Checked the premises in Houfu's detail and looked for recurring surveys to score against (30 Dec)
 
 ### Writing
 - None. No pitch, no draft.
@@ -68,23 +114,25 @@ He wants to see where the field is before testing his own predictions against it
 | What Claude Did | User Decision | Outcome |
 |---|---|---|
 | Used Houfu's reading notes for leads | Asked for this | Surfaced the Singapore cyber piece and the two Artificial Lawyer roundups quickly |
+| Looked for recurring surveys as scoring baselines | Pending | Found ILTA 2026 (Copilot used or explored at 76% of firms, fully rolled out at 19% of those) and Law360 Pulse (training up, positive feeling down) |
 | Searched 2026 events behind prediction 1 before brainstorming | None yet | Found the October Copilot for Legal launch: four AI companies shipped near-identical legal offerings in five months, and specialist vendors are Microsoft plugins |
 
 ### Didn't Work ❌
 | What Claude Did | Problem | Lesson |
 |---|---|---|
 | Fetched several roundups in one batch | Long pages were truncated; some entries only partly read | Fetch long roundups one at a time, or with a question |
+| Tested prediction 1 as a contest between legal offerings | Houfu: it is about what is already inside, not features | Ask what a prediction is about before testing it |
 | Assumed the Legal Engineering 101 fetch was truncated | It is paywalled; Houfu pointed to his Outlook copy, which is the same free preview | Check for a paywall marker before calling a short page truncated |
 
 ## SESSIONS (Chronological Detail)
 
-## Session 1: Peer survey before the pitch (2026-12-29)
+## Session 1: Peer survey, then testing three predictions (2026-12-29 to 2026-12-30)
 
 ### Context
 Houfu opened work on the 2027 predictions post. He asked for a wide look at what peers have predicted so far, grouped into themes and compared with 2026, before sharing his own.
 
 ### What Claude Did
-- Research: about 20 searches and 35 pages; created `research.md`
+- Research: about 20 searches and 35 pages; created `research.md`. Three further search rounds on 30 Dec for premises and baselines
 - Analysis: 11 themes; a 2026-to-2027 shift table; Houfu's five 2026 calls against the 2027 field; nine gaps
 - Writing: none
 - Tools: Ghost archive check confirmed no 2027 predictions post exists
@@ -94,20 +142,21 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Folder named `2027-predictions` to match `2026-predictions` (Claude's choice; not yet confirmed by Houfu)
 - Shared three predictions after reading the survey summary (see audit trail)
 - Directed Claude to his Outlook for the Legal Engineering 101 edition
+- Detailed predictions 1 and 3 and asked Claude to refine 2 (see audit trail)
 
 ### Outcomes
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
 - ✅ Worked: gap list gives a first answer to the differentiation question for the pitch: almost nothing for solo counsel, no Singapore practitioner list, few self-scorers
 - ✅ Worked: prediction 1 has strong 2026 evidence and a Singapore angle (the Ministry of Law's Copilot module for small firms)
-- Open: prediction 2 runs against the field and carries two bets (hype recedes; builders lose room); "hiding" has three readings
-- Settled: prediction 3 means the user's personality, lawyers included (see audit trail). Open: whether it decides who uses AI or how good the result is, and which traits
+- Open: prediction 2 runs against the field; eight readings generated, Claude recommends "behind the firewall", Houfu to confirm
+- Settled: prediction 3 means the user's personality, lawyers included, and is tested by what happens around it. Open: personality or working conditions as the diagnosis, and which traits
 - ❌ Didn't: Legal Engineering 101 is paywalled after the first of four predictions, in the email too; Legaltech Hub's scorecard is paywalled; Rob Toews's 2027 list was not yet published
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new)
 
 ### Next Steps
-- Brainstorming, one question at a time: next, what personality decides in prediction 3 (use or results)
-- Then what "hiding" means in prediction 2, and what lived experience sits behind each prediction (Houfu supplies it)
-- Give each prediction a test that can be scored in December 2027, then pitch
+- Houfu confirms or rejects the "behind the firewall" reading of prediction 2 from his own experience
+- Prediction 3: decide whether personality is the scored claim or the explanation
+- Choose a test and threshold for each prediction, then pitch
 - Refresh research if drafting starts after 5 January 2027; several regular predictors publish in early January
 - Verify the "leads to verify" list in research.md before any of it is quoted

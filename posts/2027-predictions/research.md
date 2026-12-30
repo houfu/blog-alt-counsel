@@ -314,7 +314,7 @@ Predictions that capability would improve came true, often by more than predicte
 
 ## Part 5: Houfu's three predictions against the survey
 
-Shared on 29 December 2026, after the survey. Recorded as given:
+Shared on 29 December 2026, after the survey. Houfu added detail on 30 December, recorded under each prediction. As first given:
 
 1. The battle for Legal Tech in 2027 is now Microsoft against everyone else.
 2. The Legal builder goes back to hiding (less focus and hype around AI).
@@ -344,7 +344,37 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 
 ✅ **Singapore:** The Ministry of Law, Lupl and Microsoft launched "Copilot for SG Law Firms" on the Legal Technology Platform on [11 September 2024](https://www.mlaw.gov.sg/newsroom/news/enhanced-productivity-for-law-firms-in-singapore-with-the-legal-technology-platform) (snippet). The Ministry's 2026 guide names Microsoft Copilot among basic tools at its first adoption stage (snippet). The Singapore Academy of Law's prompt engineering guide was developed with Microsoft (Chief Justice's lecture). For small Singapore firms, Microsoft is already the officially supported default.
 
-**What would make it checkable:** not yet defined. Candidates: a research publisher joins Microsoft's partner list; a specialist vendor repositions as a Copilot plugin first; Microsoft publishes legal usage that exceeds a named specialist's.
+**Houfu's detail (30 Dec), in his words:**
+- "This isn't so much about XXX for Legal (though it probably contributes)."
+- "The previous years found legal tech companies trying to one up frontier companies in terms of features -- skills, MCP etc."
+- "Once Copilot increases in capability to be closer to frontier lab quality (the smartness of the AI), then a new threat becomes that Copilot can already access lots of confidential data in the firm's ecosystem."
+- "this competitor is not really about a comparison of features. New vendors will have to fight what's already inside."
+- His own evidence: "i can already center much of my own building using Copilot". His 2027 goal at work is an always-on agent inside Copilot that triages and reads his email and updates SharePoint.
+- On a test: "I am not sure how I can test this." His idea is to count how many connections and agents he gets to run.
+
+**What this changes:** the claim is about position, not features. Specialists becoming Copilot plugins, listed above as a complication, is evidence for this version.
+
+**Premise check: is Copilot's model behind the frontier?**
+- Anthropic's Claude models were enabled by default in Microsoft 365 Copilot tenants from January 2026 for some features, without replacing the default OpenAI model (Directions on Microsoft, 14 Jan, partial, ⚠️). Claude reached mainline Copilot chat through Microsoft's early-access programme in March (Microsoft, snippet) and was switched on by default for UK and EU tenants on 9 December (snippets).
+- Copilot already runs the frontier labs' models. If it still feels behind, the gap is in what the product does with the model. Which gap Houfu means is open.
+
+**His goal is now a Microsoft product category:**
+- Autopilot is "an always-on, cloud-based personal agent" with "its own account, mailbox, and files", governed through Agent 365. It began rolling out to the early-access programme in November 2026 (Microsoft's October update, passage read, vendor).
+- A count of agents alone could end up measuring whether a feature is switched on. What the agent does unattended is the harder measure.
+
+**Baseline for an outside test:** ILTA's 2026 Technology Survey, more than 500 firms (LawNext, 14 Sep, full, ⚠️; Legal IT Insider, 15 Oct, partial, ⚠️).
+- Microsoft 365 Copilot is used or explored by 76% of firms. Claude and CoCounsel are at 44%, Harvey at 43%, Legora at 16%.
+- Firms under 50 lawyers: Copilot 59%, Claude 42%, CoCounsel 40%, Harvey 22%, Legora 6%.
+- Firms of 700 or more lawyers: Copilot 88%, Harvey 84%, Claude 64%.
+- Among firms using or exploring Microsoft 365 Copilot, 19% have fully rolled it out to lawyers (Legal IT Insider's reading of the survey).
+- Generative AI entered ILTA's list of security challenges for the first time, in second place.
+- Reading: Copilot is in the building at three firms in four and in every lawyer's hands at few of them. Houfu's claim is about the second number.
+- Caveats: LawNext found the survey's Copilot product names confusing, so the rollout figure needs checking against the report. Claude is level with the top legal specialist and second at small firms, and Anthropic's models also run inside Copilot, so "everyone else" includes a company on both sides. The survey is published each September, in time for a December scorecard.
+
+**What would make it checkable** (candidates; Houfu to choose and set thresholds):
+- *Outside:* the full-rollout share for Microsoft 365 Copilot in ILTA's 2027 survey, against 19% in 2026.
+- *Outside:* a research publisher (Westlaw, LexisNexis) joins Microsoft's partner list.
+- *His own desk:* the always-on agent runs unattended on his email and SharePoint for a stated number of weeks, with connected sources and agents counted. He controls this outcome, so the bar needs fixing now. It also publishes detail about his workplace setup.
 
 ### Prediction 2: The legal builder goes back to hiding
 
@@ -361,11 +391,39 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 - *Hype recedes.* This is the kind of call that lost in 2026. Rob Toews scored his "AGI discourse fades" prediction as his most wrong; adoption overshot; Anthropic listed in November. Evidence the other way exists (public backlash, token caps) but it is thinner.
 - *Builders lose room or visibility.* This is a call about institutional behaviour, the kind that held in 2026.
 
-**Open:** what "hiding" means. Three readings fit the evidence differently: less visibility (the attention moves on, building continues quietly), less permission (budgets and security push building out of sight), or less need (the installed tool is good enough).
+**Refinement (30 Dec).** Houfu asked for help refining this one. Eight readings of "goes back to hiding", generated wide before narrowing:
+
+| # | Reading | What happens to the builder |
+|---|---|---|
+| 1 | Behind the firewall | Building moves inside the employer's Microsoft tenant, on confidential data. It cannot be shown, shared or open-sourced. Building rises; public building falls. |
+| 2 | Absorbed | The platform ships what builders made by hand. The builder becomes someone who configures. |
+| 3 | Hired | The builder becomes a job title inside a team. The individual lawyer-builder disappears into an org chart. |
+| 4 | Head down | Opposition to AI hardens, so being the visible AI person at work becomes a liability. Builders stop advertising it. |
+| 5 | Metered out | Token budgets and security rules push building out of IT's sight. |
+| 6 | Audience leaves | AI hype fades and nobody is watching. |
+| 7 | Builders quit | Maintenance kills the hobby. |
+| 8 | Shakeout | Vibe-coded startups and open-source legal projects fold as funding stalls. |
+
+**Claude thinks two are wrong:**
+- *6, audience leaves.* ILTACON 2026 drew 5,782 attendees and was called the biggest yet (Above the Law, snippet), and Harvey and Legora each raised $550m in 2026 (Legal IT Insider). Bob Ambrogi did ask whether this was "peak legal tech" (LawNext, 28 Aug, headline). Calling the peak is the same guess that lost in 2026.
+- *7, builders quit.* Building is getting easier and the survey shows it spreading. The maintenance complaints are about tools that outgrew their builders, not about builders stopping.
+
+**Shortlist (Claude's): 1, 3 and 4.**
+- *1, behind the firewall,* follows from Houfu's own account of prediction 1 ("i can already center much of my own building using Copilot"). It makes prediction 1 the cause of prediction 2 and drops the hype bet.
+- *3, hired,* has the strongest outside evidence. "Legal engineer" postings grew more than tenfold in a matched comparison (Legal.io, 10 Jul, snippet), and the New York Times ran "The New Hot Job in Law Doesn't Require a J.D." on 31 October (headline). It cuts the other way on visibility: the role has never been more visible.
+- *4, head down,* links to Houfu's test for prediction 3 (opposition hardens).
+
+**Claude's recommendation:** reading 1, if it matches what Houfu is living. That is his to confirm. Claude has not been told that his building is leaving public view.
+
+**Other evidence found:**
+- Bought tools succeed about twice as often as internally built ones, on cross-industry research cited at Legal Geek, which also notes AI pricing moving from fixed licences to consumption (Legal IT Insider, 15 Oct, partial).
+- ✅ SAL's Hackathon for a Better World 2026 had more than 30 teams registered by 30 April (SAL social post, snippet). It recurs, so it is a countable Singapore measure of public building.
 
 **Framing risk:** The blog's lawyer-builder readers are the subject. A builder community could read the sentence as dismissal.
 
-**What would make it checkable:** not yet defined.
+**What would make it checkable** (candidates, under reading 1):
+- *His own desk:* of what Houfu builds in 2027, the share he can publish as a repository or a post.
+- *Outside:* a count of public building, such as hackathon teams or community contributions to public legal skill libraries. No clean recurring measure was found.
 
 ### Prediction 3: Personality, not skills
 
@@ -394,12 +452,49 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 
 **Framing risk:** A post saying "not skills" lands months after SAL, SCCA and IMDA launched skills programmes. It could read as a criticism of them unless the post says what training is still for.
 
-**Open:**
-- Whether personality decides who uses AI at all, or how good the result is once they do. The evidence differs: Richard and the Big Five studies are about use; Mollick's taste argument is about results.
-- Which traits.
-- What a reader does with a claim about traits. The blog offers frameworks, and "be a different person" is not one.
+**Houfu's detail (30 Dec), in his words:**
+- "This is really controversial because in Singapore, it is treated as a reskilling initiative, however if this is not solved by skills then what do we do?"
+- "My test would focus on things around it. For example, opposition against AI hardens, governments and regulators take more action."
+- "I am not sure whether there will be less training next year, but perhaps we can track unhappiness amongst lawyers about them."
 
-**What would make it checkable:** not yet defined. A trait claim is harder to score than a market claim.
+**What this suggests (Claude's reading, not confirmed):** the prediction is about resistance and unhappiness. Personality is doing its work on who takes AI up and how they feel about it, not on the quality of the output.
+
+**Baselines for the test he describes:**
+- ⚠️ Law360 Pulse 2026 AI Survey, 506 attorneys, fielded 12 November to 22 January (31 Mar, substantial passage read). Use and training rose and positive feeling fell:
+  - Firm attorneys using AI three or more times a week: 27% in 2025, 47% in 2026.
+  - Firm attorneys with no AI training: 45% in 2025, 34% in 2026.
+  - Feeling positive, among those using it three or more times a week: 73% in 2025, 51% in 2026.
+  - Feeling positive, among those using it up to twice a week: 38% in 2025, 16% in 2026. Most of the movement went to neutral (41% to 58%).
+  - Timing: the edition due around March 2027 is being fielded now and describes late 2026. The edition that covers 2027 lands after a December 2027 scorecard.
+- ⚠️ Bloomberg Law (Nov, snippet): 76% of attorneys are concerned about AI going rogue; 25% fear replacement (36% of associates, 16% of partners).
+- ⚠️ Public mood: Pew reports Americans' views of AI turned more negative in 2026, with 72% saying it is moving too fast, up from 55% in 2024 (9 Dec, snippet; page not readable). Gallup: "more harm than good" rose from 31% to 39% (28 Jul, snippet).
+- 🌍 Court action: Damien Charlotin's database listed 2,390 decisions involving fabricated citations on 2 December 2026 (secondary snippet). One count from the same database has quarterly decisions falling from 460 in the first quarter of 2026 to 372 in the third (snippet). "More action" is not guaranteed on this measure.
+- ⚠️ Against: reported resistance at firm level fell in 2026, from 14% to 7% at firms of 20 to 49 lawyers (Best Law Firms survey, snippet).
+
+✅ **Singapore baselines:**
+- At the April 2026 mass call, 92% of new lawyers surveyed were already using AI in their work, and a third said they were likely to leave the profession within three years (CNA, 20 Apr, passage read).
+- The Law Society's sustainability study (22 Jun; 855 survey responses, 31 interviews; press release, passage read): lawyers leave firms because of workplace culture and leave the profession because of mental well-being. "wellness programmes alone cannot counteract harmful work structures". System-level pressures include "Billable-hour structures that penalise efficiency".
+- The passages read do not mention AI. No Singapore measure of lawyers' unhappiness about AI or about AI training was found.
+
+**A diagnosis to test before the pitch:**
+- The Law Society study considered an explanation based on who lawyers are ("rejects generational stereotypes") and chose a structural one.
+- Dr Richard's account is also half environment: he tells firms to reduce the uncertainty they create.
+- If the obstacle is the conditions lawyers work in, "not skills" still holds, but the alternative is structure, not personality.
+- Houfu's question, "then what do we do?", has an answer under structure and a harder one under personality.
+
+**The test scores the consequence, not the cause:**
+- Opposition hardening, regulators acting and lawyers being unhappy would show that skills did not settle it. None shows that personality is why.
+- Opposition was already rising through 2026, so "it continues" is a low-risk call unless a threshold is set.
+
+**What would make it checkable** (candidates; Houfu to choose):
+- Singapore: a survey or official statement in 2027 names AI or AI training as a source of lawyers' discontent. None was found for 2026.
+- Singapore: a binding rule on AI use from a court or regulator, against the non-binding guide of March 2026. A requirement for AI CPD points would count as regulators acting, and as doubling down on skills.
+- A recurring lawyer-sentiment survey published before December 2027 shows training up and positive feeling down again. Law360 Pulse is the model; its timing does not fit.
+
+**Still open:**
+- Which traits.
+- Whether "personality" is the scored claim or the explanation offered for it.
+- What a reader does with a claim about traits. The blog offers frameworks, and "be a different person" is not one.
 
 ### Sources added for Part 5
 
@@ -418,6 +513,22 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 | [What personality pairings most improve human–AI collaboration](https://mitsloan.mit.edu/press/what-personality-pairings-most-improve-human-ai-collaboration) — MIT Sloan | 31 Aug | Snippet | ⚠️ |
 | [The Overhang](https://www.oneusefulthing.org/p/the-overhang) — Ethan Mollick | 18 Sep | Snippet | ⚠️ |
 | [Human skills will matter more than ever in the age of AI](https://www.mckinsey.com/mgi/media-center/human-skills-will-matter-more-than-ever-in-the-age-of-ai) — McKinsey Global Institute | 6 Jan | Snippet | 🌍 |
+| [Which AI Product Is Most Popular Among Law Firms? Findings of ILTA's Tech Survey May Surprise You](https://www.lawnext.com/2026/09/which-ai-product-is-most-popular-among-law-firms-findings-of-iltas-tech-survey-may-surprise-you.html) — LawNext | 14 Sep | Full | ⚠️ |
+| [Legal Geek: Buy. Build. Bin – What legal is really doing with AI](https://legaltechnology.com/legal-geek-buy-build-bin-what-legal-is-really-doing-with-ai) — Legal IT Insider | 15 Oct | Partial | ⚠️ |
+| [What's New in Microsoft Copilot, October 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528) — Microsoft (vendor) | 30 Oct | Partial | 🌍 |
+| [Data Risks: Anthropic Models Enabled by Default in M365 Copilot, Starting Jan. 2026](https://www.directionsonmicrosoft.com/in-brief/data-risks-anthropic-models-enabled-by-default-in-m365-copilot-starting-jan-2026) — Directions on Microsoft | 14 Jan | Partial | ⚠️ |
+| [What Attorneys Really Think About AI](https://www.law360.com/pulse/articles/2454609/what-attorneys-really-think-about-ai) — Law360 Pulse | 31 Mar | Partial | ⚠️ |
+| [Key findings of study on legal profession sustainability](https://www.lawsociety.org.sg/wp-content/uploads/2026/06/Press-Release-Summary-Highlights-of-LSS-Anthro-Insights-Legal-Profession-Sustainability-Study-Report.pdf) — Law Society of Singapore | 22 Jun | Partial | ✅ |
+| [1 in 3 new lawyers may quit within 3 years due to workload, poor culture: Chief Justice](https://www.channelnewsasia.com/singapore/2026-mass-call-high-court-chief-justice-ai-work-practices-6067356) — CNA | 20 Apr | Partial | ✅ |
+| [Different Backgrounds, One Challenge: Future-Proofing the Legal Profession](https://sal.org.sg/articles/hackathon-for-a-better-world) — Singapore Academy of Law | 25 May | Snippet | ✅ |
+| [Americans' Views of AI Turned More Negative in 2026](https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026) — Pew Research Center | 9 Dec | Snippet | ⚠️ |
+| [Americans Cool Toward AI](https://news.gallup.com/poll/712751/americans-cool-toward.aspx) — Gallup | 28 Jul | Snippet | ⚠️ |
+| [Bloomberg Law Report Examines Legal AI ROI and Risks](https://pro.bloomberglaw.com/insights/company-news/bloomberg-law-survey-examines-ais-return-on-investment-as-attorneys-weigh-risks) — Bloomberg Law | 10 Nov | Snippet | ⚠️ |
+| [95% of Big Law Firms Have AI Rules vs. 26% of Solos](https://www.bestlawfirms.com/articles/law-firms-ai-adoption-2026-survey/8610) — Best Law Firms | 9 Nov | Snippet | ⚠️ |
+| [AI Hallucination Cases Database](https://www.damiencharlotin.com/hallucinations) — Damien Charlotin | Dec | Snippet | 🌍 |
+| [New-law job titles are outpacing the market](https://www.legal.io/blog/5841823/New-law-job-titles-are-outpacing-the-market) — Legal.io | 10 Jul | Snippet | ⚠️ |
+| [The New Hot Job in Law Doesn't Require a J.D.](https://www.nytimes.com/2026/10/31/business/dealbook/legal-engineer-ai-law.html) — New York Times | 31 Oct | Snippet | ⚠️ |
+| [Have We Reached 'Peak Legal Tech?' Sure Felt That Way At ILTACON this Week](https://www.lawnext.com/2026/08/have-we-reached-peak-legal-tech-sure-felt-that-way-at-iltacon-this-week.html) — LawNext | 28 Aug | Snippet | ⚠️ |
 
 ---
 
