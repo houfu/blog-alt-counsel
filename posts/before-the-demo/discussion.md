@@ -2,7 +2,8 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-None yet. Houfu has not approved the amended pitch.
+- **Opening.** Houfu was concerned about how the post started. The "You've been told to bring in AI" opening came almost directly from the sponsored LexisNexis article. He chose to open on the checklist being an advertisement instead.
+- **Structure.** Five questions on one page, with sources supporting the steps instead of having sections of their own.
 
 ## SESSIONS
 
@@ -31,5 +32,17 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - His view on contracts: a one-year renewable term is about right. It leaves time to invest and assess, and keeps a way out.
 - The piece is written as opinion, in general terms.
 
+### Draft 1
+- Written after he approved the opening and outline. Voice reference: `database-beat-the-agent` (plain first person, links inside the argument).
+
+**Claude's suggestions, not his stated views. Confirm or cut:**
+- Keep a tally for two weeks if you have no baseline.
+- "A vendor who can readily tell you what their tool does badly is one I'd like to talk to again."
+- The NDA example, with an indemnity in the definitions. It is made up.
+- "Three months mostly tells you whether people liked the demo", the higher price of a shorter term, and "eight or nine months of real use". The last is an estimate with no source.
+- "I haven't built a proper one for my own work yet either": taken from his November post, assumed still true.
+- The solo version of McDonough's exit test.
+- The final check with finance or the business, and the closing line.
+
 ### Next steps
-Pitch approval, then draft.
+Houfu's read of the draft. Then pitch checkpoint, one audit round, and Sarah's review.

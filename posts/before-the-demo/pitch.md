@@ -13,7 +13,6 @@ interrogation:
 must_link:
   - 2026-predictions-full-time
   - minlaw-ai-guide-draft-to-final
-  - my-agent-did-the-legal-work-the-benchmark-gave-it-zero
 mode: guide
 origin: planned
 tags: [AI, LegalTech, Singapore]
@@ -22,7 +21,7 @@ target_date: ~
 
 # Pitch: before-the-demo
 
-**Status: PROPOSED by Claude, 31 December 2026. Not yet approved by Houfu.**
+**Status:** opening and outline approved by Houfu. Amendments are recorded in discussion.md.
 
 ## Original framing (verbatim, never edited)
 
@@ -55,16 +54,17 @@ target_date: ~
 
 ## Pitch
 
-You've been told to bring in AI, there's a deadline, and nobody has said what for. The best checklist I'd read for this was in a vendor's sponsored post: name one or two problems, record a baseline, pick the outcome, set pass/fail constraints. It's good advice, and it never mentions leaving. Singapore's competition regulator does. Its job is to keep markets open, so its new AI principles, written for the businesses that build and deploy AI, say customers shouldn't be locked in. Turned around, they give a buyer three questions: how do I leave, what can't it do, and who checks that it still works next year? MinLaw's ten vendor questions cover security and support, but not those. The hard part is that leaving and committing pull against each other. A workflow needs time and money before it proves anything, and you may still have to give that investment up. So write down what would make you stop while you have nothing to defend. Then add a handful of tests from your own work, and run them on every tool. By the end, a team of one has a page to fill in before the first call.
+The best checklist I've read for buying legal AI is in an advertisement. LexisNexis paid for it, and it's good advice: before a demo, write down the problem, your baseline, the outcome you want and what a tool must have. What it doesn't mention is leaving. You can't know whether a tool works for you until you've put time into it, and by then it's harder to walk away. This is my version, for a legal team of one to three: five questions that fit on one page. Do I already own something that could do this? What am I fixing, and how bad is it now? What will I ask every vendor? What will I test it on? How long do I sign for, and what would make me stop? Singapore helps with the third. MinLaw has ten questions on security and support, and the competition regulator's AI principles, turned round for buyers, cover limits, drift and lock-in. Nobody can supply the fourth, because the tests have to come from your own work. For the fifth, I'd sign for one year, renewable, and write down the last day to say no. Readers get a page to copy.
 
 ## Beats
 
-- **Situation (200w):** told to bring in AI; the sponsored checklist; what the reader will have by the end.
-- **Four things to write down (260w):** the LexisNexis list, sized for a team of one, after asking whether something already owned would do (Meenan, and the CCS finding on office suites).
-- **What to ask (260w):** why a competition regulator cares; three questions turned round from CCS; MinLaw's ten in a line.
-- **Committing and leaving (400w):** the tension, through Mollick's wait calculation; McDonough's exit test and the assumptions that would end it; stop conditions. His view: a one-year renewable term suits a small team.
-- **Your own tests (330w):** why, how many, what is safe to use, how to score. Run them again at renewal.
-- **The page, and a check to run (150w):** the one-page template; close.
+- **Opening (130w):** the advertisement, what it misses, five questions.
+- **Do I already own it? (190w):** Meenan; the CCS catch on office software.
+- **What am I fixing? (230w):** the LexisNexis list for a team of one; the 11% and its limits.
+- **What will I ask? (240w):** MinLaw's ten; three from CCS, and why a competition regulator cares.
+- **What will I test? (270w):** own tasks; confidentiality; an NDA example.
+- **How long, and when do I stop? (380w):** Mollick, one year, notice date, McDonough's exit test.
+- **The page (160w):** the template, a check to run, close.
 
 ## Out of scope
 
