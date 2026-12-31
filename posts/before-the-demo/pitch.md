@@ -62,7 +62,7 @@ You've been told to bring in AI, there's a deadline, and nobody has said what fo
 - **Situation (200w):** told to bring in AI; the sponsored checklist; what the reader will have by the end.
 - **Four things to write down (260w):** the LexisNexis list, sized for a team of one, after asking whether something already owned would do (Meenan, and the CCS finding on office suites).
 - **What to ask (260w):** why a competition regulator cares; three questions turned round from CCS; MinLaw's ten in a line.
-- **Committing and leaving (400w):** the tension; McDonough's exit test and the assumptions that would end it; stop conditions. Houfu's own experience goes here if he clears it.
+- **Committing and leaving (400w):** the tension, through Mollick's wait calculation (if Houfu confirms it); McDonough's exit test and the assumptions that would end it; stop conditions. Houfu's own experience goes here if he clears it.
 - **Your own tests (330w):** why, how many, what is safe to use, how to score. Run them again at renewal.
 - **The page, and a check to run (150w):** the one-page template; close.
 

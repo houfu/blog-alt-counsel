@@ -56,6 +56,15 @@ https://www.ryanmcdonough.co.uk/the-decade-nobody-can-predict
 - On stopping: "I'd quite like to see more strategies accompanied by a record of the assumptions that would invalidate them, who is responsible for monitoring those assumptions and when the organisation intends to review them."
 - Written about law firms building services on a platform. A solo counsel has no colleague to ask; the draft needs a version for one.
 
+### Ethan Mollick, "The Lazy Tyranny of the Wait Calculation" (January 2024)
+https://www.oneusefulthing.org/p/the-lazy-tyranny-of-the-wait-calculation
+- Likely the piece Houfu had in mind; he has not confirmed. Not found in the second-brain notes searched.
+- The idea: when technology improves fast enough, waiting can beat starting now. A slow ship that leaves first is overtaken by a faster one that leaves later.
+- His questions include how long the project will take, and whether the AI will "just be able to do the thing before the end of the project".
+- Against waiting: a "learning trap" ("waiting for the AI robs you of the opportunity to learn"), an "incentive trap", and "What if you are wrong?"
+- "Do not take Wait Calculations too seriously."
+- Limits: it is about starting projects, from the GPT-4 period. Applying it to a vendor contract is our extension.
+
 ### Helen Fan, "My 2026 in Legal AI and What I'm Betting On for 2027"
 https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting
 - Quote verified. Also: "you need your own past matters and your own lawyers judging the results. I expect in-house teams to get there before law firms do".
