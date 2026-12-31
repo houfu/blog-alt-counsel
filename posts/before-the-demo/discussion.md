@@ -49,5 +49,11 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 
 - Houfu approved small fixes where the rewrite had changed a meaning: baseline, tally, test documents, the CCS point on competition, the NDA test, the question 4 "Write down" line, US$, and a stray heading. The excerpt now follows his opening.
 
+### Audit round (substance and tone)
+- Verdict: structure holds, voice sounds like Houfu, no drift from the pitch.
+- Applied, critical only: the pass mark and confidentiality lines in question 4, three sentences that could be misread, an example of what would make you stop, and a note that some template lines are filled in later. "This year" became "in 2026".
+- The stop example is Claude's wording, not Houfu's. He should confirm it.
+- Other audit suggestions are held for Houfu, together with Sarah's review.
+
 ### Next steps
-Pitch checkpoint, one audit round, and Sarah's review.
+Sarah's review, then Houfu's decisions.

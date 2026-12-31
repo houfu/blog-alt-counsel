@@ -22,9 +22,9 @@ Here is my version of the checklist. For a legal team of 1 to 3 people, it is 5 
 
 ## 1. Do I already own something that could do this?
 
-Elly Meenan, who is employed by a legal AI company, anticipates that AI spending will be subjected to tougher scrutiny in 2027. This includes this question as well. ["Could we achieve the same outcome with something we already own?"](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) I would do this before I buy anything and every year because the answer is likely to change. There have been big improvements in general-purpose tools. In my work, business users are now running their legal agent in their Copilot and I read the results.
+Elly Meenan, who is employed by a legal AI company, anticipates that AI spending will be subjected to tougher scrutiny in 2027. One of the questions is this: ["Could we achieve the same outcome with something we already own?"](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) I would do this before I buy anything and every year because the answer is likely to change. There have been big improvements in general-purpose tools. In my work, business users are now running their legal agent in their Copilot and I read the results.
 
-However, there's a catch here. Singapore's competition authority, the Competition and Consumer Commission of Singapore (CCS), [studied the AI market this year](https://isomer-user-content.by.gov.sg/45/2a0272f8-4aef-4d2c-ae24-9257e84b3e8e/Artificial%20Intelligence%20in%20Singapore%20-%20Market%20Study%20Report%20%28Nov%202026%29.pdf). It stated that it can be difficult to move away from AI integrated in the office software you are already using because your workflows, training and data are already in there. The answer might be the tool you own. However, it must still be put through the other 4 questions.
+However, there's a catch here. Singapore's competition authority, the Competition and Consumer Commission of Singapore (CCS), [studied the AI market in 2026](https://isomer-user-content.by.gov.sg/45/2a0272f8-4aef-4d2c-ae24-9257e84b3e8e/Artificial%20Intelligence%20in%20Singapore%20-%20Market%20Study%20Report%20%28Nov%202026%29.pdf). It stated that it can be difficult to move away from AI integrated in the office software you are already using because your workflows, training and data are already in there. The answer might be the tool you own. However, it must still be put through the other 4 questions.
 
 Write down: What do you already pay for, and when was the last time you tried it for this work?
 
@@ -42,11 +42,11 @@ Write down: a problem, the numbers today, the result you want, and your must-hav
 
 ## 3. What will I ask every vendor?
 
-If you want to maintain security, you don't have to think of your questions. The Ministry of Law's guide on generative AI has [a sample vendor checklist in Annex E](https://isomer-user-content.by.gov.sg/63/96ec38bc-1135-4581-93cf-ff93a2037c90/Guide_for_using_Generative_AI_in_the_Legal_Sector__Published_on_6_Mar_2026_.pdf) (10 questions on security, data handling and support) which you can send to the vendor by email before the call.
+For security, you don't have to think up your own questions. The Ministry of Law's guide on generative AI has [a sample vendor checklist in Annex E](https://isomer-user-content.by.gov.sg/63/96ec38bc-1135-4581-93cf-ff93a2037c90/Guide_for_using_Generative_AI_in_the_Legal_Sector__Published_on_6_Mar_2026_.pdf) (10 questions on security, data handling and support) which you can send to the vendor by email before the call.
 
 [From Draft to Final: What Changed in MinLaw's AI Guide (And What It Means for You)](https://www.alt-counsel.com/minlaw-ai-guide-draft-to-final/?ref=before-the-demo)
 
-Interestingly, the 10 questions don't get into what is wrong with the generative AI tool, or how you can get your work out. I got some ideas for these questions from CCS. The report outlines 8 principles for companies which make or deploy AI. They weren't written for buyers, and definitely not for lawyers. However, if customers don't know what they are buying and can't leave if they want to, a market will not stay competitive. Thus 3 of the principles can be good questions.
+Interestingly, the 10 questions don't get into what the tool does badly, or how you can get your work out. I got some ideas for these questions from CCS. The report outlines 8 principles for companies which make or deploy AI. They weren't written for buyers, and definitely not for lawyers. However, if customers don't know what they are buying and can't leave if they want to, a market will not stay competitive. Thus 3 of the principles can be good questions.
 
 - **What does it do badly? Show me one example.** CCS says users should be told about a model's limitations.
 - **When the model underneath changes, who tests it again, and will you tell me?** CCS recommends regular testing, because performance can drift over time.
@@ -69,9 +69,9 @@ You don't need an elaborate benchmark. I haven't created a benchmark for the tas
 3. Write down what the answer must catch before you run anything.
 4. Give every tool the same documents and the same instructions, including the tool you already own.
 
-Watch out for the documents as well. A trial account may not be covered by the protections of a paid contract, so you might want to use a template, a public document or something you've made up, unless you have cleared it.
+Watch out for the documents as well. A trial account may not be covered by the protections of a paid contract, so you might want to use a template, a public document or something you've made up, unless you have cleared the real ones.
 
-If you find yourself wanting to test a tool's ability to review NDAs, you can try using an NDA that buries an indemnity in the definitions. The tool should be able to pass if it finds the indemnity and explains why it is important. It doesn't pass because the summary is well-written.
+If you find yourself wanting to test a tool's ability to review NDAs, you can try using an NDA that buries an indemnity in the definitions. The tool passes if it finds the indemnity and explains why it is important. It doesn't pass just because the summary is well-written.
 
 Write down: What are the tasks? And what must the answer catch?
 
@@ -91,11 +91,13 @@ So, run your tests from question 4 again on this tool and whatever else is out t
 
 Not renewing doesn't mean you made a bad decision. You paid a year to find out, and you did find out.
 
-Get the following down: The date when you would have to give notice, and one or two findings that would make you stop.
+For example, you might stop if it still misses the buried indemnity, or if your numbers from question 2 haven't moved.
+
+Write down: one or two findings that would make you stop and, once you sign, the last day to give notice.
 
 ## The page
 
-Here it is in one piece. Copy it and change what doesn't fit.
+Here it is in one piece. Copy it and change what doesn't fit. Some lines, like the vendor's answers and your last day to say no, get filled in later.
 
 ```text
 BEFORE THE DEMO
