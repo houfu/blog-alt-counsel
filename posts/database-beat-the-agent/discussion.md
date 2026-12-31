@@ -329,3 +329,10 @@ Work moved to branch `claude/gallant-franklin-yobycv`. The draft text has not be
 
 - What an agent can reach was the finding that changed the post, and it came from his own run of the skill, after the pitch was approved. Ask for a real run before drafting.
 - Three sessions worked on this post. The Ghost sync needs the "alt-counsel" cloud environment, which has the credentials: start there.
+
+## 2026-12-31: LinkedIn post
+
+- Posted; final text in `linkedin.md`. Also filed in his second brain at his request.
+- **Hooks:** he rejected the note-to-self opening ("I don't like the hook") and chose the agent test: "The best part of its answer was what it said it couldn't confirm."
+- **His edits to Claude's draft:** credited IMDA, Scale and opencaselaw.ch, and added "(Sign up is free!)".
+- Jimmy Yim SC's proposal was left out; Claude suggested it as a follow-up post.
