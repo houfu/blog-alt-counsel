@@ -369,7 +369,7 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 - Among firms using or exploring Microsoft 365 Copilot, 19% have fully rolled it out to lawyers (Legal IT Insider's reading of the survey).
 - Generative AI entered ILTA's list of security challenges for the first time, in second place.
 - Reading: Copilot is in the building at three firms in four and in every lawyer's hands at few of them. Houfu's claim is about the second number.
-- Caveats: LawNext found the survey's Copilot product names confusing, so the rollout figure needs checking against the report. Claude is level with the top legal specialist and second at small firms, and Anthropic's models also run inside Copilot, so "everyone else" includes a company on both sides. The survey is published each September, in time for a December scorecard.
+- Caveats: LawNext found the survey's Copilot product names confusing. ILTA's executive summary (passages read, 31 Dec) does not give the 19% figure; it says deployments "remain deliberately gated, with more than half of respondents issuing Copilot licenses only on request". The direction holds, but the full report is needed before 19% is used as a baseline. Claude is level with the top legal specialist and second at small firms, and Anthropic's models also run inside Copilot, so "everyone else" includes a company on both sides. The survey is published each September, in time for a December scorecard.
 
 **What would make it checkable** (candidates; Houfu to choose and set thresholds):
 - *Outside:* the full-rollout share for Microsoft 365 Copilot in ILTA's 2027 survey, against 19% in 2026.
@@ -413,7 +413,9 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 - *3, hired,* has the strongest outside evidence. "Legal engineer" postings grew more than tenfold in a matched comparison (Legal.io, 10 Jul, snippet), and the New York Times ran "The New Hot Job in Law Doesn't Require a J.D." on 31 October (headline). It cuts the other way on visibility: the role has never been more visible.
 - *4, head down,* links to Houfu's test for prediction 3 (opposition hardens).
 
-**Claude's recommendation:** reading 1, if it matches what Houfu is living. That is his to confirm. Claude has not been told that his building is leaving public view.
+**Claude's recommendation:** reading 1, if it matches what Houfu is living.
+
+**Confirmed by Houfu (31 Dec):** reading 1. Asked whether his own building is moving inside his employer's Copilot, where he cannot show it, he answered "Building moved inside". What moved and what he can no longer show are not yet recorded.
 
 **Other evidence found:**
 - Bought tools succeed about twice as often as internally built ones, on cross-industry research cited at Legal Geek, which also notes AI pricing moving from fixed licences to consumption (Legal IT Insider, 15 Oct, partial).
@@ -496,6 +498,15 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 - Whether "personality" is the scored claim or the explanation offered for it.
 - What a reader does with a claim about traits. The blog offers frameworks, and "be a different person" is not one.
 
+### How the three connect (Claude's wording, not yet approved)
+
+1. New vendors have to fight what is already inside: Microsoft, which already has the firm's data.
+2. So the building moves inside too, where nobody outside can see it.
+3. Prediction 3 is not restated. Its diagnosis is open.
+
+- Continuity with 2026: the full-time scorecard ended on "The work went to whoever had the context." Prediction 1 turns the same idea on vendors.
+- A pattern (interpretation): each prediction is about something moving out of public view, which is why each was hard to test from outside.
+
 ### Sources added for Part 5
 
 | Source | Date | Read | Region |
@@ -515,6 +526,7 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 | [Human skills will matter more than ever in the age of AI](https://www.mckinsey.com/mgi/media-center/human-skills-will-matter-more-than-ever-in-the-age-of-ai) — McKinsey Global Institute | 6 Jan | Snippet | 🌍 |
 | [Which AI Product Is Most Popular Among Law Firms? Findings of ILTA's Tech Survey May Surprise You](https://www.lawnext.com/2026/09/which-ai-product-is-most-popular-among-law-firms-findings-of-iltas-tech-survey-may-surprise-you.html) — LawNext | 14 Sep | Full | ⚠️ |
 | [Legal Geek: Buy. Build. Bin – What legal is really doing with AI](https://legaltechnology.com/legal-geek-buy-build-bin-what-legal-is-really-doing-with-ai) — Legal IT Insider | 15 Oct | Partial | ⚠️ |
+| [The ILTA Technology Survey 2026: Executive Summary](https://www.iltanet.org/resources/publications/surveys/ts26) — ILTA | Sep | Partial | ⚠️ |
 | [What's New in Microsoft Copilot, October 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528) — Microsoft (vendor) | 30 Oct | Partial | 🌍 |
 | [Data Risks: Anthropic Models Enabled by Default in M365 Copilot, Starting Jan. 2026](https://www.directionsonmicrosoft.com/in-brief/data-risks-anthropic-models-enabled-by-default-in-m365-copilot-starting-jan-2026) — Directions on Microsoft | 14 Jan | Partial | ⚠️ |
 | [What Attorneys Really Think About AI](https://www.law360.com/pulse/articles/2454609/what-attorneys-really-think-about-ai) — Law360 Pulse | 31 Mar | Partial | ⚠️ |

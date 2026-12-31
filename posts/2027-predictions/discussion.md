@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-No pitch yet. Houfu's three predictions are recorded below as first given, followed by the detail he added on 30 December. Wording, tests and the reading of prediction 2 are still open.
+No pitch yet. Houfu's three predictions are recorded below as first given, followed by the detail he added on 30 December. Prediction 2's reading is settled. Wording, tests and prediction 3's diagnosis are still open.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -46,7 +46,7 @@ Score the consequence (training rises and lawyers' unhappiness with AI rises any
 **Outcome:**
 Open. Diagnosis and thresholds not settled.
 
-### Prediction 2: refinement requested (2026-12-30, Session 1)
+### Decision: Prediction 2 means the building moved inside (2026-12-31, Session 1)
 
 **Claude's Analysis:**
 - Eight readings of "goes back to hiding" (research.md Part 5). Claude thinks two are wrong: the audience leaves because hype fades, and builders quit.
@@ -55,7 +55,13 @@ Open. Diagnosis and thresholds not settled.
 Reading 1, "behind the firewall": building moves inside the employer's tenant, where it cannot be shown. It is built from Houfu's account of prediction 1 and needs his confirmation that it matches his experience. Drop "less hype" as a scored claim.
 
 **User Decision:**
-Pending. He asked: "Help me refine this one."
+He asked: "Help me refine this one." Asked whether his own building is moving inside his employer's Copilot, where he cannot show it, he answered "Building moved inside".
+
+**Rationale:**
+His own experience. Detail not yet given.
+
+**Outcome:**
+✅ Reading settled. Prediction 1 becomes the cause of prediction 2. Rewording and the fate of "less focus and hype around AI" are not yet approved by Houfu.
 
 ### Decision: Prediction 3 is about the user's personality (2026-12-29, Session 1)
 
@@ -126,7 +132,7 @@ He wants to see where the field is before testing his own predictions against it
 
 ## SESSIONS (Chronological Detail)
 
-## Session 1: Peer survey, then testing three predictions (2026-12-29 to 2026-12-30)
+## Session 1: Peer survey, then testing three predictions (2026-12-29 to 2026-12-31)
 
 ### Context
 Houfu opened work on the 2027 predictions post. He asked for a wide look at what peers have predicted so far, grouped into themes and compared with 2026, before sharing his own.
@@ -148,14 +154,15 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
 - ✅ Worked: gap list gives a first answer to the differentiation question for the pitch: almost nothing for solo counsel, no Singapore practitioner list, few self-scorers
 - ✅ Worked: prediction 1 has strong 2026 evidence and a Singapore angle (the Ministry of Law's Copilot module for small firms)
-- Open: prediction 2 runs against the field; eight readings generated, Claude recommends "behind the firewall", Houfu to confirm
+- Settled: prediction 2 means the building moved inside the employer's Copilot, out of public view (see audit trail)
 - Settled: prediction 3 means the user's personality, lawyers included, and is tested by what happens around it. Open: personality or working conditions as the diagnosis, and which traits
 - ❌ Didn't: Legal Engineering 101 is paywalled after the first of four predictions, in the email too; Legaltech Hub's scorecard is paywalled; Rob Toews's 2027 list was not yet published
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new)
 
 ### Next Steps
-- Houfu confirms or rejects the "behind the firewall" reading of prediction 2 from his own experience
+- Houfu supplies what he has seen behind prediction 3 (personality, not skills); the vulnerability comes from him
+- Check ILTA's full report before using 19% as the prediction 1 baseline
 - Prediction 3: decide whether personality is the scored claim or the explanation
 - Choose a test and threshold for each prediction, then pitch
 - Refresh research if drafting starts after 5 January 2027; several regular predictors publish in early January
