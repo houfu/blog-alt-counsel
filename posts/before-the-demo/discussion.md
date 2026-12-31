@@ -55,5 +55,13 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - The stop example is Claude's wording, not Houfu's. He should confirm it.
 - Other audit suggestions are held for Houfu, together with Sarah's review.
 
+### Sarah, round 1
+- Verdict: serves me. Free, no technical skill needed, and it raises leaving before she has sunk time in.
+- Main gap: question 4. No fallback when there is no trial, "pick finished work" sits against "don't upload real documents", and the template has no line for results.
+- Cuts she offers: the Axiom paragraph, most of the Mollick run-up, part of the Meenan lead-in.
+- Out of scope: what to do with vague vendor answers; using the page to answer a boss with a deadline.
+- Her price figures come from search summaries only. Not used.
+- Moved the stop example so it follows the tests it refers to.
+
 ### Next steps
-Sarah's review, then Houfu's decisions.
+Houfu decides which suggestions to take. Then backlinks, tags and a final proofread.

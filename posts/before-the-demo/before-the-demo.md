@@ -89,9 +89,9 @@ Try a variation of Ryan McDonough's [exit test](https://www.ryanmcdonough.co.uk/
 
 So, run your tests from question 4 again on this tool and whatever else is out there then. Your tests, your baseline and your playbook should be in your folders. Don't keep it only on the product of the vendor. It's one of the things you get to keep from the investment.
 
-Not renewing doesn't mean you made a bad decision. You paid a year to find out, and you did find out.
-
 For example, you might stop if it still misses the buried indemnity, or if your numbers from question 2 haven't moved.
+
+Not renewing doesn't mean you made a bad decision. You paid a year to find out, and you did find out.
 
 Write down: one or two findings that would make you stop and, once you sign, the last day to give notice.
 

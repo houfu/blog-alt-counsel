@@ -18,7 +18,17 @@
       ]
     }
   ],
-  "review_rounds": [],
+  "review_rounds": [
+    {
+      "n": 1,
+      "at": "2026-12-31T15:41:03.880Z",
+      "draft_sha": "a2129fabcea0",
+      "words": 1628,
+      "agents": [
+        "inhouse-lawyer-reviewer"
+      ]
+    }
+  ],
   "length_audit": null,
   "overrides": []
 }

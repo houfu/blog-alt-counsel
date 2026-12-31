@@ -110,3 +110,10 @@ Persistent memory for the inhouse-lawyer-reviewer agent. **Read this before ever
 - **Unique catches:** the short prompt's quotable sources left out Parliament and ministry pages, so it couldn't reproduce the post's own Workplace Fairness Act answer → APPLIED, with "an announced date is not a commencement date"; traps restated as 2 of 10 → APPLIED; Zeeker unlinked in the body (repeat of sg-law-cookies) → APPLIED; Statutes Online's 3am to 7am window against office-hours use → with Houfu.
 - **Standing asks:** compliance with site terms.
 - **Settled/rejected:** the June harness line stays (Marcus asked for it, and he is the primary audience). Houfu publishes without waiting for Zeeker features: "my blog is not a development news log for zeeker".
+
+### 2026-12-31 — before-the-demo (round 1, primary audience)
+
+- **Verdict:** serves me.
+- **Unique catches (with Houfu):** no fallback when a vendor offers no trial; "pick finished work" sits against "don't upload real documents"; the template has no line for test results; a first export just before the notice date is too late to act on.
+- **Applied:** the stop example moved next to the tests it refers to.
+- **Standing asks:** time estimate, cost of a shorter term, vendor disappearing. Security was pre-empted. Her price figures were from search summaries and not used.
