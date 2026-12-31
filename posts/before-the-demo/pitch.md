@@ -51,7 +51,7 @@ target_date: ~
 **Title:** Before the Demo: What a Small Legal Team Writes Down First
 **Thesis:** You have to commit to a tool to find out whether it works, so a small team should write down how it would leave, and what would make it leave, before the first demo.
 **Spine:** Write down the problem, the test and the way out before anyone shows you a demo.
-**Emotional core (user's words):** [HOUFU: the moment behind this. See discussion.md, open question 1]
+**Emotional core (user's words):** None. This is an opinion-led guide, argued from his views and published posts.
 
 ## Pitch
 
@@ -62,7 +62,7 @@ You've been told to bring in AI, there's a deadline, and nobody has said what fo
 - **Situation (200w):** told to bring in AI; the sponsored checklist; what the reader will have by the end.
 - **Four things to write down (260w):** the LexisNexis list, sized for a team of one, after asking whether something already owned would do (Meenan, and the CCS finding on office suites).
 - **What to ask (260w):** why a competition regulator cares; three questions turned round from CCS; MinLaw's ten in a line.
-- **Committing and leaving (400w):** the tension, through Mollick's wait calculation (if Houfu confirms it); McDonough's exit test and the assumptions that would end it; stop conditions. Houfu's own experience goes here if he clears it.
+- **Committing and leaving (400w):** the tension, through Mollick's wait calculation; McDonough's exit test and the assumptions that would end it; stop conditions. His view: a one-year renewable term suits a small team.
 - **Your own tests (330w):** why, how many, what is safe to use, how to score. Run them again at renewal.
 - **The page, and a check to run (150w):** the one-page template; close.
 
