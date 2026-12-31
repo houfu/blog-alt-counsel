@@ -9,12 +9,12 @@ status: draft
 featured: false
 github_folder: before-the-demo
 custom_excerpt: >-
-  The best checklist I've read for buying legal AI is in an advertisement. It's
-  good advice, but it doesn't mention leaving. Here is one page for a small
-  legal team to fill in before the first vendor call.
+  I found the most useful checklist for buying legal AI in an advertisement.
+  However, it doesn't talk about leaving. Here is my version for a small legal
+  team, to fill in before the first vendor call.
 ---
 
-I found the most useful checklist for buying legal AI in an advertisement. [LexisNexis paid for it](https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo) and it ends with a plug of their product. It's still very useful though, to write down the problem, what you would get without a tool, what you would like to achieve and what a tool should do before you get your hands on a demo.
+I found the most useful checklist for buying legal AI in an advertisement. [LexisNexis paid for it](https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo) and it ends with a plug of their product. It's still very useful though, to write down the problem, how things are today, what you would like to achieve and what a tool should do before you get your hands on a demo.
 
 However, it doesn't talk about leaving. I think leaving should be on the page too, as you can't tell whether a tool is right for you until you've put time into it, and by then it's not so easy to leave.
 
@@ -32,11 +32,11 @@ Write down: What do you already pay for, and when was the last time you tried it
 
 This is where the LexisNexis checklist shines. Pick 1 or 2 problems you will face often and can measure. Let's record what it is like now. How many hours do we take to do something? How much do we spend on outside counsel? How many times do we do something over? How long do we wait for something?
 
-If you are a team of one, you probably don't know the answers. But I wouldn't let that stop you. Do it for two weeks. A rough answer you obtained is more useful than a precise one on a slide from a vendor.
+If you are a team of one, you probably don't know the answers. But I wouldn't let that stop you. Keep a tally for two weeks. A rough answer you obtained is more useful than a precise one on a slide from a vendor.
 
 Well, now it's time to think about what better looks like. Saving time is obviously one, but maybe you would prefer getting quicker responses to your business or less work going out. Finally, it's the list of requirements a tool must satisfy before you would consider it (Where is the data stored? Who has to approve it? How much can I spend?)
 
-Oh, large teams do not do this either. According to [Axiom's survey](https://www.axiomlaw.com/blog/how-to-implement-legal-ai), only 11 per cent of companies conducted a careful evaluation with criteria in mind before selecting their tools. Axiom provides legal services and most respondents are in companies with more than $1 billion in revenue, so I can't say what it is for the rest of us.
+Oh, large teams do not do this either. According to [Axiom's survey](https://www.axiomlaw.com/blog/how-to-implement-legal-ai), only 11 per cent of companies conducted a careful evaluation with criteria in mind before selecting their tools. Axiom provides legal services and most respondents are in companies with more than US$1 billion in revenue, so I can't say what it is for the rest of us.
 
 Write down: a problem, the numbers today, the result you want, and your must-haves.
 
@@ -46,7 +46,7 @@ If you want to maintain security, you don't have to think of your questions. The
 
 [From Draft to Final: What Changed in MinLaw's AI Guide (And What It Means for You)](https://www.alt-counsel.com/minlaw-ai-guide-draft-to-final/?ref=before-the-demo)
 
-Interestingly, the 10 questions don't get into what is wrong with the generative AI tool, or how you can get your work out. I got some ideas for these questions from CCS. The report outlines 8 principles for companies which make or deploy AI. They weren't written for buyers, and definitely not for lawyers. However, if customers don't know what they are buying and can't leave if they want to, a market will not be sustainable. Thus 3 of the principles can be good questions.
+Interestingly, the 10 questions don't get into what is wrong with the generative AI tool, or how you can get your work out. I got some ideas for these questions from CCS. The report outlines 8 principles for companies which make or deploy AI. They weren't written for buyers, and definitely not for lawyers. However, if customers don't know what they are buying and can't leave if they want to, a market will not stay competitive. Thus 3 of the principles can be good questions.
 
 - **What does it do badly? Show me one example.** CCS says users should be told about a model's limitations.
 - **When the model underneath changes, who tests it again, and will you tell me?** CCS recommends regular testing, because performance can drift over time.
@@ -58,9 +58,7 @@ Write down: the three questions and provide space for all the answers.
 
 ## 4. What will I test it on?
 
-## None of these lists can get you the test
-
-MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in her article on how teams evaluate their solutions: "A public benchmark tells you how a model did on someone else's tasks." I believe the same for the solutions you purchase.
+None of these lists can get you the test. MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in her article on how teams evaluate their solutions: "A public benchmark tells you how a model did on someone else's tasks." I believe the same for the solutions you purchase.
 
 [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=before-the-demo)
 
@@ -71,11 +69,11 @@ You don't need an elaborate benchmark. I haven't created a benchmark for the tas
 3. Write down what the answer must catch before you run anything.
 4. Give every tool the same documents and the same instructions, including the tool you already own.
 
-Watch out for the documents as well. A trial account may not be covered by the protections of a paid contract, so you might want to use a template, a public document or whatever you can think of unless you have cleared it.
+Watch out for the documents as well. A trial account may not be covered by the protections of a paid contract, so you might want to use a template, a public document or something you've made up, unless you have cleared it.
 
-If you find yourself wanting to test your ability to review NDAs, you can try using an NDA that buries an indemnity in the definitions. The tool should be able to pass if it finds the indemnity and explains why it is important. It doesn't pass because the summary is well-written.
+If you find yourself wanting to test a tool's ability to review NDAs, you can try using an NDA that buries an indemnity in the definitions. The tool should be able to pass if it finds the indemnity and explains why it is important. It doesn't pass because the summary is well-written.
 
-Write down: What do you want to be able to do? And what should the answer look like?
+Write down: What are the tasks? And what must the answer catch?
 
 ## 5. How long do I sign for, and what would make me stop?
 
@@ -91,7 +89,7 @@ Try a variation of Ryan McDonough's [exit test](https://www.ryanmcdonough.co.uk/
 
 So, run your tests from question 4 again on this tool and whatever else is out there then. Your tests, your baseline and your playbook should be in your folders. Don't keep it only on the product of the vendor. It's one of the things you get to keep from the investment.
 
-Not renewing today doesn't mean you made a bad decision. You paid a year to find out, and you did find out.
+Not renewing doesn't mean you made a bad decision. You paid a year to find out, and you did find out.
 
 Get the following down: The date when you would have to give notice, and one or two findings that would make you stop.
 

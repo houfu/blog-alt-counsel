@@ -47,5 +47,7 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 ### Voice rewrite
 - Houfu ran the draft through his own voice model and settled the result himself. His text replaces the draft word for word. The first draft is commit `58f598c`.
 
+- Houfu approved small fixes where the rewrite had changed a meaning: baseline, tally, test documents, the CCS point on competition, the NDA test, the question 4 "Write down" line, US$, and a stray heading. The excerpt now follows his opening.
+
 ### Next steps
-Check the rewrite against the draft for changed facts, then pitch checkpoint, one audit round, and Sarah's review.
+Houfu to confirm "I do this before I buy anything and every year" and the pronoun for Helen Fan. Then pitch checkpoint, one audit round, and Sarah's review.
