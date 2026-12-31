@@ -44,5 +44,8 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - The solo version of McDonough's exit test.
 - The final check with finance or the business, and the closing line.
 
+### Voice rewrite
+- Houfu ran the draft through his own voice model and settled the result himself. His text replaces the draft word for word. The first draft is commit `58f598c`.
+
 ### Next steps
-Houfu's read of the draft. Then pitch checkpoint, one audit round, and Sarah's review.
+Check the rewrite against the draft for changed facts, then pitch checkpoint, one audit round, and Sarah's review.
