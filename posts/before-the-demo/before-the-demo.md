@@ -58,7 +58,7 @@ Ask every vendor the same three, and write down the answers. A vendor who can re
 
 ## 4. What will I test it on?
 
-None of these lists can give you the tests. MinLaw's guide tells you to define what acceptable performance looks like, but only you know that for your work. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) when she wrote about teams checking the tools they build: "A public benchmark tells you how a model did on someone else's tasks." I think the same goes for the tools you buy.
+None of these lists can give you the tests. MinLaw's guide tells you to define what acceptable performance looks like, but only you know that for your work. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) when writing about teams checking the tools they build: "A public benchmark tells you how a model did on someone else's tasks." I think the same goes for the tools you buy.
 
 [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=before-the-demo)
 
