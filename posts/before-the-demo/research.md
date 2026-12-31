@@ -52,6 +52,8 @@ https://legalengineering101.substack.com/p/4-predictions-i-may-regret
 ### Ryan McDonough, "The Decade Nobody Can Predict"
 https://www.ryanmcdonough.co.uk/the-decade-nobody-can-predict
 - "I'd take one completed matter, including an awkward exception, and ask a colleague who hadn't worked on it to establish why we'd reached the decision we had, using only what we could take out of the platform."
+- On the other side: "There's a cost to keeping your options open". Accepting a dependency "could prove to be an excellent decision" if the benefits outweigh the cost of changing direction.
+- On stopping: "I'd quite like to see more strategies accompanied by a record of the assumptions that would invalidate them, who is responsible for monitoring those assumptions and when the organisation intends to review them."
 - Written about law firms building services on a platform. A solo counsel has no colleague to ask; the draft needs a version for one.
 
 ### Helen Fan, "My 2026 in Legal AI and What I'm Betting On for 2027"

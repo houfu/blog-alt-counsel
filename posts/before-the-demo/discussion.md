@@ -23,6 +23,10 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - Drop "non-binding" for CCS's own words.
 - Soften "what neither list gives": the lists mention testing but cannot supply the tests.
 
+### Houfu's direction
+- Agreed to bring out why CCS cares: leaving matters. He added the tension the piece now turns on: proving a workflow takes time and investment, and you must be ready to give that investment up.
+- Thesis, spine and beats amended to match. The calendar pitch treated lock-in as one question among several; it is now the centre. Pitch still awaiting approval.
+
 ### Open questions for Houfu
 1. What moment is behind this? Has he been the one told to bring in AI, or sat through the demo?
 2. Has he run his own tests on a tool before buying or rejecting it? In November he wrote that his were "tests, not evals".
