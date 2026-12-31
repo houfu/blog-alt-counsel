@@ -22,7 +22,7 @@ Here is my version of the checklist. For a legal team of 1 to 3 people, it is 5 
 
 ## 1. Do I already own something that could do this?
 
-Elly Meenan, who is employed by a legal AI company, anticipates that AI spending will be subjected to tougher scrutiny in 2027. This includes this question as well. ["Could we achieve the same outcome with something we already own?"](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) I do this before I buy anything and every year because the answer is likely to change. There have been big improvements in general-purpose tools. In my work, business users are now running their legal agent in their Copilot and I read the results.
+Elly Meenan, who is employed by a legal AI company, anticipates that AI spending will be subjected to tougher scrutiny in 2027. This includes this question as well. ["Could we achieve the same outcome with something we already own?"](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) I would do this before I buy anything and every year because the answer is likely to change. There have been big improvements in general-purpose tools. In my work, business users are now running their legal agent in their Copilot and I read the results.
 
 However, there's a catch here. Singapore's competition authority, the Competition and Consumer Commission of Singapore (CCS), [studied the AI market this year](https://isomer-user-content.by.gov.sg/45/2a0272f8-4aef-4d2c-ae24-9257e84b3e8e/Artificial%20Intelligence%20in%20Singapore%20-%20Market%20Study%20Report%20%28Nov%202026%29.pdf). It stated that it can be difficult to move away from AI integrated in the office software you are already using because your workflows, training and data are already in there. The answer might be the tool you own. However, it must still be put through the other 4 questions.
 
@@ -58,7 +58,7 @@ Write down: the three questions and provide space for all the answers.
 
 ## 4. What will I test it on?
 
-None of these lists can get you the test. MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in her article on how teams evaluate their solutions: "A public benchmark tells you how a model did on someone else's tasks." I believe the same for the solutions you purchase.
+None of these lists can get you the test. MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in an article on how teams evaluate their solutions: "A public benchmark tells you how a model did on someone else's tasks." I believe the same for the solutions you purchase.
 
 [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=before-the-demo)
 

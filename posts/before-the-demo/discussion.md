@@ -50,4 +50,4 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - Houfu approved small fixes where the rewrite had changed a meaning: baseline, tally, test documents, the CCS point on competition, the NDA test, the question 4 "Write down" line, US$, and a stray heading. The excerpt now follows his opening.
 
 ### Next steps
-Houfu to confirm "I do this before I buy anything and every year" and the pronoun for Helen Fan. Then pitch checkpoint, one audit round, and Sarah's review.
+Pitch checkpoint, one audit round, and Sarah's review.
