@@ -16,10 +16,11 @@ These are the user's own words. Any rewording from here on is a decision to log.
 
 **Claude's Analysis:**
 - Eight candidate wordings, three of which Claude thinks are wrong (research.md Part 7). Shortlist: "What's already inside wins", "It all moves out of sight", "The day job wins".
+- Claude first wrote that the recommended wording "runs against the field". After reading seven more pieces in full that was wrong: LegalQuants' public piece "2027: The Silent Resistance" and three others already say change will be slower than the technology.
 - Houfu's year-end post of 17 December ("The Year My Day Job and Night Job Collided") already holds the experience behind all three predictions, in his published words. Claude quoted it instead of asking him again.
 
 **Claude's Recommendation:**
-"What's already inside wins" as the claim, the day-job story as what carries it, and the three original predictions kept as its three parts so each still gets a test. Reasons: it uses his phrase, it runs against the field, it can fail, and it continues the scorecard's last line.
+"What's already inside wins" as the claim, the day-job story as what carries it, and the three original predictions kept as its three parts so each still gets a test. Reasons: it uses his phrase, it can fail, and it continues the scorecard's last line. It is less differentiated than Claude first said.
 
 **User Decision:**
 Pending. His words: "maybe they are all interrelated. maybe we can make one big prediction."
@@ -28,7 +29,7 @@ Pending. His words: "maybe they are all interrelated. maybe we can make one big 
 Not given yet.
 
 **Outcome:**
-Open. Costs Claude flagged: the cause differs in each part, so "already inside" may be a label on three causes; "the incumbent wins" needs care with builder readers.
+Open. Costs Claude flagged: the cause differs in each part, so "already inside" may be a label on three causes; "the incumbent wins" needs care with builder readers; and the LegalQuants piece argues the old process also beats an agent built inside Copilot, which is Houfu's own 2027 goal.
 
 ### Decision: Prediction 1 is about what is already inside, not features (2026-12-30, Session 1)
 
@@ -124,7 +125,7 @@ He wants to see where the field is before testing his own predictions against it
 - Collected peer scorecards of 2026 predictions
 - Tested Houfu's three predictions against the survey plus a targeted search (research.md Part 5)
 - Checked the premises in Houfu's detail and looked for recurring surveys to score against (30 Dec)
-- Second collection of peer predictions, about 30 pieces, most from search results only (1 Jan 2027; research.md Part 6)
+- Second collection of peer predictions, about 30 pieces, nine read in full (1 Jan 2027; research.md Part 6)
 - Drafted eight candidate wordings for a single prediction, with a shortlist of three (research.md Part 7)
 
 ### Writing
@@ -132,7 +133,7 @@ He wants to see where the field is before testing his own predictions against it
 
 ### Quality Control
 - Spot-checked direct quotes and statistics in research.md against the fetched pages
-- Second collection: every quotation from the four pieces read in full was checked against the source text by script
+- Second collection: every quotation from the pieces read in full (74 in all) was checked against the source text by script
 - Marked every source with a read level (full, partial, snippet) and a vendor flag
 
 ## WHAT WORKED / DIDN'T WORK
@@ -151,7 +152,8 @@ He wants to see where the field is before testing his own predictions against it
 | Fetched several roundups in one batch | Long pages were truncated; some entries only partly read | Fetch long roundups one at a time, or with a question |
 | Tested prediction 1 as a contest between legal offerings | Houfu: it is about what is already inside, not features | Ask what a prediction is about before testing it |
 | Assumed the Legal Engineering 101 fetch was truncated | It is paywalled; Houfu pointed to his Outlook copy, which is the same free preview | Check for a paywall marker before calling a short page truncated |
-| Planned a reading round of about 15 new pages | This session could not fetch most of the sites; the second collection is mostly headline-level | Check what the session can reach before planning a reading round; read subscribed newsletters from the emailed edition |
+| Planned a reading round of about 15 new pages | The session's network settings blocked most of the sites. Houfu allowed nine; seven pages were then read, two Forbes pages refused the fetch and one loaded without text | Check what the session can reach before planning a reading round; read subscribed newsletters from the emailed edition |
+| Recommended a wording as "running against the field" from headlines | The full reads showed four peers already in the same camp | Do not judge differentiation from search results; read first |
 
 ## SESSIONS (Chronological Detail)
 
@@ -161,7 +163,7 @@ He wants to see where the field is before testing his own predictions against it
 Houfu opened work on the 2027 predictions post. He asked for a wide look at what peers have predicted so far, grouped into themes and compared with 2026, before sharing his own.
 
 ### What Claude Did
-- Research: about 20 searches and 35 pages; created `research.md`. Three further search rounds on 30 Dec for premises and baselines. Second collection on 1 Jan: about 30 more pieces, six read in full or in part
+- Research: about 20 searches and 35 pages; created `research.md`. Three further search rounds on 30 Dec for premises and baselines. Second collection on 1 Jan: about 30 more pieces, nine read in full and three in part
 - Analysis: 11 themes; a 2026-to-2027 shift table; Houfu's five 2026 calls against the 2027 field; nine gaps; eight candidate wordings for one prediction
 - Writing: none
 - Tools: Ghost archive check confirmed no 2027 predictions post exists
@@ -181,15 +183,17 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Settled: prediction 2 means the building moved inside the employer's Copilot, out of public view (see audit trail)
 - Settled: prediction 3 means the user's personality, lawyers included, and is tested by what happens around it. Open: personality or working conditions as the diagnosis, and which traits
 - ❌ Didn't: Legal Engineering 101 is paywalled after the first of four predictions, in the email too; Legaltech Hub's scorecard is paywalled; Rob Toews's 2027 list was not yet published
-- ✅ Worked: the second collection adds three patterns (the client goes first, access becoming permissioned, resistance forecast by name) and one piece for solo and small firms
-- ❌ Didn't: most second-collection pieces could not be fetched and are recorded from search results
+- ✅ Worked: the second collection adds four patterns (the client goes first; access becoming permissioned; a slow-change camp; disagreement about what makes the difference once tools are the same) and one piece for solo and small firms
+- ✅ Worked: prediction 3 now has a dated opposing bet (training decides, visible by end of 2027) and three rival causes (temperament, working conditions, incentives)
+- ❌ Didn't: two Forbes pieces and one e27 piece could not be read; about a dozen more are headline-level
+- Environment: Houfu approved adding nine sites to the session environment's allowed hosts on 1 Jan
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new)
 
 ### Next Steps
 - Houfu picks a wording for the single prediction, or keeps three
 - Houfu confirms whether his year-end post is the experience the post opens on; the vulnerability comes from him
-- Read the second collection's headline-only pieces in full if the session can reach them
+- Decide whether the single prediction expects the old process to beat his own build inside Copilot (the LegalQuants argument)
 - Check ILTA's full report before using 19% as the prediction 1 baseline
 - Prediction 3: decide whether personality is the scored claim or the explanation
 - Choose a test and threshold for each prediction, then pitch

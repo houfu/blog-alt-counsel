@@ -13,7 +13,7 @@ About 35 sources published between 2 and 29 December 2026 were collected; the tw
 
 The field is still written by vendors and BigLaw innovation heads for each other. Almost nothing is aimed at solo counsel or small teams, nobody has published a Singapore legal AI predictions list, and very few predictors grade their own past calls.
 
-A second collection on 1 January 2027 added about 30 pieces (Part 6), most known from search results only. It adds three things: more voices putting the first pass of legal work inside the client, a view that access to AI is becoming permissioned, and the first forecast of resistance by name. One piece is written for solo and small firms, in US private practice.
+A second collection on 1 January 2027 added about 30 pieces (Part 6), nine of them read in full. It adds four things: more voices putting the first pass of legal work inside the client, a view that access to AI is becoming permissioned, a small camp predicting that change will be slower than the technology, and a disagreement about what makes the difference once everyone has the same tools. One piece is written for solo and small firms, in US private practice.
 
 ---
 
@@ -305,12 +305,12 @@ Predictions that capability would improve came true, often by more than predicte
 1. **Solo counsel and small teams.** One comment on a LinkedIn post and one table row on otp.sg. Every roundup assumes an innovation team. Update, 1 January: Carolyn Elefant's platform for US solo and small firms now exists (Part 6). Nothing yet for a solo in-house counsel.
 2. **A Singapore or ASEAN legal AI forecast.** Institutional statements and trade press exist. No practitioner has published a list.
 3. **Who pays for review when the business runs the agent.** The move is predicted; the cost allocation is not.
-4. **Practitioner-run evals.** Vendors and academics mention independent scores. Nobody predicts lawyers testing models on their own work.
+4. **Practitioner-run evals.** Vendors and academics mention independent scores. Nobody predicts lawyers testing models on their own work. Update, 1 January: Helen Fan and Stephen Smith now do (Part 6).
 5. **Open-weight and local models in legal.** Landay mentions sovereignty. No legal list does.
 6. **Metered AI against lawyer-built tools.** Metering is widely predicted. Nobody connects it to who funds an in-house build.
 7. **Legal information infrastructure.** Nothing on case law and statute access for agents, in any jurisdiction.
 8. **Self-represented litigants.** Pfefferkorn, Schlegel and the Chief Justice only.
-9. **Self-scoring.** Six predictors were found grading their own 2026 calls, five of them in legal. The largest roundup does not ask contributors to.
+9. **Self-scoring.** Six predictors were found grading their own 2026 calls, five of them in legal. The largest roundup does not ask contributors to. Update, 1 January: Smith and Ponzo promise to grade themselves in December, and Jones Walker grades last year's forecasts (Part 6).
 
 ---
 
@@ -549,15 +549,22 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 
 ## Part 6: Second collection (1 January 2027)
 
-Houfu asked for more predictions on 1 January 2027. This part adds about 30 pieces published or found since 29 December. Read levels are weaker than in Part 1: this session could not fetch several of the sites, so most of the new pieces are known from search results only. Six were read in full, in part or in passages, one of them Houfu's own year-end post. Verify anything marked Snippet before quoting it.
+Houfu asked for more predictions on 1 January 2027. This part adds about 30 pieces published or found since 29 December. Nine were read in full, three in part or through a summary, and the rest are known from search results only. Houfu's own year-end post was also read. Verify anything marked Snippet before quoting it.
 
-### Read in full, in part or in passages
+### Read in full or in part
 
 | Source | Date | Read | Region | What it says |
 |---|---|---|---|---|
 | Helen Fan, [My 2026 in Legal AI and What I'm Betting On for 2027](https://open.substack.com/pub/helenfan1/p/my-2026-in-legal-ai-and-what-im-betting) (Helen's Legal AI Lab) | 28 Dec | Full (emailed edition) | ⚠️ US | One bet, organisational transformation, in four areas: self-learning data layers, internal benchmarks, client-facing AI, agent governance and alignment |
 | Carolyn Elefant, [A Platform, Not Predictions for Solo and Small Law Firms](https://open.substack.com/pub/carolynelefant/p/a-platform-not-predictions-for-solo) (Unconventional AI for Solos & Smalls) | 31 Dec | Full (emailed edition) | ⚠️ US | Declines to predict. Offers a six-point policy platform for independent firms, and one prediction |
-| Raymond Sun, [My predictions for AI in 2027](https://open.substack.com/pub/techieray/p/my-predictions-for-ai-in-2027ctrlaireg) (Ctrl+AI+Reg) | 29 Dec | Partial (four headline predictions are free; the analysis is paywalled) | 🌍 Global | Four predictions on enterprise risk culture, listed below |
+| LegalQuants Insights, [2027: The Silent Resistance](https://www.legalquants.com/insights/2027-the-silent-resistance) (public page) | 24 Dec | Full | 🌍 Global | AI will be everywhere and change will still be slow, because the people who must approve a redesign have more to lose from it than from waiting |
+| Stephen Smith, [My 10 AI predictions for law firms in 2027, plus five wild ones](https://www.smithstephen.com/p/my-10-ai-predictions-for-law-firms) | 30 Dec | Full | ⚠️ US | Ten predictions he will grade next December, and five he will not |
+| Brandon Ponzo, [My 2027 legal tech (and adjacent) predictions](https://brandonponzo.substack.com/p/my-2027-legal-tech-and-adjacent-predictions) | 27 Dec | Full | ⚠️ US personal injury. Vendor | Three predictions, scored in December: AI on both sides of a negotiation, more states limiting outside money, an agent in Slack or Teams |
+| Ari Kaplan, [Legal AI reaches 'the end of the beginning' as cost, value become focus in 2027](https://www.abajournal.com/columns/article/legal-ai-reaches-the-end-of-the-beginning-as-cost-and-value-become-the-focus-in-2027) (ABA Journal) | 17 Dec | Full | ⚠️ US. Reports a study commissioned by Disco, a vendor | Adoption pressure is now a mandate; agents are in use; pricing and the billable hour lag |
+| Everlaw, [How AI Changed the Practice of Law in 2026 and What Comes Next](https://www.everlaw.com/blog/year-in-review/how-ai-changed-the-practice-of-law-in-2026-and-what-comes-next) | 31 Dec | Full | ⚠️ US. Vendor roundup, 16 contributors | Discovery, accountability, pricing, public records and access to justice |
+| Jones Walker, [How 2027 Will Test AI Governance](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/how-2027-will-test-ai-governance.html) | 31 Dec | Full | ⚠️ US | Seven predictions, each with a stated confidence level |
+| DraftWise, [Legal AI in 2027: Five Predictions and What They Mean for Law Firms](https://www.draftwise.com/blog/legal-ai-predictions-2027) | 22 Dec | Full | ⚠️ US. Vendor | Same models everywhere, so firms compete on what they own |
+| Raymond Sun, [My predictions for AI in 2027](https://open.substack.com/pub/techieray/p/my-predictions-for-ai-in-2027ctrlaireg) (Ctrl+AI+Reg) | 29 Dec | Partial (four headline predictions are free; the analysis is paywalled) | 🌍 Global | Four predictions on enterprise risk culture |
 | Mustafa Suleyman (CEO, Microsoft AI), "15 Predictions for AI in 2027" | 29 Dec | Passages of a secondary commentary ([Flavio Copes](https://flaviocopes.com/mustafa-suleyman-ai-2027), 30 Dec). His own post was not read. [Reuters](https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30) headline only | 🌍 Global | Frontier access narrows and is gated; most computer-based knowledge tasks automated by August 2027 |
 | Chambers and Partners, [Asia-Pacific Legal Market 2027](https://chambers.com/thought-leadership/asia-pacific-legal-market-2027) | 10 Dec | Passage (summary page; the report itself was not read) | ✅ APAC, Singapore among six markets examined | In-house teams keep routine work; AI shows up in legal work mainly as infrastructure mandates |
 | Houfu, [The Year My Day Job and Night Job Collided](https://www.alt-counsel.com/day-job-night-job-collided/) | 17 Dec | Full | ✅ Singapore | Not a prediction. His own year-end post, used in Part 7 |
@@ -566,16 +573,57 @@ Houfu asked for more predictions on 1 January 2027. This part adds about 30 piec
 
 - Data layers: "Everyone can buy the same tools. Nobody else has your matters."
 - Internal benchmarks: "Every legal organization should have its own benchmark." She expects in-house teams to get there before law firms.
-- Client-facing AI: "In the long run, I think whole legal workflows will become client-facing." She notes Harvey and Legora announced intake tools for in-house teams on the same day in October.
+- Client-facing AI: "In the long run, I think whole legal workflows will become client-facing."
 - On training: "It also changed my mind about training. I used to think that teaching people to use AI mattered most. But when you can ask an agent to use Claude or Harvey for you, learning the software matters less, and it gets easier for each person to catch up."
 - On who starts ahead: "iManage, NetDocuments and Clio already have the files and the trust of the firms that use them. Their position still looks very hard to shake, and they are all building their own versions of Harvey right now."
 - Her own answer to "what does a lawyer still have": trust, built by continuing to "keep building and learning in public". She reports going from just over 3,000 followers to more than 30,000 in 2026.
-- She also writes that her public experiment, a simulated firm of two agents and herself, ran for 100 days and that "for 99 percent of lawyers, what I was describing didn't yet connect to anything in their working day".
+- Her public experiment, a simulated firm of two agents and herself, ran for 100 days. She writes that "for 99 percent of lawyers, what I was describing didn't yet connect to anything in their working day".
 
 **Carolyn Elefant.** The only piece in either collection written for solo and small firms. Her platform: no flat bans on AI in courts; protection of privilege for clients' own AI use; fair terms from technology vendors; ethics rule reform; malpractice cover for AI use; parity with investor-backed firms. Her one prediction: "we won't see the demise of solos and smalls this year. What we may see, however, is the quiet infiltration of the regulatory and commercial conditions that could pave the way for their demise down the road, one ethics opinion, one restrictive vendor contract and one insurance exclusion at a time."
 
-- Regulators already acting, as she reports them: "Several federal district courts in Texas and Ohio bar use of generative AI to prepare court filings"; proposed Florida ethics rules "could interfere with lawyers ability to use agents". US only, and her account, not checked against the orders.
+- Regulators already acting, as she reports them: "Several federal district courts in Texas and Ohio bar use of generative AI to prepare court filings". Her account, not checked against the orders.
 - Vendor lock-in: legal AI contracts "with durations of as much as three years", and vendors that "still don't connect at all" through MCP connectors.
+
+**LegalQuants, "The Silent Resistance".** The piece says it grew out of a community discussion and is deliberately informal. Its claim: "the resistance will not give it control, and that's why I think the transformation will be slow, no matter how fast the technology goes."
+
+- The mechanism is incentive, not skill or character: "look at how many people, from the bottom to the very top, have much more to lose in the short term from changing than from not changing." Who is in the resistance? "Pretty much everyone (me included), and most of us don't know it."
+- On building inside Microsoft: "Take Copilot Studio, the Microsoft tool that lets almost anyone in a company build an AI agent (if IT agrees)." The agent it imagines meets folders nobody owns and a committee it was meant to replace, and "A few months later it is answering questions about annual leave."
+- On training: "I think we will teach them how to use AI, bolt them on the old processes and make them part of the resistance." It cites a law firm counting nearly 400 hours of AI training towards first-year billable targets.
+- A number it cites from McKinsey: in 2025, 32% of those surveyed expected AI to reduce headcount within a year; a year later 14% said it had. Not checked at source.
+- Its closing test: "look at how long it takes your own company to remove one approval from one process."
+
+**Stephen Smith.** A former CFO writing for law firms. The ten he will grade: the client does the first round of contract review; the client prices the job before the firm does; a queue at the partner's door to verify work; small firms paid to check ChatGPT's work; senior paralegals building test files for vendor demos; one assistant supporting more attorneys; associates credited for practice deals; firms charging for the attachment to the client alert; a solo attorney getting an AI second chair at a deposition; the cost of bringing a claim falling faster than the cost of defending one.
+
+- His evidence for the first: a survey by Everlaw and Wakefield Research of 300 US in-house legal professionals, in which "54 percent said they were sending less work out because of AI" among teams that use outside firms. Not checked at source.
+- For solos and small firms: "I think you'll start seeing prices on small firms' websites for reviewing a contract somebody put together with AI."
+- One of the five wild ones: "An attorney gets sued for failing to use AI".
+
+**Brandon Ponzo.** Writes for personal injury firms and sells software in that market. "Prediction: AI ends up on both sides of the negotiation. A big auto carrier will be shown making injury offers with no adjuster, and a state will bar lawyers from letting AI negotiate on its own." He reports that on 17 December the Florida Bar posted Proposed Advisory Opinion 27-1, "which would prohibit the independent assignment of AI tasks like taking depositions, negotiating claims, or signing documents". Not checked at source. His third: "a case management system will ship" an agent in Slack or Teams "that you treat like a fellow employee". On Fan's experiment: "It turned heads, ran its 100 days and ended."
+
+**Ari Kaplan.** Reports a study of 104 legal professionals surveyed in summer 2026, plus 33 interviews, split almost evenly between firms and corporate legal departments.
+
+- Pressure: 60% of law firm respondents report pressure from leadership and clients to adopt legal AI, up from 43%. In corporate legal departments 76% say it comes from the highest levels of leadership, up from 64%. One participant: "Adding at least one AI goal is mandatory for the first time this fiscal year".
+- Use: 58% have integrated legal AI into routine processes, up from 35%. 62% now use agents.
+- Worries: security concerns fell from 68% to 43% at firms and from 68% to 55% in corporate teams. Accuracy is the top obstacle (62% and 57%).
+- One in-house lawyer: "We are seeing the role of outside counsel changing from an originator of work to a validator".
+- His conclusion: "the economics of legal practice are likely to change more slowly than the technology itself."
+
+**Everlaw roundup.** The contributions that bear on Houfu's three:
+
+- Joe Patrice (Above the Law): "Trench warfare fully arrives in legal in 2027. Asymmetric advantages disappear as everyone adopts the same AI tools and hurls them at each other." And: "the differentiator becomes rethinking the whole strategic approach."
+- Mark Abramowitz (DiCello Levitt): "The firms that pull ahead will train their lawyers to use AI". "Two firms can buy the same tools and get very different results. By the end of 2027, that difference will be hard to miss."
+- Stephanie Wilkins (Legaltech Hub): "many will realize that AI might be overkill when their tried-and-true automation tools that have been there the whole time can do the job just as well, if not better."
+- Joe Skalski (Everlaw): "2027 will bring the first high-profile case where a lawyer's personal AI account, not a firm-approved tool, becomes the center of a sanctions motion, a privilege fight, or a client data incident."
+- Julie K. Brown (Vorys): "Law firms are only beginning to implement MCP connectors in 2026. In 2027, their use will grow rapidly".
+- David Cuillier (University of Florida) on a backlash in law-making: "In the 2026 sessions we identified 57 such bills across the country – a 78% increase from the 32 the previous session." The bills would restrict AI-written and vexatious public records requests.
+- Gloria Lee (Everlaw): "A Fortune 100 in-house legal team will add an AI-first/AI-native law firm to its panel."
+
+**Jones Walker.** Its thesis: "in 2027, the distance between an AI governance commitment and evidence that it works will become much harder to ignore." Seven predictions: state compliance will not wait for federal policy; contracts govern what agents may do, not only what they output; insurance becomes a governance pressure point; existing law is tested against autonomous conduct; chatbots are judged by function; incident response has to deal with what already happened; evidence becomes the measure.
+
+- Rules it lists as taking effect on 1 January 2027 in the US include California's SB 574, which "addresses attorneys' verification, confidentiality and court disclosure duties when using generative AI". Not checked at source.
+- On grading forecasts: "The operational forecasts largely held". "The calendar forecasts fared worse."
+
+**DraftWise.** Opens: "Most large law firms now have access to the same AI models. The question for 2027 is how to win when your competitors have the same ones as you." Its first prediction splits the market: "In-house legal is a cost center", so "a broad, general-purpose platform is a sensible choice", while a firm has to stand out. Its second: "more law firms will contract directly with model providers such as Anthropic and OpenAI, and pay for what they use."
 
 **Raymond Sun.** The four, as written:
 
@@ -594,19 +642,12 @@ The same edition reports a Singapore item: on 27 December the Singapore Police F
 
 | Source | Date | Region | What the search result shows |
 |---|---|---|---|
-| Stephen Smith, [My 10 AI predictions for law firms in 2027, plus five wild ones](https://www.smithstephen.com/p/my-10-ai-predictions-for-law-firms) | 31 Dec | ⚠️ US | "Your client will do the first round of contract review"; "Your client will price the job before you do"; a figure of 54% of in-house teams sending less work out |
-| Brandon Ponzo, [My 2027 legal tech (and adjacent) predictions](https://brandonponzo.substack.com/p/my-2027-legal-tech-and-adjacent-predictions) | Dec | ⚠️ US | AI on both sides of a negotiation |
 | Heather Stevenson, [Predictions for In-House Legal (2027)](https://www.linkedin.com/posts/heatherlstevenson_predictions-for-in-house-legal-2027-activity-7543288407486078976--Kzu) | Dec | ⚠️ US | "Agents will become part of the team"; "Relationships will matter more" |
-| Joseph Andrew, [Five Big Predictions For The Business Of Law In 2027](https://www.forbes.com/sites/josephandrew/2026/12/29/five-big-predictions-for-the-business-of-law-in-2027) (Forbes) | 29 Dec | ⚠️ US | AI operating firms' CRM and ERP systems |
-| Everlaw, [How AI Changed the Practice of Law in 2026 and What Comes Next](https://www.everlaw.com/blog/year-in-review/how-ai-changed-the-practice-of-law-in-2026-and-what-comes-next) | 31 Dec | ⚠️ US, Vendor | Joe Patrice: "Trench warfare fully arrives in legal in 2027. Asymmetric advantages disappear as everyone adopts the same AI" |
-| DraftWise, [5 Legal AI Predictions for 2027](https://www.draftwise.com/blog/legal-ai-predictions-2027) | 22 Dec | ⚠️ US, Vendor | "Law firms and in-house teams stop buying the same AI"; "More firms buy tokens directly from Anthropic and OpenAI" |
-| Jones Walker, [How 2027 Will Test AI Governance](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/how-2027-will-test-ai-governance.html) | 31 Dec | ⚠️ US | "Enterprise AI negotiations in 2027 will increasingly distinguish systems that generate outputs from systems authorized to take actions." |
-| e27, [2027 is the year the law catches up with AI agents. Southeast Asian founders should get ready now](https://e27.co/2027-is-the-year-the-law-catches-up-with-ai-agents-southeast-asian-founders-should-get-ready-now-20261217) | 17 Dec | ✅ Southeast Asia | Courts and EU law treating AI as a product; liability for agents |
-| LegalQuants, [2027: The Silent Resistance](https://www.legalquants.com/insights/2027-the-silent-resistance) (public insights page) | 24 Dec | 🌍 Global | "If you are an AI Architect, don't fight the resistance, because you will lose. Find allies inside it. Start with a process that nobody defends anymore." |
-| Ari Kaplan, [Legal AI reaches 'the end of the beginning' as cost, value become focus in 2027](https://www.abajournal.com/columns/article/legal-ai-reaches-the-end-of-the-beginning-as-cost-and-value-become-the-focus-in-2027) (ABA Journal) | 17 Dec | ⚠️ US | Headline only |
+| Joseph Andrew, [Five Big Predictions For The Business Of Law In 2027](https://www.forbes.com/sites/josephandrew/2026/12/29/five-big-predictions-for-the-business-of-law-in-2027) (Forbes) | 29 Dec | ⚠️ US | AI operating firms' CRM and ERP systems. The site refused the fetch |
+| Rob Toews, [10 AI Predictions For 2027](https://www.forbes.com/sites/robtoews/2026/12/30/10-ai-predictions-for-2027) (Forbes) | 30 Dec | 🌍 Global | First of ten: a tech giant acquires a rocket launch company for orbital data centres. The other nine were not read; the site refused the fetch |
+| e27, [2027 is the year the law catches up with AI agents. Southeast Asian founders should get ready now](https://e27.co/2027-is-the-year-the-law-catches-up-with-ai-agents-southeast-asian-founders-should-get-ready-now-20261217) | 17 Dec | ✅ Southeast Asia | Courts and EU law treating AI as a product; liability for agents. The page loaded without its article text |
 | Persuit, [My 2027 prediction: the firm that shows its AI savings wins](https://www.persuit.com/learn/my-2027-prediction-the-firm-that-shows-its-ai-savings-wins) | 10 Dec | ⚠️ US, Vendor | General counsel want transparency on AI savings, not overnight fee cuts |
 | Legalfly, [Microsoft Copilot Legal in 2027: Skills, Use Cases & Limits](https://www.legalfly.com/post/microsoft-copilot-for-legal) | 2 Dec | ⚠️ EU, Vendor | "Teams run both: Copilot for legal skills inside the Microsoft 365 apps lawyers already use", with the vendor's product beside it |
-| Rob Toews, [10 AI Predictions For 2027](https://www.forbes.com/sites/robtoews/2026/12/30/10-ai-predictions-for-2027) (Forbes) | 30 Dec | 🌍 Global | First of ten: a tech giant acquires a rocket launch company for orbital data centres. The other nine were not read |
 | EY, [Top 10 predictions for technology companies in 2027](https://www.ey.com/en_th/insights/tech-sector/top-10-predictions-for-technology-companies-in-2027) | 14 Dec | 🌍 Global | "customers will buy fewer software seats and push harder on price" |
 | Bloomberg Law, [2027 Legal Forecast](https://pro.bloomberglaw.com/insights/business-of-law/2027-legal-forecast) | 11 Dec | ⚠️ US | AI policy and litigation trends, changing enforcement priorities |
 | The Danos Group, [The General Counsel Outlook 2027: Five Shifts Ahead](https://www.thedanosgroup.com/us/the-general-counsel-outlook-2027-five-shifts-ahead) | 11 Dec | ⚠️ US financial services | From AI oversight to regulation; what the shifts mean for hiring |
@@ -618,27 +659,32 @@ Seen by title or one line, no link recorded: Law.com Corporate Counsel, "What Li
 
 ### What the second collection adds
 
-1. **The client goes first.** Fan, Smith, Ponzo, Stevenson and Chambers all put the first pass of legal work inside the client: intake agents, first-round contract review, routine work kept in-house. In Part 2 this sat inside Themes 5 and 6. It now has enough voices to stand alone, and it is the seat Houfu writes from.
-2. **Access is becoming permissioned.** Suleyman (gated frontier APIs, open-weight models falling behind), Sun ("quasi-permissioned technology") and Elefant (court bans, three-year vendor contracts) describe the same thing from three sides: what a lawyer can use depends on who lets them. Part 1 had this only as security lockdown.
-3. **Resistance is now somebody's forecast.** In Part 5 the field treated reluctance as a skills gap. LegalQuants' public piece forecasts resistance by name, Sun expects privacy worries to become surveillance worries, and Elefant lists regulators already restricting use.
-4. **Same tools, different organisations.** Fan ("Everyone can buy the same tools"), Patrice ("everyone adopts the same AI") and Kaplan's headline agree that the tool stops being the difference. DraftWise, a vendor, predicts the opposite.
-5. **Gap 1 is partly closed.** Elefant writes for solos and small firms, in US private practice. Nothing yet for a solo in-house counsel, and nothing for Singapore.
-6. **Gap 2 stands.** Still no Singapore practitioner's list. The regional additions are Chambers, e27 and the police and Cyber Security Agency statement.
+1. **The client goes first.** Fan, Smith, Kaplan's interviewee ("from an originator of work to a validator") and Chambers all put the first pass of legal work inside the client. In Part 2 this sat inside Themes 5 and 6. It now has enough voices to stand alone, and it is the seat Houfu writes from.
+2. **Access is becoming permissioned.** Suleyman (gated frontier APIs), Sun ("quasi-permissioned technology"), Elefant (court bans, three-year contracts), Ponzo (the Florida opinion), Skalski (personal accounts against firm-approved tools) and the Jones Walker calendar describe the same thing: what a lawyer can use depends on who lets them.
+3. **A slow-change camp now exists.** LegalQuants ("slow, no matter how fast the technology goes"), Kaplan ("more slowly than the technology itself"), Wilkins (tools "that have been there the whole time") and Patrice (trench warfare). In Part 1 almost nobody said this.
+4. **Same tools, so the difference is somewhere else. They disagree where.** Fan says the organisation. DraftWise says the intelligence a firm owns. Abramowitz says training. Patrice says strategy. LegalQuants says incentives. Nobody in either collection says temperament.
+5. **More self-scorers.** Smith and Ponzo both promise to grade themselves in December. Jones Walker grades last year's forecasts and attaches a confidence level to each new one. Gap 9 is narrowing.
+6. **Practitioner-run testing is now predicted.** Fan (internal benchmarks) and Smith (paralegals building test files). Gap 4 is partly closed.
+7. **Solo and small firms.** Elefant's platform, and two of Smith's ten. All US private practice. Nothing yet for a solo in-house counsel, and still no Singapore practitioner's list (Gap 2 stands). The regional additions are Chambers, e27 and the police and Cyber Security Agency statement.
 
 ### Against Houfu's three
 
 **Prediction 1 (what is already inside).**
-- For: Fan's "Nobody else has your matters"; Patrice's "same AI"; Legalfly selling itself as the thing that runs beside Copilot, which is a vendor fighting what is already inside by standing next to it; Suleyman and Sun on gated access, which leaves the employer's platform as the way most lawyers reach a frontier model.
+- For: Fan's "Nobody else has your matters". DraftWise on in-house teams choosing "a broad, general-purpose platform". Ponzo expecting the agent to arrive inside Slack or Teams. Skalski on approved tools beating personal accounts. Legalfly selling itself as the thing that runs beside Copilot. Suleyman and Sun on gated access.
 - Complication: Fan names iManage, NetDocuments and Clio as the ones that "already have the files and the trust". "Already inside" has more than one owner.
-- Against: DraftWise has firms buying tokens directly from the labs. Sun expects anti-competitive challenges once an agent platform behaves like an operating system.
+- Complication: the LegalQuants piece agrees that Copilot is inside and says the old process is inside too, and beats it. Its Copilot Studio agent ends up "answering questions about annual leave". Houfu's own-desk test, an always-on agent running unattended, would be a test of exactly this.
+- Against: Brown expects MCP connectors to grow rapidly, and connectors are how an outside tool reaches the data inside. DraftWise has law firms buying tokens directly from the labs. Sun expects anti-competitive challenges once an agent platform behaves like an operating system.
+- A refinement the evidence suggests: the claim looks strongest for in-house teams, which is Houfu's seat, and weakest for large firms that must look different from each other.
 
 **Prediction 2 (the building moved inside).**
 - Against: Fan built in public all year, grew tenfold, and names building in public as her moat.
-- For: the same piece. Her public experiment stopped at day 100, and her 2027 bet is on work "only an organization can do for itself". Houfu's own year-end post is evidence too (Part 7). The Singapore breach statement adds pressure to lock work down.
+- For: her public experiment stopped at day 100, and her 2027 bet is on work "only an organization can do for itself". Skalski expects the first high-profile case about a lawyer's personal AI account. Houfu's own year-end post is evidence too (Part 7). The Singapore breach statement adds pressure to lock work down.
 
 **Prediction 3 (personality, not skills).**
-- For: Fan changed her mind about training. LegalQuants forecasts resistance. Elefant's list gives US examples of the "regulators take more action" test.
-- Complication: Fan's answer to "what is left" is organisational, not personal: a data layer is "an organizational decision, and in most firms nobody owns it". That is the Part 5 diagnosis question again (personality, or the conditions people work in).
+- For the "not skills" half: Fan changed her mind about training. LegalQuants expects trained juniors to be absorbed into old processes.
+- Against the "not skills" half: Abramowitz makes the opposite bet with a date on it. Firms that train their lawyers pull ahead, and "By the end of 2027, that difference will be hard to miss."
+- Against the "personality" half: LegalQuants explains resistance by incentives ("much more to lose in the short term from changing"). Fan explains it by ownership ("an organizational decision, and in most firms nobody owns it"). With the Law Society study in Part 5, that makes three rival causes: temperament, working conditions, incentives.
+- For the tests Houfu proposed: Kaplan's numbers show adoption pressure turning into a mandate (76% of corporate respondents say it comes from the top, up from 64%), which is something lawyers can be unhappy about. Elefant, Ponzo and Jones Walker list US rules already made or proposed. Cuillier counts 57 state bills against 32. A test built on "regulators take more action" has to separate what was already scheduled from what is new, and the US from Singapore.
 - Near misses: Stevenson's "Relationships will matter more" and Fan's "trust" are about the lawyer as a person, but as things a lawyer builds, not traits a lawyer has.
 
 ---
@@ -666,10 +712,10 @@ Whether any of this is the experience the 2027 post opens on is Houfu's call.
 
 | # | One line | How the three fit | Claude's view |
 |---|---|---|---|
-| 1 | **What's already inside wins.** In 2027 the thing already in place beats the thing arriving | The firm's existing platform beats new vendors. The day job's stack beats the side project. The lawyer's temperament beats the training course | Shortlist. Recommended |
+| 1 | **What's already inside wins.** In 2027 the thing already in place beats the thing arriving | The firm's existing platform beats new vendors. The day job's stack beats the side project. The lawyer's temperament beats the training course | Shortlist. Recommended, with a caveat below |
 | 2 | **It all moves out of sight.** The contest, the building and the deciding factor go where outsiders cannot see them | Inside the tenant, inside the firewall, inside the person | Shortlist |
 | 3 | **The day job wins.** The wall came down in 2026; in 2027 the day job takes over the night job | His building runs on the employer's platform, under its rules, and cannot be shown. What still differs between lawyers is whether they will, not whether they can | Shortlist |
-| 4 | **The tool stops being the difference.** Which AI you have will not explain who gets value from it | What the AI can reach (1), where it is built (2) and who is using it (3) explain it | Sound, but Fan and Patrice already say it |
+| 4 | **The tool stops being the difference.** Which AI you have will not explain who gets value from it | What the AI can reach (1), where it is built (2) and who is using it (3) explain it | Sound, but Fan, Patrice, DraftWise and Abramowitz already say the first half |
 | 5 | **Permission, not capability.** What you can do with AI depends on who lets you | Employer's tenant (1), IT and security sign-off (2), courts and regulators (3's test) | Well supported by the second collection. Further from Houfu's own three, and personality fits poorly |
 | 6 | **Legal AI goes quiet.** Fewer launches that matter, fewer public builders, louder objectors | Keeps "less focus and hype" from prediction 2 as the headline | Claude thinks this is wrong. The same bet lost in 2026, and this second collection alone turned up about 30 more prediction pieces |
 | 7 | **Microsoft is the whole story.** Everything else follows from Copilot | Building moves into Copilot; Copilot makes tool skills unnecessary, so personality is what remains | Claude thinks this is wrong. Houfu said prediction 1 "isn't so much about XXX for Legal"; rollouts are gated; others also hold the files |
@@ -678,8 +724,10 @@ Whether any of this is the experience the 2027 post opens on is Houfu's call.
 ### The shortlist
 
 **1. What's already inside wins.**
-- For: it uses Houfu's phrase ("New vendors will have to fight what's already inside"). It has an opponent, because nearly every piece in both collections predicts something new arriving. It can fail. It continues the scorecard's last line, "The work went to whoever had the context."
+- For: it uses Houfu's phrase ("New vendors will have to fight what's already inside"). It can fail. It continues the scorecard's last line, "The work went to whoever had the context."
+- Caveat, added after the full reads: it is not alone. LegalQuants, Kaplan, Wilkins and Patrice all say change will be slower than the technology. What stays Houfu's own is what he names as already inside (the platform that holds the data, the day job, temperament), the in-house Singapore seat, and a scorecard.
 - Costs: the cause differs in each part (access to data, legitimacy and security, disposition), so "already inside" is a pattern and not one mechanism. It can read as "nothing changes", which is not the claim. On a blog about alternatives, "the incumbent wins" needs care with builder readers.
+- An open question it raises: the LegalQuants piece says the old process beats the agent built inside Copilot. If that is right, "already inside" also beats Houfu's own build, and the prediction has to say whether it expects that.
 
 **2. It all moves out of sight.**
 - For: closest to what was settled on 31 December. It explains why each prediction was hard to test.
@@ -701,12 +749,12 @@ Each part names a newcomer and something already in place. The part holds if the
 | The builder | The day job's stack and rules | Public and side-project building | Share of his 2027 builds he can publish |
 | The lawyer | Temperament | Reskilling programmes | A Singapore survey or official statement naming AI or AI training as a source of discontent; or a binding rule from a court or regulator |
 
-An overall rule (for example, right if two of three hold) and whether there is a stake again are Houfu's to set.
+An overall rule (for example, right if two of three hold) and whether there is a stake again are Houfu's to set. Two peers offer formats worth a look: Jones Walker attaches a confidence level to each prediction, and Smith separates the ones he will grade from the ones he will not.
 
 ### Pitch-time checks still owed
 
-- **Test the diagnosis.** Is "already inside" doing real work in all three, or is it a label on three different causes? Prediction 3's own diagnosis is still open.
-- **Differentiation.** Candidate 1 runs against the field. Candidate 4 does not.
+- **Test the diagnosis.** Is "already inside" doing real work in all three, or is it a label on three different causes? For prediction 3 there are now three rival causes on the table.
+- **Differentiation.** Weaker than first thought. Candidate 1 now has company in the slow-change camp, and the LegalQuants piece comes from a community Houfu belongs to. The post would need to build on that piece, not repeat it.
 - **Framing risk.** "Temperament beats training" can read as a verdict on Singapore's reskilling programmes or on lawyers who are reluctant. "The open source project could not get into my day job" touches a community Houfu helps maintain; he has already published that sentence himself.
 
 ---
@@ -814,7 +862,8 @@ Candidate ground where a solo-counsel list would not be "another predictions lis
 - [Legal Engineering 101: 4 Predictions I May Regret](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) — predictions two to four are behind the paywall; the emailed edition is the same free preview
 - Legaltech Hub scorecard and 10 predictions (paywalled)
 - Rob Toews, [10 AI Predictions For 2027](https://www.forbes.com/sites/robtoews/2026/12/30/10-ai-predictions-for-2027) — published 30 December; only the first of ten was seen
-- The second collection's Snippet table in Part 6: Stephen Smith, Brandon Ponzo, Heather Stevenson, Forbes, Everlaw, DraftWise, Jones Walker, e27, LegalQuants' public piece and the ABA Journal column were not read in full
+- The second collection's Snippet table in Part 6. Forbes refused the fetch for both of its pieces, the e27 page loaded without its article text, and Heather Stevenson's post is on LinkedIn
+- Sources cited inside the second collection and not checked: the Everlaw and Wakefield Research in-house survey (54%), the Florida Bar's Proposed Advisory Opinion 27-1, California's SB 574, the McKinsey headcount survey, and the Disco-commissioned study behind the ABA Journal column
 - Mustafa Suleyman's own post of 15 predictions (read through a commentary only)
 - Chambers Asia-Pacific 2027 launch report (summary page only)
 - KPMG Global General Counsel Outlook 2027 (survey open; a possible recurring in-house measure)
@@ -841,5 +890,5 @@ Candidate ground where a solo-counsel list would not be "another predictions lis
 - **Skill deviation:** The research skill expects a locked thesis and outline. This run was a survey requested before the pitch, so there is no section mapping and no "Available, not used" list yet. When a pitch exists, at most three findings from this file should change its beats.
 - **Timing:** Several regular predictors publish in early January (Artificial Lawyer resumes on 6 January). A refresh is due if drafting starts more than a week from this date.
 - **Dead ends:** A search for Jordan Furlong, Zach Abramowitz and Peter Duffy 2027 predictions returned nothing. Two Singapore LinkedIn posts surfaced by search (a year-end reflection and a Law Society Council welcome) held no predictions.
-- **Second collection (1 January 2027):** three search rounds, about 15 queries. This session could not fetch several of the sites, so most new pieces are recorded from search results. Three newsletters were read as emailed editions of public posts; their public links are given. Houfu's year-end post was read from the blog.
+- **Second collection (1 January 2027):** three search rounds, about 15 queries. Seven pages were fetched after Houfu allowed their sites in the session's environment; two Forbes pages refused the fetch and one page loaded without its text. Three newsletters were read as emailed editions of public posts; their public links are given. Houfu's year-end post was read from the blog. Every quotation from the pieces read in full was checked against the source text by script.
 - **Source bias:** Of the legal sources, most are vendors or vendor-adjacent. The independent ones are Global Legal Post, Reuters/Citi, Thomson Reuters Institute, Nicole Black, David Lat, Judge Schlegel, HSF Kramer and Stanford HAI.
