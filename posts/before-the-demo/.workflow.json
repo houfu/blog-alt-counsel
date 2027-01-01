@@ -1,9 +1,9 @@
 {
   "version": 1,
   "pitch_checkpoint": {
-    "at": "2026-12-31T15:41:01.995Z",
-    "verdict": "Matches pitch after critical audit fixes: thesis, scope and template unchanged",
-    "draft_sha": "a2129fabcea0",
+    "at": "2027-01-01T02:57:17.215Z",
+    "verdict": "Matches pitch after Sarah's round: additions and cuts stay inside the five questions",
+    "draft_sha": "f12a44cb409d",
     "pitch_sha": "1b27011ef2e4"
   },
   "audit_rounds": [

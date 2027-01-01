@@ -63,5 +63,10 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - Her price figures come from search summaries only. Not used.
 - Moved the stop example so it follows the tests it refers to.
 
+### Houfu's decisions after round 1
+- Took the four additions (no trial, details removed from finished work, results line, early export), the two cuts (Axiom, Mollick) and the grammar fixes.
+- He built the legal agent his business users run, and the post now says so.
+- Asked for another review as a second opinion. Round 2 goes to Marcus, for a fresh reader.
+
 ### Next steps
-Houfu decides which suggestions to take. Then backlinks, tags and a final proofread.
+Marcus's review, then backlinks, tags and a final proofread.

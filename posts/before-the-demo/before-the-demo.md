@@ -14,7 +14,7 @@ custom_excerpt: >-
   team, to fill in before the first vendor call.
 ---
 
-I found the most useful checklist for buying legal AI in an advertisement. [LexisNexis paid for it](https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo) and it ends with a plug of their product. It's still very useful though, to write down the problem, how things are today, what you would like to achieve and what a tool should do before you get your hands on a demo.
+I found the most useful checklist for buying legal AI in an advertisement. [LexisNexis paid for it](https://www.artificiallawyer.com/2026/12/16/buying-legal-ai-starts-before-the-demo) and it ends with a plug for their product. It's still very useful though. It tells you to write down the problem, how things are today, what you would like to achieve and what a tool should do before you get your hands on a demo.
 
 However, it doesn't talk about leaving. I think leaving should be on the page too, as you can't tell whether a tool is right for you until you've put time into it, and by then it's not so easy to leave.
 
@@ -22,9 +22,9 @@ Here is my version of the checklist. For a legal team of 1 to 3 people, it is 5 
 
 ## 1. Do I already own something that could do this?
 
-Elly Meenan, who is employed by a legal AI company, anticipates that AI spending will be subjected to tougher scrutiny in 2027. One of the questions is this: ["Could we achieve the same outcome with something we already own?"](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) I would do this before I buy anything and every year because the answer is likely to change. There have been big improvements in general-purpose tools. In my work, business users are now running their legal agent in their Copilot and I read the results.
+Elly Meenan, who is employed by a legal AI company, anticipates that AI spending will be subjected to tougher scrutiny in 2027. One of the questions is this: ["Could we achieve the same outcome with something we already own?"](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) I would do this before I buy anything, and every year after, because the answer is likely to change. There have been big improvements in general-purpose tools. In my work, business users now run a legal agent I built in their Copilot, and I read the results.
 
-However, there's a catch here. Singapore's competition authority, the Competition and Consumer Commission of Singapore (CCS), [studied the AI market in 2026](https://isomer-user-content.by.gov.sg/45/2a0272f8-4aef-4d2c-ae24-9257e84b3e8e/Artificial%20Intelligence%20in%20Singapore%20-%20Market%20Study%20Report%20%28Nov%202026%29.pdf). It stated that it can be difficult to move away from AI integrated in the office software you are already using because your workflows, training and data are already in there. The answer might be the tool you own. However, it must still be put through the other 4 questions.
+However, there's a catch here. Singapore's competition authority, the Competition and Consumer Commission of Singapore (CCS), [studied the AI market in 2026](https://isomer-user-content.by.gov.sg/45/2a0272f8-4aef-4d2c-ae24-9257e84b3e8e/Artificial%20Intelligence%20in%20Singapore%20-%20Market%20Study%20Report%20%28Nov%202026%29.pdf). It stated that it can be difficult to move away from AI integrated into the office software you are already using because your workflows, training and data are already in there. The answer might be the tool you own. However, it must still be put through the other 4 questions.
 
 Write down: What do you already pay for, and when was the last time you tried it for this work?
 
@@ -34,9 +34,9 @@ This is where the LexisNexis checklist shines. Pick 1 or 2 problems you will fac
 
 If you are a team of one, you probably don't know the answers. But I wouldn't let that stop you. Keep a tally for two weeks. A rough answer you obtained is more useful than a precise one on a slide from a vendor.
 
-Well, now it's time to think about what better looks like. Saving time is obviously one, but maybe you would prefer getting quicker responses to your business or less work going out. Finally, it's the list of requirements a tool must satisfy before you would consider it (Where is the data stored? Who has to approve it? How much can I spend?)
+Well, now it's time to think about what better looks like. Saving time is obviously one, but maybe you would prefer getting quicker responses to your business or less work going to outside counsel. Finally, list the requirements a tool must satisfy before you would consider it. (Where is the data stored? What must it connect to? Who has to approve it? How much can I spend?)
 
-Oh, large teams do not do this either. According to [Axiom's survey](https://www.axiomlaw.com/blog/how-to-implement-legal-ai), only 11 per cent of companies conducted a careful evaluation with criteria in mind before selecting their tools. Axiom provides legal services and most respondents are in companies with more than US$1 billion in revenue, so I can't say what it is for the rest of us.
+Oh, most large teams skip this too: in [Axiom's survey](https://www.axiomlaw.com/blog/how-to-implement-legal-ai), mostly of companies with more than US$1 billion in revenue, only 11 per cent did a careful evaluation with defined criteria before selecting their tools.
 
 Write down: a problem, the numbers today, the result you want, and your must-haves.
 
@@ -54,22 +54,24 @@ Interestingly, the 10 questions don't get into what the tool does badly, or how 
 
 Ask all vendors these three questions and write down the answers. I would like to talk to the vendor who can tell me what their tool does badly.
 
-Write down: the three questions and provide space for all the answers.
+Write down: the three questions, with space for all the answers.
 
 ## 4. What will I test it on?
 
-None of these lists can get you the test. MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in an article on how teams evaluate their solutions: "A public benchmark tells you how a model did on someone else's tasks." I believe the same for the solutions you purchase.
+None of these lists can give you the test. MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in an article, about the tools teams build themselves: "A public benchmark tells you how a model did on someone else's tasks." I believe the same goes for the solutions you purchase.
 
 [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=before-the-demo)
 
 You don't need an elaborate benchmark. I haven't created a benchmark for the tasks I do either. A few tasks will make a great start:
 
-1. Pick work you've finished, where you know what a good answer looks like.
+1. Pick work you've finished, where you know what a good answer looks like. Use a copy with the names and identifying details removed.
 2. Include one awkward case, the kind that made you stop and think.
 3. Write down what the answer must catch before you run anything.
 4. Give every tool the same documents and the same instructions, including the tool you already own.
 
 Watch out for the documents as well. A trial account may not be covered by the protections of a paid contract, so you might want to use a template, a public document or something you've made up, unless you have cleared the real ones.
+
+If a vendor won't give you a trial, ask them to run your task live on a document you made up. If they refuse, write that down too.
 
 If you find yourself wanting to test a tool's ability to review NDAs, you can try using an NDA that buries an indemnity in the definitions. The tool passes if it finds the indemnity and explains why it is important. It doesn't pass just because the summary is well-written.
 
@@ -79,15 +81,15 @@ Write down: What are the tasks? And what must the answer catch?
 
 This is the really difficult one because two things are true. It's going to take time and money to prove that your workflow is worthwhile. And in the meantime, something even better might come along.
 
-Ethan Mollick refers to this as [the wait calculation](https://www.oneusefulthing.org/p/the-lazy-tyranny-of-the-wait-calculation). So if you start off to a distant star today, you might find that in a few years, a faster ship has been made. So should you wait for that too? Mollick's answer is not so straightforward because if you wait, you don't get to learn anything either. To me, a small legal team should get on the ship and make sure that it can change ships.
+Ethan Mollick refers to this as [the wait calculation](https://www.oneusefulthing.org/p/the-lazy-tyranny-of-the-wait-calculation): if you set off for a distant star today, a faster ship built later might overtake you. But if you wait, you don't get to learn anything. To me, a small legal team should get on the ship and make sure that it can change ships.
 
-If you ask me how long I should sign for, it's one year, renewable. Three months would only tell you whether people liked the demo. Three years can be very long to be on a slow ship. You might pay more per year for a shorter term. However, I will consider that as the cost of being able to leave.
+If you ask me how long you should sign for, it's one year, renewable. Three months would only tell you whether people liked the demo. Three years can be very long to be on a slow ship. You might pay more per year for a shorter term. However, I will consider that as the cost of being able to leave.
 
 A year can also be shorter than it sounds. If you remove the setup at the start and the notice period at the end, you might get 8-9 months of use. Check whether the contract is renewed automatically. The date that matters is the last day you can say no. Note this down when you sign a contract.
 
-Try a variation of Ryan McDonough's [exit test](https://www.ryanmcdonough.co.uk/the-decade-nobody-can-predict) before that date. Pick a completed matter (with an odd exception) and ask a colleague who isn't familiar with the matter to explain how we decided it, "using only what we could take out of the platform". If you can't find a colleague who fits the bill, export a matter from a few months ago and try to explain it to yourself.
+Try a variation of Ryan McDonough's [exit test](https://www.ryanmcdonough.co.uk/the-decade-nobody-can-predict) before that date. Pick a completed matter (with an odd exception) and ask a colleague who isn't familiar with the matter to explain how we decided it, "using only what we could take out of the platform". If you can't find a colleague who fits the bill, export a matter from a few months ago and try to explain it to yourself. Try one export in the first month too, because just before the notice date is too late to fix a bad one.
 
-So, run your tests from question 4 again on this tool and whatever else is out there then. Your tests, your baseline and your playbook should be in your folders. Don't keep it only on the product of the vendor. It's one of the things you get to keep from the investment.
+So, run your tests from question 4 again on this tool and whatever else is out there then. Your tests, your baseline and your playbook should be in your folders. Don't keep them only in the vendor's product. They're some of the things you get to keep from the investment.
 
 For example, you might stop if it still misses the buried indemnity, or if your numbers from question 2 haven't moved.
 
@@ -122,6 +124,7 @@ BEFORE THE DEMO
    Task 1, and what the answer must catch:
    Task 2, and what the answer must catch:
    The awkward one, and what the answer must catch:
+   Results (tool, date, pass or fail):
 
 5. How we leave
    Term, and does it renew by itself?
@@ -130,6 +133,6 @@ BEFORE THE DEMO
    What we keep in our own folders:
 ```
 
-To determine if your page is good, get your finance or business friend to tell you what would make you say no. If they can't tell, take a pass at question 2 or question 5 again.
+To determine if your page is good, get your finance or business friend to read it and tell you what would make you say no. If they can't tell, take a pass at question 2 or question 5 again.
 
 Once you fill one in, I'd be interested to know which question was the most difficult for you to answer. I have a feeling it's the last one.
