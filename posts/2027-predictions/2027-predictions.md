@@ -25,7 +25,7 @@ The scorecard came to the same idea: the work went to whoever had the context.
 
 ## Copilot already has the files
 
-For the last year, the story was legal tech companies trying to one-up the frontier companies on features: skills, MCP and the rest. I don't think that's the contest any more. Once Copilot gets close enough to frontier quality, it can already access lots of confidential data in the firm's ecosystem.
+For the last year, the story was legal tech companies trying to one-up the frontier companies on features: skills, MCP and the rest. I don't think that's the contest any more. Once Copilot gets close enough to frontier quality, the new threat is that it can already access lots of confidential data in the firm's ecosystem.
 
 New vendors will have to fight what's already inside.
 
@@ -39,7 +39,7 @@ At work I have a legal review agent and a second brain, cobbled together from wh
 
 [The Year My Day Job and Night Job Collided](https://www.alt-counsel.com/day-job-night-job-collided/?ref=my-one-legal-ai-prediction-for-2027-already-inside-wins)
 
-Yes, everyone is hiring forward-deployed engineers. But those roles come from vendors trying to sell their products and firms trying to speed up. That's hype. For the lawyer in the seat, I expect using the tool to become the requirement, the way Word did. Building will be a plus point. It's cute rather than mandatory.
+Yes, forward-deployed engineer roles grew in 2026. But those roles come from vendors trying to sell their products and firms trying to speed up. That's hype. For the lawyer in the seat, I expect using the tool to become the requirement, the way Word did. Building will be a plus point. It's cute rather than mandatory.
 
 ## Skills might not fix this
 
@@ -59,7 +59,7 @@ I fixed five indicators on 1 January. All five hold, or $1,000 goes to Pro Bono 
 4. **Binding rules.** The Ministry of Law or the courts issue legislation, rules or a practice direction specifically on the use of AI in 2027. A guide does not count.
 5. **A strong reaction.** A named, dated event in Singapore: lawyers objecting together, or an organisation publicly pulling back an AI tool.
 
-The cut-off is 30 November 2027. The tests, the baselines and how I'll score each one are in [the bet, fixed on 1 January](https://github.com/houfu/blog-alt-counsel/blob/main/posts/2027-predictions/bet.md). Of those 70 ads, only 2 ask for Microsoft Word. Nobody needs to ask any more.
+The cut-off is 30 November 2027. The tests, the baselines and how I'll score each one are in [the bet, fixed on 1 January](https://github.com/houfu/blog-alt-counsel/blob/main/posts/2027-predictions/bet.md). Of those 70 ads, only 2 ask for Microsoft Word or Office. Nobody needs to ask any more.
 
 > [HOUFU: which indicator you are least sure of, and why]
 
@@ -67,6 +67,6 @@ The cut-off is 30 November 2027. The tests, the baselines and how I'll score eac
 
 If you're a solo counsel or in a small team, look at what is already inside before you buy anything in 2027. Check what the licences you already pay for include, and what they can already reach. Try that on one real task before you sit through a demo.
 
-I'm not alone in expecting a slow year. LegalQuants' [The Silent Resistance](https://www.legalquants.com/insights/2027-the-silent-resistance) makes that case well. What I'm adding is the bet.
+I'm not alone in expecting a slow year. LegalQuants' [The Silent Resistance](https://www.legalquants.com/insights/2027-the-silent-resistance) argues that the transformation will be slow, however fast the technology goes. What I'm adding is the bet.
 
-I'll score all five in December. I hope I get to keep the $1,000. See you then.
+I'll score all five in December. See you then.

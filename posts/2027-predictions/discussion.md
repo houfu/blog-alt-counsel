@@ -332,6 +332,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Tools: Ghost for the archive check (no 2027 predictions post exists) and the 2026 post count; Zeeker for two Ministry of Law items and a count of 2026 parliamentary replies; searches for forward-deployed hiring counts and Singapore surveys (snippets only)
 - Second round on the bet: counted Singapore legal counsel ads on MyCareersFuture (Houfu approved access to the site); searched for 2026 backlash events and new legal AI unicorns (snippets only); checked two judgments and three Ministry replies through Zeeker
 - Draft: wrote the post in one pass and the tracking file `bet.md`. It goes to Houfu's voice desk without a voice pass first. His finished text will replace the body word for word. The draft was committed before it was sent
+- Before the voice desk, Claude removed two lines it had put in his mouth (a hope about keeping the $1,000, and praise for a peer's piece) and corrected three statements to match his words and the count. Three lines in the draft remain Claude's and are his to keep or cut: the clause on what training is for, the licence-check step, and "Nobody needs to ask any more."
 - Voice reference: database-beat-the-agent and the 2026 scorecard, for plain first-person telling
 - Tags: AI, LegalTech and Singapore from the registry. A 2027 series tag would be new and needs his confirmation before publishing
 
