@@ -82,5 +82,10 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - Tags: AI, LegalTech, Singapore. All in the registry.
 - Proofread done.
 
+### Downloadable page
+- Houfu asked for the page as something more creative that readers can download. Built as a one-page A4 PDF boarding pass: 43 boxes to type in, and question 5 on a tear-off stub. The ship comes from the Mollick passage.
+- Differs from the text template: one column per vendor for up to three vendors, and "Show us one example" added.
+- Files: `before-the-demo-page.pdf`, a PNG preview, and `page-source/` to rebuild it. Awaiting his view.
+
 ### Next steps
 Houfu is editing further. Then lint, a last check of his edits, and a Ghost draft.
