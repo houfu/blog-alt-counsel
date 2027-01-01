@@ -506,7 +506,7 @@ This part tests each against Parts 1 to 4 and a targeted search. It is a test, n
 2. So the building moves inside too, where nobody outside can see it.
 3. Prediction 3 is not restated. Its diagnosis is open.
 
-- Continuity with 2026: the full-time scorecard ended on "The work went to whoever had the context." Prediction 1 turns the same idea on vendors.
+- Continuity with 2026: the full-time scorecard's closing section says "The work went to whoever had the context." Prediction 1 turns the same idea on vendors.
 - A pattern (interpretation): each prediction is about something moving out of public view, which is why each was hard to test from outside.
 - On 1 January Houfu suggested the three may be one prediction. Candidate wordings are in Part 7.
 
@@ -724,7 +724,7 @@ Whether any of this is the experience the 2027 post opens on is Houfu's call.
 ### The shortlist
 
 **1. What's already inside wins.**
-- For: it uses Houfu's phrase ("New vendors will have to fight what's already inside"). It can fail. It continues the scorecard's last line, "The work went to whoever had the context."
+- For: it uses Houfu's phrase ("New vendors will have to fight what's already inside"). It can fail. It continues the scorecard's line, "The work went to whoever had the context."
 - Caveat, added after the full reads: it is not alone. LegalQuants, Kaplan, Wilkins and Patrice all say change will be slower than the technology. What stays Houfu's own is what he names as already inside (the platform that holds the data, the day job, temperament), the in-house Singapore seat, and a scorecard.
 - Costs: the cause differs in each part (access to data, legitimacy and security, disposition), so "already inside" is a pattern and not one mechanism. It can read as "nothing changes", which is not the claim. On a blog about alternatives, "the incumbent wins" needs care with builder readers.
 - An open question it raises: the LegalQuants piece says the old process beats the agent built inside Copilot. If that is right, "already inside" also beats Houfu's own build, and the prediction has to say whether it expects that.
@@ -753,14 +753,14 @@ An overall rule (for example, right if two of three hold) and whether there is a
 
 ### The bet (proposed by Claude, 1 January 2027; thresholds are Houfu's to set)
 
-All five indicators come from tests Houfu named himself on 30 December. The numbers are proposals. The voice guide says to delete a number he cannot stand behind.
+Indicators 2, 4 and 5 come from tests Houfu named on 30 December (a count of agents and connections; regulators acting; lawyers' unhappiness). Indicators 1 and 3 are Claude's: 1 rests on the ILTA baseline Claude found, 3 on his answer "Building moved inside" on 31 December. The numbers are proposals. The voice guide says to delete a number he cannot stand behind.
 
 | # | Part | Indicator | Where it stood in 2026 | Holds if (by 30 November 2027) | Scored from |
 |---|---|---|---|---|---|
 | 1 | The firm | Copilot's lead at small firms | ILTA 2026 survey, firms under 50 lawyers: Microsoft 365 Copilot used or explored by 59%, next tool (Claude) 42%, a lead of 17 points (LawNext, 14 Sep 2026) | Copilot is still first and its lead over the next tool, whichever it is, is 17 points or more in ILTA's 2027 survey | ILTA's survey, published each September |
 | 2 | The firm, at his desk | The agent inside runs | Not built. His goal: an always-on agent inside Copilot that triages and reads his email and updates SharePoint | It has run unattended for eight straight weeks; the number of agents and connections is reported | His own log |
 | 3 | The builder | Most of it cannot be shown | "Building moved inside" (31 Dec). 31 posts on the blog in 2026; four of them in September to December | More than half of what he builds in 2027 cannot be published as a repository or a post | His own tally, kept in the repo as counts only |
-| 4 | The lawyer | Regulators act | The Ministry of Law's guide of 6 March 2026 is non-binding; the courts' guide applies by Registrar's circular since October 2024 | A Singapore court or regulator makes a new AI requirement binding on lawyers (a conduct rule, a practice direction or compulsory AI CPD) | Ministry of Law, courts, Law Society |
+| 4 | The lawyer | Regulators act | The Ministry of Law's guide of 6 March 2026 is non-binding; the courts have their own guide for court users and apply it in costs decisions ([2025] SGHCR 33; [2026] SGSCT 28; both seen through Zeeker) | A Singapore court or regulator makes a new AI requirement binding on lawyers (a conduct rule, a practice direction or compulsory AI CPD) | Ministry of Law, courts, Law Society |
 | 5 | The lawyer | Discontent gets named | No Singapore survey or official statement found in 2026 that names AI or AI training as a source of lawyers' discontent | One is published | Law Society, SAL, mass call surveys, CNA, Straits Times |
 
 **Rule (proposed):**
@@ -772,7 +772,7 @@ All five indicators come from tests Houfu named himself on 30 December. The numb
 **Weak points, stated plainly:**
 - Indicators 2 and 3 are on his own desk, so he cannot lose them by accident.
 - Indicator 3 rewards publishing less, on a blog about building in public.
-- Indicator 1 depends on ILTA repeating the small-firm breakdown. Fallback: all firms, 76% against 44%, a lead of 32 points.
+- Indicator 1 depends on ILTA repeating the small-firm breakdown. Fallback: all firms, 76% against 44%, a lead of 32 points. In the all-firms figures Claude and CoCounsel tie at 44%, and LawNext found the survey's Copilot product names confusing.
 - Indicators 4 and 5 score the consequence, not the cause. A compulsory AI CPD rule would count as regulators acting and also as doubling down on skills.
 - The open question from the LegalQuants piece (the old process beats the agent built inside Copilot) is answered by recommendation: if his agent is not running, indicator 2 is a miss, even though "already inside" would have won in a harsher sense. Houfu can overrule.
 

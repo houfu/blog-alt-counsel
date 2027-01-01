@@ -20,7 +20,7 @@ These are the user's own words. Any rewording from here on is a decision to log.
 - Houfu's year-end post of 17 December ("The Year My Day Job and Night Job Collided") already holds the experience behind all three predictions, in his published words. Claude quoted it instead of asking him again.
 
 **Claude's Recommendation:**
-"What's already inside wins" as the claim, the day-job story as what carries it, and the three original predictions kept as its three parts so each still gets a test. Reasons: it uses his phrase, it can fail, and it continues the scorecard's last line. It is less differentiated than Claude first said.
+"What's already inside wins" as the claim, the day-job story as what carries it, and the three original predictions kept as its three parts so each still gets a test. Reasons: it uses his phrase, it can fail, and it continues the scorecard's line, "The work went to whoever had the context." It is less differentiated than Claude first said.
 
 Costs Claude flagged: the cause differs in each part, so "already inside" may be a label on three causes; "the incumbent wins" needs care with builder readers; and the LegalQuants piece argues the old process also beats an agent built inside Copilot, which is Houfu's own 2027 goal.
 
@@ -36,11 +36,12 @@ pitch.md drafted at 900 words. Bet proposed (research.md Part 7). Thresholds and
 ### Proposal: the bet and the pitch choices (2027-01-01, Session 1)
 
 **Claude's Analysis:**
-- The bet needs indicators that can be scored in December. Houfu named usable tests himself on 30 December.
+- The bet needs indicators that can be scored in December. Houfu named some usable tests on 30 December.
 - Audience coverage: sarah has been primary in one declared pitch, against three for wei-lin and two for marcus.
 
 **Claude's Recommendation:**
-- Five indicators, all from tests he named on 30 December. $100 on each from last year's $500, right at three of five, misses to legal aid, cut-off 30 November 2027.
+- Five indicators. Indicators 2, 4 and 5 come from tests Houfu named on 30 December (a count of agents and connections; regulators acting; lawyers' unhappiness). Indicators 1 and 3 are Claude's: 1 rests on the ILTA baseline Claude found, 3 on his answer "Building moved inside" on 31 December.
+- $100 on each from last year's $500, right at three of five, misses to legal aid, cut-off 30 November 2027.
 - If his agent is not running, indicator 2 counts as a miss.
 - Primary audience sarah, wei-lin secondary. The practical line (look at what you already have before buying) is hers, and she has waited longest.
 - Word budget 900. Title "My One Legal AI Prediction for 2027: Already Inside Wins". Date Thursday 7 January 2027.
@@ -171,7 +172,7 @@ He wants to see where the field is before testing his own predictions against it
 | Looked for recurring surveys as scoring baselines | Pending | Found ILTA 2026 (Copilot used or explored at 76% of firms, fully rolled out at 19% of those) and Law360 Pulse (training up, positive feeling down) |
 | Searched 2026 events behind prediction 1 before brainstorming | None yet | Found the October Copilot for Legal launch: four AI companies shipped near-identical legal offerings in five months, and specialist vendors are Microsoft plugins |
 | Read Houfu's own year-end post before asking again for the experience behind the predictions | Pending | His published words cover all three predictions; the question became "is this the experience?" |
-| Took the bet's tests from Houfu's own words of 30 December | Pending | The bet was quick to design |
+| Built the bet on tests Houfu had already named | Pending | Three of the five indicators came straight from tests Houfu had named, which made the bet quick to design. |
 
 ### Didn't Work ❌
 | What Claude Did | Problem | Lesson |
@@ -181,6 +182,7 @@ He wants to see where the field is before testing his own predictions against it
 | Assumed the Legal Engineering 101 fetch was truncated | It is paywalled; Houfu pointed to his Outlook copy, which is the same free preview | Check for a paywall marker before calling a short page truncated |
 | Planned a reading round of about 15 new pages | The session's network settings blocked most of the sites. Houfu allowed nine; seven pages were then read, two Forbes pages refused the fetch and one loaded without text | Check what the session can reach before planning a reading round; read subscribed newsletters from the emailed edition |
 | Recommended a wording as "running against the field" from headlines | The full reads showed four peers already in the same camp | Do not judge differentiation from search results; read first |
+| Wrote that all five indicators were Houfu's own tests | Two were Claude's; caught on review before Houfu acted on it | Attribute each indicator separately. |
 
 ## SESSIONS (Chronological Detail)
 
@@ -226,5 +228,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Houfu confirms the folder name
 - Tags through the tag-registry skill once the pitch is approved (a 2027Predictions series tag would be new)
 - Before drafting, check at source: the ILTA small-firm figures, the two Ministry of Law replies, and whether ILTA's full report supports the 19% rollout figure
+- Verify the "Leads to verify" list in research.md before quoting any of it
+- Confirm that personality is the explanation and not the scored claim (the pitch treats it that way)
 - Refresh research after 5 January 2027
 - Then WRITE
