@@ -33,7 +33,7 @@ target_date: "proposed Thursday 7 January 2027; Houfu to confirm"
 
 **Thesis:** In 2027 the thing already in place beats the thing arriving: the platform that holds the files, the day job's stack and the lawyer's own temperament. Five indicators fixed in January will show whether that held.
 
-**Spine:** New vendors will have to fight what's already inside. (Houfu's words, 30 December 2026.)
+**Spine:** New vendors would have to fight what's already in there. (Houfu's wording from the voice desk text, 1 January 2027; it replaces "New vendors will have to fight what's already inside.")
 
 **Emotional core (user's words):** `[HOUFU: not yet given for this post.]` A candidate, from his published post of 17 December 2026, is his to confirm or replace: "For most of my career, my day job and my night job lived in separate rooms." "This year the wall came down." and "I haven't been able to implement LQ.AI for myself at work."
 

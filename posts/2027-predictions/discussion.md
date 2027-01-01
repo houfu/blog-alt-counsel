@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. He then asked for the draft, which is written and goes to his voice desk next. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
+Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. He then asked for the draft, and finished the text at his voice desk. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -316,6 +316,7 @@ He wants to see where the field is before testing his own predictions against it
 | Proposed a bet he could win with two misses while two indicators sat on his own desk | He tightened it to all five | When he controls an indicator, make the whole bet harder to win. |
 | Shortlisted forward-deployed hiring for indicator 3 and surveys for indicator 5 | He read that hiring as hype-driven, and wanted an event, not opinion | Pick the indicator that cuts against the hype; prefer an event to a survey. |
 | Recorded a recommendation to score the market by money, then changed it in the reply to Houfu | The notes and the reply disagreed for a turn | Test a recommendation against his exact words before recording it. |
+| Opened the voice desk's page in the chat | It first showed "The voice desk is not answering". Houfu revised the server during the session, and the finish notice then reached the chat from the page | When the in-chat page fails, the link on his own devices still works. |
 
 ## SESSIONS (Chronological Detail)
 
@@ -333,6 +334,8 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Second round on the bet: counted Singapore legal counsel ads on MyCareersFuture (Houfu approved access to the site); searched for 2026 backlash events and new legal AI unicorns (snippets only); checked two judgments and three Ministry replies through Zeeker
 - Draft: wrote the post in one pass and the tracking file `bet.md`. It goes to Houfu's voice desk without a voice pass first. His finished text will replace the body word for word. The draft was committed before it was sent
 - Before the voice desk, Claude removed two lines it had put in his mouth (a hope about keeping the $1,000, and praise for a peer's piece) and corrected three statements to match his words and the count. Three lines in the draft remain Claude's and are his to keep or cut: the clause on what training is for, the licence-check step, and "Nobody needs to ask any more."
+- Voice desk: the draft went in at commit af7e951 (849 words by the linter) and 906 words came back (897 by the linter, against a budget of 900). The post body is now his text byte for byte, checked by diff. The numbered list of five indicators and all five links came back unchanged
+- pitch.md amended: the Spine changed from "New vendors will have to fight what's already inside." to "New vendors would have to fight what's already in there." because the old sentence did not survive in his text. No pitch-time check would have caught it: the voice desk rewrites sentences, so a spine fixed word for word before it will not survive. Next time, set the spine from his finished text
 - Voice reference: database-beat-the-agent and the 2026 scorecard, for plain first-person telling
 - Tags: AI, LegalTech and Singapore from the registry. A 2027 series tag would be new and needs his confirmation before publishing
 
@@ -349,6 +352,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - 1 Jan: indicator 3 is the job description, not forward-deployed hiring; indicator 5 is an event, not a survey; asked whether market consolidation makes an indicator (see audit trail)
 - 1 Jan: locked the bet as recommended, and confirmed Pro Bono SG (see audit trail)
 - 1 Jan: "press on to drafting, including voice desk"
+- 1 Jan: settled the 14 points on the voice desk and pressed Finish. `piece_result` returned the text ("Use this text word for word"). It is also saved on his Mac at `/Users/houfu/Projects/voice-model/data/pieces/0101-135754-my-one-legal-ai-prediction-for.md`
 
 ### Outcomes
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
@@ -364,8 +368,18 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new), `2027-predictions.md` (new), `bet.md` (new)
 
+- Open: his two markers are still in the text, unfilled: the moment or feeling behind the post, and the indicator he is least sure of. He must fill or remove them before review and before publishing. Claude will not run the audit or the reviewers while they are there, because the rounds are capped and counted by draft
+- Open: places where his text moved away from the checked facts or the draft's structure. Listed for him; Claude changed nothing:
+  1. "## Already inside wins. That's the prediction." is now a heading, directly under the heading "In 2027, what's in place beats what's arriving". In the draft it was a paragraph
+  2. "1 on hold". The scorecard said "one holding", meaning the prediction was holding up
+  3. "If I failed to deliver, I would donate $500" now follows "whether I succeeded or failed", so it can read as if the $500 rode on the predictions. The pledge was about publishing the scorecard
+  4. "In Singapore, AI for lawyers is a reskilling issue." His earlier words were that it "is treated as" a reskilling initiative
+  5. "Why 5?" The answer that follows explains why all five must hold, not why there are five
+
 ### Next Steps
-- Houfu answers the experience question: what moment or feeling is driving the post
+- Houfu fills or removes the two markers: the moment or feeling behind the post, and the indicator he is least sure of
+- Houfu decides on the five places listed under Outcomes
+- Then pitch checkpoint, lint, one audit round, review (Sarah first)
 - Houfu gives starting counts for the second brain
 - Houfu confirms the date, the word budget and the primary reader
 - Houfu confirms the folder name
@@ -376,7 +390,6 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Verify the "Leads to verify" list in research.md before quoting any of it
 - Confirm that personality is the explanation and not the scored claim (the pitch treats it that way)
 - Refresh research after 5 January 2027
-- Houfu fills the two markers in the draft: the moment or feeling behind the post, and the indicator he is least sure of
-- Houfu finishes the text at his voice desk; then pitch checkpoint, lint, audit and review
+- Merge the branch before publishing, so the bet.md link resolves
 - Houfu checks that his employer is comfortable with the work detail
 - Houfu decides on a gap in test 1(b): a small vendor already in ILTA's 2026 table could pass 16% and the test would still hold

@@ -7,9 +7,9 @@ featured: false
 github_folder: "2027-predictions"
 ---
 
-Last January I made five predictions about legal AI, gave each one a success criterion and promised a scorecard. If I chickened out, $500 would go to a legal aid organisation in Singapore. The final count was three wrong, one right in a way I didn't plan, and one holding. The $500 stayed put.
+Last January I made 5 predictions on legal AI and promised a scorecard, each with a criterion to determine whether I succeeded or failed. If I failed to deliver, I would donate $500 to a legal aid charity in Singapore. The final result was 3 wrong, 1 right (the way I didn't expect), and 1 on hold. So I kept $500.
 
-This year I'm making one prediction.
+This year I have 1 prediction.
 
 > [HOUFU: the moment or feeling behind this post]
 
@@ -17,41 +17,41 @@ This year I'm making one prediction.
 
 ## In 2027, what's in place beats what's arriving
 
-Already inside wins. That's the prediction.
+## Already inside wins. That's the prediction.
 
-It doesn't mean nothing changes. The models will keep getting better and vendors will keep shipping. I'm betting on where the gains land: on the platform that already holds the files, in the stack your employer already runs, and with the lawyer you already are.
+It doesn't mean nothing will happen. We'd still see improvements from the models and new features from the vendors. But I'm betting on where the benefits land. It's the platform which already has the files, in the stack you already run at work and with the lawyer you already are.
 
-The scorecard came to the same idea: the work went to whoever had the context.
+The scorecard came to the same conclusion. Work went to whoever already had the context.
 
 ## Copilot already has the files
 
-For the last year, the story was legal tech companies trying to one-up the frontier companies on features: skills, MCP and the rest. I don't think that's the contest any more. Once Copilot gets close enough to frontier quality, the new threat is that it can already access lots of confidential data in the firm's ecosystem.
+The story for the past year is that legal tech companies are plying their wits to come up with more features than frontier companies on features like skills, MCP etc. I don't think that's the story any more. The new threat once Copilot is good enough is that Copilot can already access a lot of confidential information in the firm's ecosystem.
 
-New vendors will have to fight what's already inside.
+New vendors would have to fight what's already in there.
 
-In [ILTA's 2026 technology survey](https://www.lawnext.com/2026/09/which-ai-product-is-most-popular-among-law-firms-findings-of-iltas-tech-survey-may-surprise-you.html) of more than 500 firms, 76% used or were exploring Microsoft 365 Copilot. The next tools were at 44%, Harvey at 43% and Legora at 16%.
+In [ILTA's 2026 technology survey](https://www.lawnext.com/2026/09/which-ai-product-is-most-popular-among-law-firms-findings-of-iltas-tech-survey-may-surprise-you.html) surveying more than 500 law firms, 76% of respondents were using or exploring Microsoft 365 Copilot. Other products followed at 44% (next was Harvey at 43% and Legora at 16%).
 
-I think Harvey and Legora will be fine. They already hold the contracts with the big firms and legal departments. What I don't expect is a new name taking their place.
+I reckon Harvey and Legora will be okay. After all, they have the contracts with big law firms and legal departments. I don't see any new product replacing them.
 
 ## My own building moved inside too
 
-At work I have a legal review agent and a second brain, cobbled together from whatever functions I could find in my Microsoft environment. I can already centre much of my own building on Copilot. Meanwhile, I haven't been able to implement LQ.AI, the open source project I help maintain, for myself at work. It wasn't ready for day to day work.
+I have a legal review agent at work and a second brain, made out of several parts and functions I found in the Microsoft world. I can already focus most of my building on Copilot. I haven't been able to get the open source project I contribute to, LQ.AI, working at work. It was not ready to be used daily at work.
 
 [The Year My Day Job and Night Job Collided](https://www.alt-counsel.com/day-job-night-job-collided/?ref=my-one-legal-ai-prediction-for-2027-already-inside-wins)
 
-Yes, forward-deployed engineer roles grew in 2026. But those roles come from vendors trying to sell their products and firms trying to speed up. That's hype. For the lawyer in the seat, I expect using the tool to become the requirement, the way Word did. Building will be a plus point. It's cute rather than mandatory.
+Indeed, forward-deployed engineer positions did increase in 2026. However, this is about vendors pushing their products and companies trying to speed things up. This is hype. For lawyers, I believe that using the technology will become mandatory like using a word processor. However, being able to create will be seen as a plus rather than mandatory. It's cute.
 
 ## Skills might not fix this
 
-In Singapore, AI for lawyers is treated as a reskilling problem. But if this is not solved by skills, then what do we do?
+In Singapore, AI for lawyers is a reskilling issue. If it can't be solved by reskilling, what do we do?
 
-I think who you already are matters more than the course you're sent on. Training still has a job, which is knowing the tool and its limits.
+I think it depends more on who you are than which course you are sent on. Training is still important to know what you are training on and what it can't do.
 
-This is the controversial part, and I can't measure it directly, so the bet looks at what happens around it.
+My view is that it wouldn't be easy to measure such a controversial premise, so the bet is on what happens around it.
 
 ## All five, or I pay $1,000
 
-I fixed five indicators on 1 January. All five hold, or $1,000 goes to Pro Bono SG. Why all five? One of them is my own project at work, and I didn't want to win by cheating with something I control.
+I fixed 5 indicators on 1 January. All 5 hold, or $1,000 to Pro Bono SG. Why 5? One of them is my project at work, and I didn't want to win by cheating on something I can control.
 
 1. **The market.** In ILTA's 2027 survey, Microsoft 365 Copilot is first with a lead of 20 points or more, and no vendor missing from the 2026 table passes 16%, which was Legora's 2026 share.
 2. **My desk.** An always-on agent deals with incoming tasks before I do, the agent that reviews business users' work is the main review flow, and the second brain at work has grown and is used outside legal. All three.
@@ -59,14 +59,14 @@ I fixed five indicators on 1 January. All five hold, or $1,000 goes to Pro Bono 
 4. **Binding rules.** The Ministry of Law or the courts issue legislation, rules or a practice direction specifically on the use of AI in 2027. A guide does not count.
 5. **A strong reaction.** A named, dated event in Singapore: lawyers objecting together, or an organisation publicly pulling back an AI tool.
 
-The cut-off is 30 November 2027. The tests, the baselines and how I'll score each one are in [the bet, fixed on 1 January](https://github.com/houfu/blog-alt-counsel/blob/main/posts/2027-predictions/bet.md). Of those 70 ads, only 2 ask for Microsoft Word or Office. Nobody needs to ask any more.
+The cut-off is 30 November 2027. You can check which tests are included, what the baselines are and how I will score them in [the bet, fixed on 1 January](https://github.com/houfu/blog-alt-counsel/blob/main/posts/2027-predictions/bet.md). Of the 70 ads in the list, only 2 ask for Microsoft Word or Office. Nobody needs to ask any more.
 
 > [HOUFU: which indicator you are least sure of, and why]
 
 ## Look inside first
 
-If you're a solo counsel or in a small team, look at what is already inside before you buy anything in 2027. Check what the licences you already pay for include, and what they can already reach. Try that on one real task before you sit through a demo.
+If you are a solo counsel or in a small team, take a look at what's already in there before you fork out your money in 2027. Check what your paid-for licences include and what you can already reach. Let's try that on one real task before you sit through the demo.
 
-I'm not alone in expecting a slow year. LegalQuants' [The Silent Resistance](https://www.legalquants.com/insights/2027-the-silent-resistance) argues that the transformation will be slow, however fast the technology goes. What I'm adding is the bet.
+I am not the only one who expects it to be a slow year. LegalQuants' [The Silent Resistance](https://www.legalquants.com/insights/2027-the-silent-resistance) suggests that it's going to be a slow transformation, whatever the speed of the technology. What I'm going to add is the bet.
 
-I'll score all five in December. See you then.
+I will rate all 5 in December. See you then.
