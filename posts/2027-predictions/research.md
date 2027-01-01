@@ -3,7 +3,7 @@
 **Date:** 29 December 2026. Second collection added 1 January 2027 (Part 6).
 **Query:** Survey what peers have predicted for legal tech / legal AI in 2027 to date, group the predictions into themes, and compare with 2026 predictions (Houfu's five and the wider field).
 **Regional Focus:** Singapore/ASEAN first, then global
-**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds the candidate wordings: Houfu chose a single prediction, "Already Inside Wins", on 1 January 2027, then set the bet's rule and three of its five indicators. Indicator 3 now follows his job-description test (thresholds open), indicator 5 is to be an event (choice open), and a market indicator is under consideration.
+**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds the candidate wordings: Houfu chose a single prediction, "Already Inside Wins", on 1 January 2027, and locked the bet the same day. Still to fix: the vendor list in ILTA's 2026 table and his starting counts for indicator 2.
 
 ---
 
@@ -753,6 +753,26 @@ An overall rule (for example, right if two of three hold) and whether there is a
 
 ### The bet (revised 1 January 2027 after Houfu's changes)
 
+**The bet as locked by Houfu (1 January 2027):**
+
+| # | Indicator | Holds if | Where it stood | Scored from |
+|---|---|---|---|---|
+| 1 | The market | In ILTA's 2027 survey, all firms: (a) Microsoft 365 Copilot is first and 20 points or more ahead of the next tool; (b) no vendor missing from the 2026 table passes 16%, Legora's 2026 share. Both | 2026: Copilot 76% against 44%, a lead of 32; Legora 16% | ILTA's survey, published each September |
+| 2 | His building project at work | All three, in his words: (1) "I have an always on agent that deals with incoming tasks first, not me"; (2) "the agent that reviews the business user's work is generally accepted by forming the main review flow"; (3) "the second brain expands in size and complexity, with increasing usage not only by legal but outside legal as well" | `[HOUFU: starting counts]` | His own logs, published as counts only |
+| 3 | The job description | In a snapshot of Singapore legal counsel ads taken in November 2027 the same way as on 1 January: (a) at least one in ten asks for AI tool use; (b) fewer than a third of those require building. Both. "AI tools" counts; the number naming Copilot is reported | 1 January 2027: 2 of 70 ask for AI use; none requires building (1 lists it as preferred); none names Copilot | MyCareersFuture, the same five searches and title filter |
+| 4 | Binding rules | Legislation, rules or a practice direction specifically on the use of AI, from the Ministry of Law or the courts, in 2027. A guide does not count | Two guides; the courts enforce through costs orders | Ministry and court announcements; Zeeker |
+| 5 | A strong reaction | A named, dated event in Singapore in 2027 of either kind: lawyers object together (5J), or a pull-back (5K). Discipline (5L) is reported, not scored | None found in 2026 | News; Zeeker |
+
+**Rule:** all five hold, or $1,000 goes to Pro Bono SG. Houfu confirmed the name on 1 January.
+
+**Claude's proposals, treated as settled unless Houfu says otherwise:** indicator 2 needs all three of its tests; a test that cannot be scored counts as a miss; cut-off 30 November 2027; for 1(b), a new product from a company already in the 2026 table is not a new vendor.
+
+**Claude's caution, given before he locked:** on Claude's rough guesses all five is a long shot (binding rule about one in three, the event about one in six, the job ads under one in two). Claude suggested the December scorecard also report how many of five held. He locked without changing the rule.
+
+**Still to fix in January:** the list of vendors in ILTA's 2026 table, from the full report; Houfu's starting counts for indicator 2.
+
+What follows in this section is the record of how the bet got here.
+
 Claude's first proposal ($100 on each of five, right at three of five; indicator 1 at 17 points on the small-firm cut; indicator 2 as one agent running eight weeks; indicator 3 as his own tally) is in git history (commit 5b2af9a). Houfu changed it the same day.
 
 **Settled by Houfu:**
@@ -763,7 +783,7 @@ Claude's first proposal ($100 on each of five, right at three of five; indicator
 | 2 | His building project at work | "(1) I have an always on agent that deals with incoming tasks first, not me, (2) the agent that reviews the business user's work is generally accepted by forming the main review flow and (3) the second brain expands in size and complexity, with increasing usage not only by legal but outside legal as well." | All three must be true in November 2027. Evidence: (1) the agent's own log shows it picked up incoming tasks before he did; (2) business users' work goes to the review agent first as the normal route, and he sees what it passes up; (3) more sources and more kinds of content than on 1 January 2027, and regular users outside legal. Published as counts only | His year-end post (17 Dec 2026) names "my legal review agent, as well as my second brain at work". Starting counts: `[HOUFU: size of the second brain and who uses it today]` |
 | 4 | Binding rules | "my guess is that binding rules are implemented by the Ministry of Law or Court regulating use of AI" | Legislation, rules or a practice direction on the use of AI, from the Ministry of Law or the courts, in 2027. A guide does not count | Two guides: the Ministry of Law's (6 March 2026, non-binding) and the courts' guide for court users, applied in costs decisions ([2025] SGHCR 33; [2026] SGSCT 28; both seen through Zeeker) |
 
-**Rule (Houfu's):** all five hold, or $1,000 goes to PBS (read by Claude as Pro Bono SG; to be confirmed). His reason: "This should ameliorate the idea that i can cheat with factors under my full control."
+**Rule (Houfu's):** all five hold, or $1,000 goes to PBS (Pro Bono SG, confirmed by Houfu on 1 January). His reason: "This should ameliorate the idea that i can cheat with factors under my full control."
 
 **Claude's proposals on top, not yet confirmed:**
 - Indicator 2 needs all three of its tests.
@@ -801,7 +821,7 @@ Set aside by Houfu on 1 January: forward-deployed roles are "from vendors trying
 - Limits: one portal, one month, a small pool; recruiters reuse wording; the hand reading is Claude's. The same searches and filter can be rerun in November 2027.
 - Elsewhere, search snippet only, source of the data not seen: 17.9% of legal job postings "explicitly require or reference AI capabilities", against 1.2% in 2021 (a LinkedIn post, 1 May 2026).
 
-**How Claude proposes to score indicator 3 (his to set):** in a snapshot taken the same way in November 2027, (a) at least one in ten of these ads asks for AI tool use (2 of 70 today), and (b) fewer than a third of those ask for building as a requirement and not as a plus (none today). Both must hold. Reported, not scored: how many name Copilot (0 today). Open for Houfu: whether an ad must name Copilot, or whether "AI tools" counts. His appraisal point ("a plus point on their performance appraisals") cannot be seen from outside, so it stays in the prose.
+**How Claude proposes to score indicator 3 (his to set):** in a snapshot taken the same way in November 2027, (a) at least one in ten of these ads asks for AI tool use (2 of 70 today), and (b) fewer than a third of those ask for building as a requirement and not as a plus (none today). Both must hold. Reported, not scored: how many name Copilot (0 today). Open for Houfu: whether an ad must name Copilot, or whether "AI tools" counts. His appraisal point ("a plus point on their performance appraisals") cannot be seen from outside, so it stays in the prose. Locked by Houfu on 1 January: "AI tools" counts.
 
 **Indicator 5, the lawyer: candidates (brainstorm, 1 January; set aside the same day)**
 
@@ -826,7 +846,7 @@ Set aside by Houfu on 1 January: "Indicator 5 needs to have a strong anti reacti
 |---|---|---|---|---|
 | 5J | Lawyers object together: an open letter, a petition, a requisitioned general meeting or a committee statement by Singapore lawyers against AI use, AI mandates or cuts blamed on AI | Opposition from lawyers themselves | None found in Claude's searches | Shortlist. The truest reading of "strong anti reaction", and the longest shot |
 | 5K | A pull-back: a Singapore law firm, legal department, court or agency publicly suspends or withdraws an AI tool it had rolled out | An institution retreats | None found | Shortlist |
-| 5L | Discipline: a Singapore lawyer goes before a disciplinary tribunal or the Court of Three Judges over AI use | The profession punishes misuse | None found. Costs orders only ([2025] SGHCR 33; [2026] SGHC 49, two lawyers at S$5,000 each, snippet). A 2026 judgment warned that misuse "may, if an appropriate case arises in the future, result in the errant solicitor(s) being subjected to disciplinary action" (quoted in the Civil Litigation Update of June 2026, seen through Zeeker). In England the Solicitors Disciplinary Tribunal struck off a lawyer in September 2026, reported as its first sanction for misuse of generative AI (Legal Futures, 4 Sep 2026; HSF Kramer; Kennedys; snippets) | Shortlist, with a caution: the likeliest of the three, but it is enforcement against misuse, not a reaction against AI, and it sits close to indicator 4 |
+| 5L | Discipline: a Singapore lawyer goes before a disciplinary tribunal or the Court of Three Judges over AI use | The profession punishes misuse | None found. Costs orders only ([2025] SGHCR 33; [2026] SGHC 49, 6 March 2026, two lawyers at S$5,000 each, with AI use "highly likely" but not confirmed (Zeeker)). That judgment warned that misuse "may, if an appropriate case arises in the future, result in the errant solicitor(s) being subjected to disciplinary action" (quoted in the Civil Litigation Update of June 2026, seen through Zeeker). In England the Solicitors Disciplinary Tribunal struck off a lawyer in September 2026, reported as its first sanction for misuse of generative AI (Legal Futures, 4 Sep 2026; HSF Kramer; Kennedys; snippets) | Shortlist, with a caution: the likeliest of the three, but it is enforcement against misuse, not a reaction against AI, and it sits close to indicator 4 |
 | 5M | A client says no: a Singapore bank, statutory board or listed company publicly bars its outside lawyers from using AI on its work | Clients push back | None found | Possible; rarely public |
 | 5N | A claim: a client sues or complains about a Singapore firm over AI-produced work, or a lawyer brings a claim over a dismissal blamed on AI | Harm becomes a dispute | None found | Possible |
 | 5P | Jobs: a Singapore firm cuts lawyers or trainee places, says AI is the reason, and draws a public objection | Cuts meet resistance | Abroad only: Baker McKenzie cut up to 10% of business services roles in February 2026 and cited AI (snippets) | Possible. The cut is the cause; only the objection is the reaction |
@@ -835,7 +855,7 @@ Set aside by Houfu on 1 January: "Indicator 5 needs to have a strong anti reacti
 | 5S | Industrial action by lawyers | | | Claude thinks this is wrong: it does not happen in Singapore |
 | 5T | The Government retreats from its adoption push | | The Minister's 2026 replies favour adoption | Claude thinks this is wrong |
 
-Claude's recommendation: the indicator holds if 5J or 5K happens in Singapore in 2027, as a named and dated event. 5L is reported but not scored. Claude's own rough guess is that this is the longest shot of the five. Widening it to events abroad would make it easier; that is Houfu's call.
+Claude's recommendation: the indicator holds if 5J or 5K happens in Singapore in 2027, as a named and dated event. 5L is reported but not scored. Claude's own rough guess is that this is the longest shot of the five. Widening it to events abroad would make it easier; that is Houfu's call. Locked by Houfu on 1 January, Singapore only.
 
 Also seen, for indicator 4's background, snippets only: the Law Society of Singapore issued an advisory on publicly available AI tools dated 2 April 2026; California lawyers must disclose generative AI use to the court from 1 January 2027 (Benesch, 2 Nov 2026).
 
@@ -852,7 +872,12 @@ Claude's view:
 - To fix before publishing if adopted: the list of legal AI companies already at $1 billion on 31 December 2026, from a public tracker (Legal Tech Circle lists 10 legal tech companies, Failory 11; snippets, lists not read).
 - Framing: it names Harvey, Legora and Spellbook. Check the wording about "a few other firms" before publishing.
 
-Claude's recommendation: fold it into indicator 1, scored by money. Houfu to decide.
+Claude first recommended scoring by money, then changed to the survey test: a new company reached $1 billion in each of the last two years, and reaching $1 billion is not the same as challenging Harvey and Legora's place. Houfu locked the survey test inside indicator 1 on 1 January.
+
+**Checked on 1 January through Zeeker (its case summaries and matched passages; eLitigation and the Ministry's own pages were not opened):**
+- [2026] SGHC 49, Tan Hai Peng Micheal v Tan Cheong Joo, 6 March 2026: two lawyers were each ordered to pay S$5,000 personally over two fictitious authorities. Neither could confirm that generative AI was used; the court thought it highly likely. The warning about disciplinary action ("may, if an appropriate case arises in the future, result in the errant solicitor(s) being subjected to disciplinary action") matched in this judgment's text.
+- [2025] SGHCR 33, Tajudin bin Gulam Rasul v Suriaya bte Haja Mohideen, 29 September 2025: S$800 in personal costs. The court applied the courts' guide for court users and treated citing a fictitious AI-generated authority as a breach of the Supreme Court Practice Directions.
+- Ministry of Law written replies in 2026: 7 April (supporting firms in adopting AI tools: a grant of 50% of pre-approved legal technology costs up to S$45,000, and the LIFT pilot's consultants), 5 May (AI and junior lawyers' training), 6 May (workload and guidelines). The phrases "does not specifically track junior lawyer burnout" and "immediate statutory AI regulations" are Zeeker's summary wording, not the Minister's. Open the Ministry's pages before quoting either.
 
 **Singapore surveys looked for (indicator 1):** none found that names tools. Leads, snippets only:
 - LexisNexis' annual APAC AI sentiment survey
@@ -865,7 +890,7 @@ Claude's recommendation: fold it into indicator 1, scored by money. Houfu to dec
 - A personal costs order above S$5,000 against a Singapore lawyer over unverified citations (baseline: [2026] SGHC 49, S$5,000 each).
 
 **Found on 1 January (Zeeker's summaries of Ministry of Law pages; the pages themselves were not opened):**
-- [Written reply by the Minister for Law, 6 May 2026](https://www.mlaw.gov.sg/newsroom/news/written-reply-by-minister-for-law-mr-edwin-tong-sc-on-workload-reduction-at-law-firms-from-ai-use-and-guidelines-for-such-use), on workload reduction at law firms from AI use: the summary says the Ministry "does not specifically track junior lawyer burnout" and that policy favours supporting adoption over "immediate statutory AI regulations".
+- [Written reply by the Minister for Law, 6 May 2026](https://www.mlaw.gov.sg/newsroom/news/written-reply-by-minister-for-law-mr-edwin-tong-sc-on-workload-reduction-at-law-firms-from-ai-use-and-guidelines-for-such-use), on workload reduction at law firms from AI use: in Zeeker's summary wording, not the Minister's, the Ministry "does not specifically track junior lawyer burnout" and policy favours supporting adoption over "immediate statutory AI regulations".
 - LIFT is the Legal Innovation and Future-Readiness Transformation pilot, launched June 2025, which gives firms consultants for change management ([written reply of 7 April 2026](https://www.mlaw.gov.sg/written-reply-by-minister-on-supporting-law-firms-adopt-ai/)).
 - Both are baselines for indicators 4 and 5 and need checking at source before use.
 
