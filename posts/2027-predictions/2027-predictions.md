@@ -5,6 +5,7 @@ tags: ["AI", "LegalTech", "Singapore"]
 status: draft
 featured: false
 github_folder: "2027-predictions"
+post_id: "6b37a42f8af7330001c63c86"
 ---
 
 Last January I made 5 predictions on legal AI and promised a scorecard, each with a criterion to determine whether I succeeded or failed. If I failed to deliver, I would donate $500 to a legal aid charity in Singapore. The final result was 3 wrong, 1 right (the way I didn't expect), and 1 on hold. So I kept $500.

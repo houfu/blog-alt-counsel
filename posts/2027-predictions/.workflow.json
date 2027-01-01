@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "pitch_checkpoint": {
+    "at": "2027-01-01T13:01:03.261Z",
+    "verdict": "Thesis, subject and scope match the pitch: one prediction (already inside wins), five indicators, all five or $1,000 to Pro Bono SG; every beat present, nothing outside scope; 897 words against 900; lint clean. Spine amended on 1 Jan 2027 to follow Houfu's voice desk text. Emotional core not yet in the draft: two markers remain, which Houfu fills in Ghost (his decision, 1 Jan 2027). No drift from the original framing.",
+    "draft_sha": "fd8ed1b55f15",
+    "pitch_sha": "04ee513957ad"
+  },
+  "audit_rounds": [
+    {
+      "n": 1,
+      "at": "2027-01-01T13:01:26.198Z",
+      "draft_sha": "fd8ed1b55f15",
+      "words": 897,
+      "agents": [
+        "audit-substance",
+        "audit-tone"
+      ]
+    }
+  ],
+  "review_rounds": [],
+  "length_audit": null,
+  "overrides": []
+}

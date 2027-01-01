@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. He then asked for the draft, and finished the text at his voice desk. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
+Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. He then asked for the draft, finished the text at his voice desk and had it built as a Ghost draft without a review round. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -185,6 +185,29 @@ Not given.
 - The locked table is in research.md Part 7. The rule is unchanged.
 - pitch.md amended: the indicator wording is now "use AI" because "AI tools" counts; The firm beat gains the vendor test; The bet beat drops the PBS caveat; the framing risk names Harvey and Legora. This refines the bet. The thesis is unchanged.
 
+### Decision: review skipped, Ghost draft built (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- The workflow calls for a pitch checkpoint, one audit round and a reviewer round before posting.
+
+**Claude's Recommendation:**
+Follow that order. Claude had started it: the checkpoint was recorded and the two audit agents were launched.
+
+**User Decision:**
+"thanks, but i think you're planning skill has gone haywire. let's go buiild the ghost post"
+
+On the two markers: "ill fill them in ghost"
+
+**Rationale:**
+His call. No reason given beyond that.
+
+**Outcome:**
+- The two audit agents were stopped before they reported, so there are no audit findings. No reviewer ran.
+- The Ghost draft was created from his voice desk text: post id 6b37a42f8af7330001c63c86, [editor](https://alt-counsel.ghost.io/ghost/#/editor/post/6b37a42f8af7330001c63c86).
+- The two markers went to Ghost as they are. The converter does not make quote cards, so each shows as a plain line starting with "> [HOUFU:".
+- The workflow state file records audit round 1 against this draft although nothing came back. If Houfu later asks for an audit on a changed draft, the gate will want an override with his reason.
+- Not done: audit, reviewer round, backlink curation (the 2026 predictions post in the pitch's must_link is not linked), tag validation beyond the three registry tags, the series tag.
+
 ### Decision: Prediction 1 is about what is already inside, not features (2026-12-30, Session 1)
 
 **Claude's Analysis:**
@@ -317,6 +340,7 @@ He wants to see where the field is before testing his own predictions against it
 | Shortlisted forward-deployed hiring for indicator 3 and surveys for indicator 5 | He read that hiring as hype-driven, and wanted an event, not opinion | Pick the indicator that cuts against the hype; prefer an event to a survey. |
 | Recorded a recommendation to score the market by money, then changed it in the reply to Houfu | The notes and the reply disagreed for a turn | Test a recommendation against his exact words before recording it. |
 | Opened the voice desk's page in the chat | It first showed "The voice desk is not answering". Houfu revised the server during the session, and the finish notice then reached the chat from the page | When the in-chat page fails, the link on his own devices still works. |
+| Went on to the full review sequence after "ill fill them in ghost" | Houfu wanted the Ghost draft | When he names the next place the work goes (Ghost), go there. Offer the review in one line; do not start it. |
 
 ## SESSIONS (Chronological Detail)
 
@@ -336,6 +360,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Before the voice desk, Claude removed two lines it had put in his mouth (a hope about keeping the $1,000, and praise for a peer's piece) and corrected three statements to match his words and the count. Three lines in the draft remain Claude's and are his to keep or cut: the clause on what training is for, the licence-check step, and "Nobody needs to ask any more."
 - Voice desk: the draft went in at commit af7e951 (849 words by the linter) and 906 words came back (897 by the linter, against a budget of 900). The post body is now his text byte for byte, checked by diff. The numbered list of five indicators and all five links came back unchanged
 - pitch.md amended: the Spine changed from "New vendors will have to fight what's already inside." to "New vendors would have to fight what's already in there." because the old sentence did not survive in his text. No pitch-time check would have caught it: the voice desk rewrites sentences, so a spine fixed word for word before it will not survive. Next time, set the spine from his finished text
+- Ghost: created the draft with `publish-lexical.js`; the script wrote `post_id` into the post's frontmatter
 - Voice reference: database-beat-the-agent and the 2026 scorecard, for plain first-person telling
 - Tags: AI, LegalTech and Singapore from the registry. A 2027 series tag would be new and needs his confirmation before publishing
 
@@ -352,6 +377,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - 1 Jan: indicator 3 is the job description, not forward-deployed hiring; indicator 5 is an event, not a survey; asked whether market consolidation makes an indicator (see audit trail)
 - 1 Jan: locked the bet as recommended, and confirmed Pro Bono SG (see audit trail)
 - 1 Jan: "press on to drafting, including voice desk"
+- 1 Jan: skipped the review, asked for the Ghost draft, and will fill the two markers there (see audit trail)
 - 1 Jan: settled the 14 points on the voice desk and pressed Finish. `piece_result` returned the text ("Use this text word for word"). It is also saved on his Mac at `/Users/houfu/Projects/voice-model/data/pieces/0101-135754-my-one-legal-ai-prediction-for.md`
 
 ### Outcomes
@@ -368,18 +394,18 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new), `2027-predictions.md` (new), `bet.md` (new)
 
-- Open: his two markers are still in the text, unfilled: the moment or feeling behind the post, and the indicator he is least sure of. He must fill or remove them before review and before publishing. Claude will not run the audit or the reviewers while they are there, because the rounds are capped and counted by draft
+- Open: his two markers are still in the text, unfilled: the moment or feeling behind the post, and the indicator he is least sure of. He will fill them in Ghost before publishing
 - Open: places where his text moved away from the checked facts or the draft's structure. Listed for him; Claude changed nothing:
   1. "## Already inside wins. That's the prediction." is now a heading, directly under the heading "In 2027, what's in place beats what's arriving". In the draft it was a paragraph
   2. "1 on hold". The scorecard said "one holding", meaning the prediction was holding up
   3. "If I failed to deliver, I would donate $500" now follows "whether I succeeded or failed", so it can read as if the $500 rode on the predictions. The pledge was about publishing the scorecard
   4. "In Singapore, AI for lawyers is a reskilling issue." His earlier words were that it "is treated as" a reskilling initiative
   5. "Why 5?" The answer that follows explains why all five must hold, not why there are five
+  6. "I don't see any new product replacing them". The draft said "a new name". Test 1(b) is about new vendors, and a new product from a company already in ILTA's table does not count
 
 ### Next Steps
-- Houfu fills or removes the two markers: the moment or feeling behind the post, and the indicator he is least sure of
-- Houfu decides on the five places listed under Outcomes
-- Then pitch checkpoint, lint, one audit round, review (Sarah first)
+- Houfu fills the two markers and edits in Ghost: the moment or feeling behind the post, and the indicator he is least sure of
+- Houfu decides on the six places listed under Outcomes
 - Houfu gives starting counts for the second brain
 - Houfu confirms the date, the word budget and the primary reader
 - Houfu confirms the folder name
@@ -390,6 +416,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Verify the "Leads to verify" list in research.md before quoting any of it
 - Confirm that personality is the explanation and not the scored claim (the pitch treats it that way)
 - Refresh research after 5 January 2027
-- Merge the branch before publishing, so the bet.md link resolves
+- Merge this branch before publishing, so the bet.md link and the GitHub footer resolve
+- At the end: one `npm run sync-ghost`, then a diff of the live text against the local file, with his Ghost edits merged back and logged
 - Houfu checks that his employer is comfortable with the work detail
 - Houfu decides on a gap in test 1(b): a small vendor already in ILTA's 2026 table could pass 16% and the test would still hold
