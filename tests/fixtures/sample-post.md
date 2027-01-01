@@ -21,7 +21,7 @@ Read this on [alt-counsel](https://www.alt-counsel.com/some-post/) for a bookmar
 - First bullet item
 - Second bullet with **bold**
 
-1. First numbered item
+1. **Label one.** First numbered item
 2. Second numbered item
 
 A paragraph between the numbered list and the code block.

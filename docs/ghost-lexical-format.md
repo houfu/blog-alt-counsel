@@ -209,7 +209,7 @@ Links are child nodes within paragraphs. Text before/after links are separate te
 
 ### Bold Text
 
-Formatting is controlled by the `format` field using bitwise flags.
+Formatting is controlled by the `format` field using bitwise flags. The values are Lexical's own (`IS_BOLD`, `IS_ITALIC`, `IS_STRIKETHROUGH`, `IS_UNDERLINE`, `IS_CODE` in `lexical/src/LexicalConstants.ts`), and Ghost renders from them.
 
 ```json
 {
@@ -218,7 +218,7 @@ Formatting is controlled by the `format` field using bitwise flags.
     {
       "type": "extended-text",
       "text": "No revenue.",
-      "format": 2,
+      "format": 1,
       "detail": 0,
       "mode": "normal",
       "style": "",
@@ -247,7 +247,7 @@ Formatting is controlled by the `format` field using bitwise flags.
 {
   "type": "extended-text",
   "text": "Every line of code is a long-term liability.",
-  "format": 1,
+  "format": 2,
   "detail": 0,
   "mode": "normal",
   "style": "",
@@ -257,21 +257,23 @@ Formatting is controlled by the `format` field using bitwise flags.
 
 **Format Values (Bitwise Flags):**
 - `0` = No formatting (normal text)
-- `1` = Italic
-- `2` = Bold
+- `1` = Bold
+- `2` = Italic
 - `3` = Bold + Italic (1 + 2)
-- `4` = Underline
-- `8` = Strikethrough
+- `4` = Strikethrough
+- `8` = Underline
 - `16` = Code
 - Combine with bitwise OR or addition
 
 **Common Combinations:**
 - Plain text: `format: 0`
-- Italic: `format: 1`
-- Bold: `format: 2`
+- Bold: `format: 1`
+- Italic: `format: 2`
 - Bold + Italic: `format: 3`
 - Code: `format: 16`
-- Bold + Code: `format: 18` (2 + 16)
+- Bold + Code: `format: 17` (1 + 16)
+
+**Correction (January 2027):** this guide, `scripts/publish-lexical.js` and the skill's reference builder used to list bold as `2`, italic as `1`, underline as `4` and strikethrough as `8`. Those were swapped: Ghost rendered markdown `**bold**` as `<em>`. Posts uploaded before the fix still carry the old numbers in their lexical JSON, so a `"format": 2` on a label in an older post usually means the markdown said bold.
 
 ---
 
@@ -632,14 +634,14 @@ When creating or updating a post, you need both the lexical content AND metadata
 | Format | Value | Description |
 |--------|-------|-------------|
 | Normal | 0 | Plain text |
-| Italic | 1 | *Italic* |
-| Bold | 2 | **Bold** |
+| Bold | 1 | **Bold** |
+| Italic | 2 | *Italic* |
 | Bold+Italic | 3 | ***Bold Italic*** |
-| Underline | 4 | Underlined |
-| Strikethrough | 8 | ~~Strikethrough~~ |
+| Strikethrough | 4 | ~~Strikethrough~~ |
+| Underline | 8 | Underlined |
 | Code | 16 | `Code` |
 
-Combine with bitwise OR or addition (e.g., Bold + Italic = 2 + 1 = 3).
+Combine with bitwise OR or addition (e.g., Bold + Italic = 1 + 2 = 3).
 
 ### Common Content Patterns
 

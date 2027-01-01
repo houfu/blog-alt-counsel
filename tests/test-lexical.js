@@ -12,7 +12,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const { buildLexical, uploadLocalImages } = require('../scripts/publish-lexical.js');
+const { buildLexical, uploadLocalImages, FORMAT } = require('../scripts/publish-lexical.js');
+const { FORMAT: REFERENCE_FORMAT } = require('../.claude/skills/using-ghost-admin-api/scripts/ghost-lexical-single.js');
 
 let matter;
 try {
@@ -51,12 +52,12 @@ async function main() {
   const types = {};
   const texts = [];
   const links = [];
-  const formats = [];
+  const formatOf = {};
   walk(lexical.root, (n) => {
     types[n.type] = (types[n.type] || 0) + 1;
     if (n.type === 'extended-text') {
       texts.push(n.text);
-      formats.push(n.format);
+      formatOf[n.text] = n.format;
     }
     if (n.type === 'link') links.push(n.url);
     if (n.type === 'bookmark') links.push(n.url);
@@ -80,10 +81,27 @@ async function main() {
   check('mid-document lists stay in document order', lastList !== -1 && lastList < codeIdx);
   check('paragraph directly follows the numbered list', order[lastList + 1] === 'paragraph' && allText.includes('between the numbered list'));
 
-  // Inline formatting
-  check('bold format present', formats.includes(2));
-  check('italic format present', formats.includes(1));
-  check('inline code format present', formats.includes(16));
+  // Inline formatting. The values are Lexical's own bit flags
+  // (lexical/src/LexicalConstants.ts), which Ghost renders from: bold 1,
+  // italic 2, strikethrough 4, underline 8, code 16.
+  // Each format is asserted against the text that carries it. The earlier
+  // checks only asked whether the numbers 1 and 2 appeared anywhere, which
+  // passes with bold and italic swapped — and they were swapped, so **bold**
+  // reached Ghost as <em>.
+  check('**bold** is Lexical bold (format 1)', formatOf['bold text'] === 1);
+  check('*italic* is Lexical italic (format 2)', formatOf['italic text'] === 2);
+  check('`code` is Lexical code (format 16)', formatOf['inline code'] === 16);
+  check('plain text has no format (0)', formatOf['Final paragraph after the paywall.'] === 0);
+  check('bold label opening a numbered list item is bold (format 1)', formatOf['Label one.'] === 1);
+  check('bold inside a bullet item is bold (format 1)', formatOf['bold'] === 1);
+  check('FORMAT table matches Lexical flags',
+    FORMAT.NORMAL === 0 && FORMAT.BOLD === 1 && FORMAT.ITALIC === 2 &&
+    FORMAT.STRIKETHROUGH === 4 && FORMAT.UNDERLINE === 8 && FORMAT.CODE === 16);
+  check('combined FORMAT values are the OR of their parts',
+    FORMAT.BOLD_ITALIC === (FORMAT.BOLD | FORMAT.ITALIC) &&
+    FORMAT.BOLD_CODE === (FORMAT.BOLD | FORMAT.CODE));
+  check('skill reference builder uses the same FORMAT table',
+    JSON.stringify(REFERENCE_FORMAT) === JSON.stringify(FORMAT));
 
   // Links — including the line-leading link the old regex destroyed
   check('line-leading link survives as a link node', links.includes('https://example.com/leading'));

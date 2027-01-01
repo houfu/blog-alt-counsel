@@ -15,15 +15,17 @@
 // FORMAT CONSTANTS
 // ============================================================================
 
+// Lexical's own text-format bit flags (lexical/src/LexicalConstants.ts:
+// IS_BOLD, IS_ITALIC, IS_STRIKETHROUGH, IS_UNDERLINE, IS_CODE).
 const FORMAT = {
   NORMAL: 0,
-  ITALIC: 1,
-  BOLD: 2,
+  BOLD: 1,
+  ITALIC: 2,
   BOLD_ITALIC: 3,
-  UNDERLINE: 4,
-  STRIKETHROUGH: 8,
+  STRIKETHROUGH: 4,
+  UNDERLINE: 8,
   CODE: 16,
-  BOLD_CODE: 18,
+  BOLD_CODE: 17,
 };
 
 function combineFormats(...flags) {
