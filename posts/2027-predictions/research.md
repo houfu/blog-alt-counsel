@@ -3,7 +3,7 @@
 **Date:** 29 December 2026. Second collection added 1 January 2027 (Part 6).
 **Query:** Survey what peers have predicted for legal tech / legal AI in 2027 to date, group the predictions into themes, and compare with 2026 predictions (Houfu's five and the wider field).
 **Regional Focus:** Singapore/ASEAN first, then global
-**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds the candidate wordings: Houfu chose a single prediction, "Already Inside Wins", on 1 January 2027, then set the bet's rule and three of its five indicators. Indicators 3 and 5 are open.
+**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds the candidate wordings: Houfu chose a single prediction, "Already Inside Wins", on 1 January 2027, then set the bet's rule and three of its five indicators. Indicator 3 now follows his job-description test (thresholds open), indicator 5 is to be an event (choice open), and a market indicator is under consideration.
 
 ---
 
@@ -771,7 +771,7 @@ Claude's first proposal ($100 on each of five, right at three of five; indicator
 - A test that cannot be scored counts as a miss.
 - Cut-off 30 November 2027.
 
-**Indicator 3, the builder: candidates (brainstorm, 1 January)**
+**Indicator 3, the builder: candidates (brainstorm, 1 January; set aside the same day)**
 
 | Ref | Candidate | What it would show | Baseline or source | Claude's view |
 |---|---|---|---|---|
@@ -784,9 +784,26 @@ Claude's first proposal ($100 on each of five, right at three of five; indicator
 | 3G | Public building shrinks: fewer hackathon teams or public legal repositories | Builders left public view | SAL's 2026 hackathon had more than 30 teams (snippet) | Claude thinks this is wrong: public building is still growing, and building moving inside does not need it to shrink |
 | 3H | Vendors ship agent builders that run inside the customer's environment | Nothing new | Already true in 2026 | Claude thinks this is wrong as a test: it has already happened |
 
-Claude's recommendation: 3B with 3C, if a snapshot can be taken this week; 3A alone is too easy.
+Set aside by Houfu on 1 January: forward-deployed roles are "from vendors trying to sell their products and driven by firms wanting to accelerate and make use of these tools. Therefore hype driven." Claude had recommended 3B with 3C.
 
-**Indicator 5, the lawyer: candidates (brainstorm, 1 January)**
+**Indicator 3 as Houfu now puts it (1 January, second message):**
+
+> Indicator 3: building moved inside binds with hype dying. It's fair point that FDE roles have increased by the end of 2026. but these roles are from vendors trying to sell their products and driven by firms wanting to accelerate and make use of these tools. Therefore hype driven. Any building goes inside. Therefore, senior counsel job description start appearing with "Able to use Copilot" just like Microsoft Word. Whether or not they build is a plus point on their performance appraisals, but considered cute rather than mandatory. So perhaps that's the indicator that's more difficult, controversial, and worth betting on.
+
+**Baseline: Singapore job ads for legal counsel, snapshot 1 January 2027 (Claude ran this; counts only).**
+- Source: MyCareersFuture, the government jobs portal, through its public search (api.mycareersfuture.gov.sg/v2/jobs). Five searches: legal counsel, general counsel, head of legal, legal manager, in-house counsel. 158 different ads came back.
+- Pool: ads whose title has counsel, lawyer, head of legal, or legal manager, director, lead, adviser or officer; not secretaries, paralegals, assistants, executives or interns. 70 ads, posted 2 to 31 December 2026; 12 have a senior title. (A looser title filter gives 81.)
+- Ads that name Copilot: 0 of 70.
+- Ads that ask the lawyer to use AI tools: 2 of 70, read by hand. One lists it as a qualification (an Associate General Counsel role at a large technology company, MCF-2026-1726712: "Experience using AI tools to enhance legal workflows, such as contract drafting, research, or review"). One says it as a value (MCF-2026-2259456: "eager to leverage emerging technologies, including AI").
+- Ads that ask for building: 1 of 70, the same Associate General Counsel ad, and only under "Preferred Qualifications": "Demonstrated ability to integrate AI tools to optimize/redesign workflows" and "ongoing AI skill development (e.g., prompt/context engineering, agent orchestrat[ion])". Using is listed before the preferred section and building inside it, which is the shape Houfu describes. One more ad calls experience "procuring and using legal tech tools" "a plus" (MCF-2026-2150758).
+- Ads that mention AI for another reason: 5. Three are a recruiter's notice that it screens applicants with AI, one is AI as a subject to advise on, one is an employer that sells AI.
+- Ads that ask for Microsoft Word or Office as a skill: 2 of 70. Seven more ask for the CV "in MS Word format". Word is assumed, so ads have stopped asking for it. Houfu's "just like Microsoft Word" therefore describes the earlier stage, when ads still spelled it out.
+- Limits: one portal, one month, a small pool; recruiters reuse wording; the hand reading is Claude's. The same searches and filter can be rerun in November 2027.
+- Elsewhere, search snippet only, source of the data not seen: 17.9% of legal job postings "explicitly require or reference AI capabilities", against 1.2% in 2021 (a LinkedIn post, 1 May 2026).
+
+**How Claude proposes to score indicator 3 (his to set):** in a snapshot taken the same way in November 2027, (a) at least one in ten of these ads asks for AI tool use (2 of 70 today), and (b) fewer than a third of those ask for building as a requirement and not as a plus (none today). Both must hold. Reported, not scored: how many name Copilot (0 today). Open for Houfu: whether an ad must name Copilot, or whether "AI tools" counts. His appraisal point ("a plus point on their performance appraisals") cannot be seen from outside, so it stays in the prose.
+
+**Indicator 5, the lawyer: candidates (brainstorm, 1 January; set aside the same day)**
 
 Houfu: "It is not about AI training but also usage as well."
 
@@ -801,7 +818,41 @@ Houfu: "It is not about AI training but also usage as well."
 | 5G | Use falls: a survey shows fewer lawyers using AI | | | Claude thinks this is wrong: the same kind of call lost in 2026 |
 | 5H | Training sign-ups fall | | No enrolment numbers are published | Claude thinks this is wrong: Houfu was "not sure whether there will be less training next year" |
 
-Claude's recommendation: 5A, 5B and 5C, all Singapore, holding at two of three. 5E if he wants the usage side with numbers.
+Set aside by Houfu on 1 January: "Indicator 5 needs to have a strong anti reaction. Let's look at an event rather than a survey of opinion." Claude had recommended 5A, 5B and 5C.
+
+**Indicator 5 as an event: candidates (brainstorm, 1 January, second round)**
+
+| Ref | Event | What it would show | 2026 | Claude's view |
+|---|---|---|---|---|
+| 5J | Lawyers object together: an open letter, a petition, a requisitioned general meeting or a committee statement by Singapore lawyers against AI use, AI mandates or cuts blamed on AI | Opposition from lawyers themselves | None found in Claude's searches | Shortlist. The truest reading of "strong anti reaction", and the longest shot |
+| 5K | A pull-back: a Singapore law firm, legal department, court or agency publicly suspends or withdraws an AI tool it had rolled out | An institution retreats | None found | Shortlist |
+| 5L | Discipline: a Singapore lawyer goes before a disciplinary tribunal or the Court of Three Judges over AI use | The profession punishes misuse | None found. Costs orders only ([2025] SGHCR 33; [2026] SGHC 49, two lawyers at S$5,000 each, snippet). A 2026 judgment warned that misuse "may, if an appropriate case arises in the future, result in the errant solicitor(s) being subjected to disciplinary action" (quoted in the Civil Litigation Update of June 2026, seen through Zeeker). In England the Solicitors Disciplinary Tribunal struck off a lawyer in September 2026, reported as its first sanction for misuse of generative AI (Legal Futures, 4 Sep 2026; HSF Kramer; Kennedys; snippets) | Shortlist, with a caution: the likeliest of the three, but it is enforcement against misuse, not a reaction against AI, and it sits close to indicator 4 |
+| 5M | A client says no: a Singapore bank, statutory board or listed company publicly bars its outside lawyers from using AI on its work | Clients push back | None found | Possible; rarely public |
+| 5N | A claim: a client sues or complains about a Singapore firm over AI-produced work, or a lawyer brings a claim over a dismissal blamed on AI | Harm becomes a dispute | None found | Possible |
+| 5P | Jobs: a Singapore firm cuts lawyers or trainee places, says AI is the reason, and draws a public objection | Cuts meet resistance | Abroad only: Baker McKenzie cut up to 10% of business services roles in February 2026 and cited AI (snippets) | Possible. The cut is the cause; only the objection is the reaction |
+| 5Q | A training mandate softened: compulsory AI training is announced and then softened after objections | Reskilling meets refusal | No such mandate found | Possible only if a mandate appears |
+| 5R | Insurers act: the compulsory professional indemnity scheme adds an AI condition | Risk gets priced | None found | Possible. Not lawyers' reaction |
+| 5S | Industrial action by lawyers | | | Claude thinks this is wrong: it does not happen in Singapore |
+| 5T | The Government retreats from its adoption push | | The Minister's 2026 replies favour adoption | Claude thinks this is wrong |
+
+Claude's recommendation: the indicator holds if 5J or 5K happens in Singapore in 2027, as a named and dated event. 5L is reported but not scored. Claude's own rough guess is that this is the longest shot of the five. Widening it to events abroad would make it easier; that is Houfu's call.
+
+Also seen, for indicator 4's background, snippets only: the Law Society of Singapore issued an advisory on publicly available AI tools dated 2 April 2026; California lawyers must disclose generative AI use to the court from 1 January 2027 (Benesch, 2 Nov 2026).
+
+**A market indicator? Houfu's question (1 January)**
+
+> I also want to say that the legal tech market consolidates. Harvey and Legora remain fine because they have contracts with all the big firms and legal departments, there might be a few other firms like Spellbook which are still around but establishes, but there will be no new firm challenging their place. Do you think that makes an indicator?
+
+Claude's view:
+- Yes. It is the prediction applied to vendors: the ones already inside the big firms keep their place and a newcomer cannot get in.
+- Score the closed door, not the deals. Consolidation by acquisition was a common call for 2026 and fell short: Daniel Lewis predicted several $500m acquisitions and gave himself 2 out of 10 (Part 1). Counts for context, snippets only: 44 legal tech acquisitions tracked in 2026 (Legal Tech Circle), 37 to November (Tracxn).
+- Two ways to score "no new firm challenging their place". By money: no legal AI company reaches a $1 billion valuation for the first time in 2027. A new name did so in each of the last two years: Eve in October 2025 (Dealroom, snippet) and Norm Ai in August 2026, $120 million at $1.2 billion (LawNext's Bob Ambrogi on LinkedIn; snippet). By survey: in ILTA's 2027 survey no vendor missing from the 2026 table passes Legora's 16%.
+- "Harvey and Legora remain fine" is the explanation. Scoring it too (both still independent, neither raising at a lower valuation than 2026's $15.5 billion and $8.8 billion) adds a second way to lose.
+- Where it goes: fold it into indicator 1 as its second half, which keeps five lines and tightens indicator 1 (Copilot's lead could fall from 32 points to 20 and still pass). Or make it a sixth indicator, six of six.
+- To fix before publishing if adopted: the list of legal AI companies already at $1 billion on 31 December 2026, from a public tracker (Legal Tech Circle lists 10 legal tech companies, Failory 11; snippets, lists not read).
+- Framing: it names Harvey, Legora and Spellbook. Check the wording about "a few other firms" before publishing.
+
+Claude's recommendation: fold it into indicator 1, scored by money. Houfu to decide.
 
 **Singapore surveys looked for (indicator 1):** none found that names tools. Leads, snippets only:
 - LexisNexis' annual APAC AI sentiment survey

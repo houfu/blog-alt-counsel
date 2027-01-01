@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-Houfu chose one prediction, Already Inside Wins, on 1 January 2027. The same day he set the bet's rule and indicators 1, 2 and 4. Indicators 3 and 5 are open, and the pitch awaits his approval. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
+Houfu chose one prediction, Already Inside Wins, on 1 January 2027. The same day he set the bet's rule and indicators 1, 2 and 4, and gave the direction for 3 (job descriptions) and 5 (an event). Thresholds for 3, the event for 5 and a possible market indicator are open, and the pitch awaits his approval. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -96,13 +96,73 @@ $100 on each indicator, right at three of five, misses to legal aid.
 3B with 3C (forward-deployed and legal-engineer roles as a share of vendors' open roles, and one based in Singapore). 5A, 5B and 5C (Singapore names it, Parliament keeps asking, use up and mood flat), holding at two of three.
 
 **User Decision:**
+He set both shortlists aside. On 3: "Therefore hype driven." On 5: "Let's look at an event rather than a survey of opinion."
+
+**Rationale:**
+See the next two entries.
+
+**Outcome:**
+Closed; superseded.
+
+### Decision: indicator 3 is the job description, not forward-deployed hiring (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- Eight candidates, shortlist 3A to 3C (research.md Part 7).
+
+**Claude's Recommendation:**
+3B with 3C.
+
+**User Decision:**
+
+> Indicator 3: building moved inside binds with hype dying. It's fair point that FDE roles have increased by the end of 2026. but these roles are from vendors trying to sell their products and driven by firms wanting to accelerate and make use of these tools. Therefore hype driven. Any building goes inside. Therefore, senior counsel job description start appearing with "Able to use Copilot" just like Microsoft Word. Whether or not they build is a plus point on their performance appraisals, but considered cute rather than mandatory. So perhaps that's the indicator that's more difficult, controversial, and worth betting on.
+
+He said "perhaps", so this is his direction. The thresholds are still to set.
+
+**Rationale:**
+He reads forward-deployed hiring as "hype driven". The job description is "more difficult, controversial, and worth betting on".
+
+**Outcome:**
+- Baseline snapshot of 70 Singapore ads taken the same day: 0 name Copilot, 2 ask for AI use, 1 asks for building and only as preferred.
+- Thresholds proposed by Claude, not yet confirmed.
+- pitch.md amended because he changed indicators 3 and 5: the indicator list in the pitch paragraph (both) and the My desk beat (indicator 3). This refines the bet. The thesis is unchanged.
+
+### Decision: indicator 5 is an event, not a survey (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- Eight candidates, most of them surveys or counts (research.md Part 7).
+
+**Claude's Recommendation:**
+5A, 5B and 5C.
+
+**User Decision:**
+"Indicator 5 needs to have a strong anti reaction. Let's look at an event rather than a survey of opinion."
+
+**Rationale:**
+Not given beyond those sentences.
+
+**Outcome:**
+Ten event candidates in research.md. Claude recommends 5J (lawyers object together) or 5K (an institution pulls a tool back), in Singapore. His choice is pending.
+
+### Open: a market indicator (2027-01-01, Session 1)
+
+**Houfu's question:**
+
+> I also want to say that the legal tech market consolidates. Harvey and Legora remain fine because they have contracts with all the big firms and legal departments, there might be a few other firms like Spellbook which are still around but establishes, but there will be no new firm challenging their place. Do you think that makes an indicator?
+
+**Claude's Analysis:**
+- It is the prediction applied to vendors. Score the closed door, not the deals: consolidation by acquisition was a common call for 2026 and fell short.
+
+**Claude's Recommendation:**
+Fold it into indicator 1, scored by money: no legal AI company reaches a $1 billion valuation for the first time in 2027. The alternative is a sixth indicator, six of six.
+
+**User Decision:**
 Pending.
 
 **Rationale:**
 Not given yet.
 
 **Outcome:**
-Open.
+Open. Not in the pitch.
 
 ### Decision: Prediction 1 is about what is already inside, not features (2026-12-30, Session 1)
 
@@ -220,6 +280,7 @@ He wants to see where the field is before testing his own predictions against it
 | Searched 2026 events behind prediction 1 before brainstorming | None yet | Found the October Copilot for Legal launch: four AI companies shipped near-identical legal offerings in five months, and specialist vendors are Microsoft plugins |
 | Read Houfu's own year-end post before asking again for the experience behind the predictions | Pending | His published words cover all three predictions; the question became "is this the experience?" |
 | Built the bet on tests Houfu had already named | Pending | Three of the five indicators came straight from tests Houfu had named, which made the bet quick to design. |
+| Took a same-day count of Singapore job ads for his job-description test | Pending | Gave the test a starting number: 0 of 70 ads name Copilot |
 
 ### Didn't Work ❌
 | What Claude Did | Problem | Lesson |
@@ -231,6 +292,7 @@ He wants to see where the field is before testing his own predictions against it
 | Recommended a wording as "running against the field" from headlines | The full reads showed four peers already in the same camp | Do not judge differentiation from search results; read first |
 | Wrote that all five indicators were Houfu's own tests | Two were Claude's; caught on review before Houfu acted on it | Attribute each indicator separately. |
 | Proposed a bet he could win with two misses while two indicators sat on his own desk | He tightened it to all five | When he controls an indicator, make the whole bet harder to win. |
+| Shortlisted forward-deployed hiring for indicator 3 and surveys for indicator 5 | He read that hiring as hype-driven, and wanted an event, not opinion | Pick the indicator that cuts against the hype; prefer an event to a survey. |
 
 ## SESSIONS (Chronological Detail)
 
@@ -245,6 +307,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Design: the bet, with five indicators; then eight candidates each for indicators 3 and 5
 - Writing: pitch drafted per the generate_a_pitch skill. Two second-brain topic notes read; names are in the pitch's `brain` field and their content is not copied here
 - Tools: Ghost for the archive check (no 2027 predictions post exists) and the 2026 post count; Zeeker for two Ministry of Law items and a count of 2026 parliamentary replies; searches for forward-deployed hiring counts and Singapore surveys (snippets only)
+- Second round on the bet: counted Singapore legal counsel ads on MyCareersFuture (Houfu approved access to the site); searched for 2026 backlash events and new legal AI unicorns (snippets only)
 
 ### User Decisions
 - Survey first, pitch later (see audit trail)
@@ -256,6 +319,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - 1 Jan: chose one prediction, Already Inside Wins, with a bet on several indicators and a short post (see audit trail)
 - 1 Jan: from this point, writing and admin work goes to a subagent; Claude keeps orchestration and brainstorming
 - 1 Jan: all five indicators must hold or he sends $1,000 to PBS; set indicators 1, 2 and 4; reopened 3 and 5 (see audit trail)
+- 1 Jan: indicator 3 is the job description, not forward-deployed hiring; indicator 5 is an event, not a survey; asked whether market consolidation makes an indicator (see audit trail)
 
 ### Outcomes
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
@@ -272,14 +336,15 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new)
 
 ### Next Steps
+- Houfu sets the bar for indicator 3 and says whether an ad must name Copilot
+- Houfu picks the event for indicator 5 and says whether events abroad count
+- Houfu decides whether the market test is folded into indicator 1, becomes a sixth, or is left out
 - Houfu answers the experience question: what moment or feeling is driving the post
-- Houfu picks the tests for indicators 3 and 5
 - Houfu confirms that PBS means Pro Bono SG, and gives starting counts for the second brain
 - Houfu confirms the date, the word budget and the primary reader
-- If 3B or 3C is chosen, take a snapshot of named vendors' careers pages this week
 - Houfu confirms the folder name
 - Tags through the tag-registry skill once the pitch is approved (a 2027Predictions series tag would be new)
-- Before drafting, check at source: the ILTA small-firm figures, the two Ministry of Law replies, and whether ILTA's full report supports the 19% rollout figure
+- Before drafting, check at source: the ILTA small-firm figures, the two Ministry of Law replies, [2025] SGHCR 33, [2026] SGSCT 28 and [2026] SGHC 49, and whether ILTA's full report supports the 19% rollout figure
 - Verify the "Leads to verify" list in research.md before quoting any of it
 - Confirm that personality is the explanation and not the scored claim (the pitch treats it that way)
 - Refresh research after 5 January 2027
