@@ -208,6 +208,23 @@ His call. No reason given beyond that.
 - The workflow state file records audit round 1 against this draft although nothing came back. If Houfu later asks for an audit on a changed draft, the gate will want an override with his reason.
 - Not done: audit, reviewer round, backlink curation (the 2026 predictions post in the pitch's must_link is not linked), tag validation beyond the three registry tags, the series tag.
 
+### Decision: indicator 3 raised to one in five (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- On checking the Ghost draft, Claude found the post said one in five while bet.md, which the post links to, said one in ten. On 70 ads that is 14 against 7, from a count of 2.
+
+**Claude's Recommendation:**
+None. Claude asked which was right.
+
+**User Decision:**
+"raise in the bet file. one in 10 is too low."
+
+**Rationale:**
+One in ten is too low.
+
+**Outcome:**
+bet.md and the local post line changed; dated notes added in bet.md and research.md.
+
 ### Decision: Prediction 1 is about what is already inside, not features (2026-12-30, Session 1)
 
 **Claude's Analysis:**
@@ -361,6 +378,10 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Voice desk: the draft went in at commit af7e951 (849 words by the linter) and 906 words came back (897 by the linter, against a budget of 900). The post body is now his text byte for byte, checked by diff. The numbered list of five indicators and all five links came back unchanged
 - pitch.md amended: the Spine changed from "New vendors will have to fight what's already inside." to "New vendors would have to fight what's already in there." because the old sentence did not survive in his text. No pitch-time check would have caught it: the voice desk rewrites sentences, so a spine fixed word for word before it will not survive. Next time, set the spine from his finished text
 - Ghost: created the draft with `publish-lexical.js`; the script wrote `post_id` into the post's frontmatter
+- Pull request 62 opened at Houfu's request ("Open pull request"). CI green; not merged yet
+- Read the Ghost draft at Houfu's request ("check the draft") and offered excerpt options
+- Found: the upload script turns markdown bold into italics on Ghost (its format values for bold and italic are swapped). Not fixed on this branch. Raised as a separate suggested task, because script fixes go on their own branch
+- **Warning for later sessions:** do not run `publish-lexical.js` on this post again. The post has a `post_id`, so a re-run would overwrite Houfu's edits in Ghost. The repo copy catches up at the final sync
 - Voice reference: database-beat-the-agent and the 2026 scorecard, for plain first-person telling
 - Tags: AI, LegalTech and Singapore from the registry. A 2027 series tag would be new and needs his confirmation before publishing
 
@@ -377,6 +398,13 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - 1 Jan: indicator 3 is the job description, not forward-deployed hiring; indicator 5 is an event, not a survey; asked whether market consolidation makes an indicator (see audit trail)
 - 1 Jan: locked the bet as recommended, and confirmed Pro Bono SG (see audit trail)
 - 1 Jan: "press on to drafting, including voice desk"
+- 1 Jan: raised indicator 3 to one in five (see audit trail)
+- 1 Jan, edits in Ghost so far:
+  - Filled the opening marker with his own words and removed the second marker
+  - "Already inside wins. That's the prediction." is a paragraph under the heading again; new heading "Copilot is already on board"
+  - Added a passage on the four labs' legal products ("Everyone has the features now."). The pitch's Spine sentence ("New vendors would have to fight what's already in there.") is no longer in the text
+  - Removed the whole "Look inside first" section (the advice to solo counsel, the LegalQuants link, "I will rate all 5 in December"), the Word/Office line, the LQ.AI sentences and the GitHub footer
+  - Set the excerpt himself from an option Claude offered; re-bolded the indicator labels by hand
 - 1 Jan: skipped the review, asked for the Ghost draft, and will fill the two markers there (see audit trail)
 - 1 Jan: settled the 14 points on the voice desk and pressed Finish. `piece_result` returned the text ("Use this text word for word"). It is also saved on his Mac at `/Users/houfu/Projects/voice-model/data/pieces/0101-135754-my-one-legal-ai-prediction-for.md`
 
@@ -394,7 +422,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new), `2027-predictions.md` (new), `bet.md` (new)
 
-- Open: his two markers are still in the text, unfilled: the moment or feeling behind the post, and the indicator he is least sure of. He will fill them in Ghost before publishing
+- Settled in Ghost: the opening marker is filled and the second is removed. The repo copy still shows both until the final sync
 - Open: places where his text moved away from the checked facts or the draft's structure. Listed for him; Claude changed nothing:
   1. "## Already inside wins. That's the prediction." is now a heading, directly under the heading "In 2027, what's in place beats what's arriving". In the draft it was a paragraph
   2. "1 on hold". The scorecard said "one holding", meaning the prediction was holding up
@@ -404,7 +432,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
   6. "I don't see any new product replacing them". The draft said "a new name". Test 1(b) is about new vendors, and a new product from a company already in ILTA's table does not count
 
 ### Next Steps
-- Houfu fills the two markers and edits in Ghost: the moment or feeling behind the post, and the indicator he is least sure of
+- Houfu picks the cover image and finishes his edits in Ghost
 - Houfu decides on the six places listed under Outcomes
 - Houfu gives starting counts for the second brain
 - Houfu confirms the date, the word budget and the primary reader
@@ -416,7 +444,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Verify the "Leads to verify" list in research.md before quoting any of it
 - Confirm that personality is the explanation and not the scored claim (the pitch treats it that way)
 - Refresh research after 5 January 2027
-- Merge this branch before publishing, so the bet.md link and the GitHub footer resolve
-- At the end: one `npm run sync-ghost`, then a diff of the live text against the local file, with his Ghost edits merged back and logged
+- Merge pull request 62 before publishing, so the bet.md link resolves
+- Once published: one `npm run sync-ghost`, then a diff of the live text against the local file, with his Ghost edits merged back and logged
 - Houfu checks that his employer is comfortable with the work detail
 - Houfu decides on a gap in test 1(b): a small vendor already in ILTA's 2026 table could pass 16% and the test would still hold

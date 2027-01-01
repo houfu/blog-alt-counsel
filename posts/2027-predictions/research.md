@@ -763,6 +763,8 @@ An overall rule (for example, right if two of three hold) and whether there is a
 | 4 | Binding rules | Legislation, rules or a practice direction specifically on the use of AI, from the Ministry of Law or the courts, in 2027. A guide does not count | Two guides; the courts enforce through costs orders | Ministry and court announcements; Zeeker |
 | 5 | A strong reaction | A named, dated event in Singapore in 2027 of either kind: lawyers object together (5J), or a pull-back (5K). Discipline (5L) is reported, not scored | None found in 2026 | News; Zeeker |
 
+Update, 1 January 2027: Houfu raised (a) to one in five ("one in 10 is too low").
+
 **Rule:** all five hold, or $1,000 goes to Pro Bono SG. Houfu confirmed the name on 1 January.
 
 **Claude's proposals, treated as settled unless Houfu says otherwise:** indicator 2 needs all three of its tests; a test that cannot be scored counts as a miss; cut-off 30 November 2027; for 1(b), a new product from a company already in the 2026 table is not a new vendor.

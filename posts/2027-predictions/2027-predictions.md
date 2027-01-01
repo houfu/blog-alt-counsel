@@ -56,7 +56,7 @@ I fixed 5 indicators on 1 January. All 5 hold, or $1,000 to Pro Bono SG. Why 5? 
 
 1. **The market.** In ILTA's 2027 survey, Microsoft 365 Copilot is first with a lead of 20 points or more, and no vendor missing from the 2026 table passes 16%, which was Legora's 2026 share.
 2. **My desk.** An always-on agent deals with incoming tasks before I do, the agent that reviews business users' work is the main review flow, and the second brain at work has grown and is used outside legal. All three.
-3. **The job description.** At least one in ten Singapore ads for legal counsel asks for AI tool use, and fewer than a third of those require building. On 1 January it was 2 of 70, and none named Copilot.
+3. **The job description.** At least one in five Singapore ads for legal counsel asks for AI tool use, and fewer than a third of those require building. On 1 January it was 2 of 70, and none named Copilot.
 4. **Binding rules.** The Ministry of Law or the courts issue legislation, rules or a practice direction specifically on the use of AI in 2027. A guide does not count.
 5. **A strong reaction.** A named, dated event in Singapore: lawyers objecting together, or an organisation publicly pulling back an AI tool.
 
