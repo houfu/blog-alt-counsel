@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-No pitch yet. Houfu's three predictions are recorded below as first given, followed by the detail he added on 30 December. Prediction 2's reading is settled. Wording, tests and prediction 3's diagnosis are still open.
+No pitch yet. Houfu's three predictions are recorded below as first given, followed by the detail he added on 30 December. Prediction 2's reading is settled. On 1 January 2027 Houfu suggested the three may be one prediction; candidates are drafted and none is chosen. Wording, tests and prediction 3's diagnosis are still open.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -11,6 +11,24 @@ No pitch yet. Houfu's three predictions are recorded below as first given, follo
 3. Personality, not skills, becomes important in AI.
 
 These are the user's own words. Any rewording from here on is a decision to log.
+
+### Open proposal: one big prediction (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- Eight candidate wordings, three of which Claude thinks are wrong (research.md Part 7). Shortlist: "What's already inside wins", "It all moves out of sight", "The day job wins".
+- Houfu's year-end post of 17 December ("The Year My Day Job and Night Job Collided") already holds the experience behind all three predictions, in his published words. Claude quoted it instead of asking him again.
+
+**Claude's Recommendation:**
+"What's already inside wins" as the claim, the day-job story as what carries it, and the three original predictions kept as its three parts so each still gets a test. Reasons: it uses his phrase, it runs against the field, it can fail, and it continues the scorecard's last line.
+
+**User Decision:**
+Pending. His words: "maybe they are all interrelated. maybe we can make one big prediction."
+
+**Rationale:**
+Not given yet.
+
+**Outcome:**
+Open. Costs Claude flagged: the cause differs in each part, so "already inside" may be a label on three causes; "the incumbent wins" needs care with builder readers.
 
 ### Decision: Prediction 1 is about what is already inside, not features (2026-12-30, Session 1)
 
@@ -106,12 +124,15 @@ He wants to see where the field is before testing his own predictions against it
 - Collected peer scorecards of 2026 predictions
 - Tested Houfu's three predictions against the survey plus a targeted search (research.md Part 5)
 - Checked the premises in Houfu's detail and looked for recurring surveys to score against (30 Dec)
+- Second collection of peer predictions, about 30 pieces, most from search results only (1 Jan 2027; research.md Part 6)
+- Drafted eight candidate wordings for a single prediction, with a shortlist of three (research.md Part 7)
 
 ### Writing
 - None. No pitch, no draft.
 
 ### Quality Control
 - Spot-checked direct quotes and statistics in research.md against the fetched pages
+- Second collection: every quotation from the four pieces read in full was checked against the source text by script
 - Marked every source with a read level (full, partial, snippet) and a vendor flag
 
 ## WHAT WORKED / DIDN'T WORK
@@ -122,6 +143,7 @@ He wants to see where the field is before testing his own predictions against it
 | Used Houfu's reading notes for leads | Asked for this | Surfaced the Singapore cyber piece and the two Artificial Lawyer roundups quickly |
 | Looked for recurring surveys as scoring baselines | Pending | Found ILTA 2026 (Copilot used or explored at 76% of firms, fully rolled out at 19% of those) and Law360 Pulse (training up, positive feeling down) |
 | Searched 2026 events behind prediction 1 before brainstorming | None yet | Found the October Copilot for Legal launch: four AI companies shipped near-identical legal offerings in five months, and specialist vendors are Microsoft plugins |
+| Read Houfu's own year-end post before asking again for the experience behind the predictions | Pending | His published words cover all three predictions; the question became "is this the experience?" |
 
 ### Didn't Work ❌
 | What Claude Did | Problem | Lesson |
@@ -129,17 +151,18 @@ He wants to see where the field is before testing his own predictions against it
 | Fetched several roundups in one batch | Long pages were truncated; some entries only partly read | Fetch long roundups one at a time, or with a question |
 | Tested prediction 1 as a contest between legal offerings | Houfu: it is about what is already inside, not features | Ask what a prediction is about before testing it |
 | Assumed the Legal Engineering 101 fetch was truncated | It is paywalled; Houfu pointed to his Outlook copy, which is the same free preview | Check for a paywall marker before calling a short page truncated |
+| Planned a reading round of about 15 new pages | This session could not fetch most of the sites; the second collection is mostly headline-level | Check what the session can reach before planning a reading round; read subscribed newsletters from the emailed edition |
 
 ## SESSIONS (Chronological Detail)
 
-## Session 1: Peer survey, then testing three predictions (2026-12-29 to 2026-12-31)
+## Session 1: Peer survey, then testing three predictions (2026-12-29 to 2027-01-01)
 
 ### Context
 Houfu opened work on the 2027 predictions post. He asked for a wide look at what peers have predicted so far, grouped into themes and compared with 2026, before sharing his own.
 
 ### What Claude Did
-- Research: about 20 searches and 35 pages; created `research.md`. Three further search rounds on 30 Dec for premises and baselines
-- Analysis: 11 themes; a 2026-to-2027 shift table; Houfu's five 2026 calls against the 2027 field; nine gaps
+- Research: about 20 searches and 35 pages; created `research.md`. Three further search rounds on 30 Dec for premises and baselines. Second collection on 1 Jan: about 30 more pieces, six read in full or in part
+- Analysis: 11 themes; a 2026-to-2027 shift table; Houfu's five 2026 calls against the 2027 field; nine gaps; eight candidate wordings for one prediction
 - Writing: none
 - Tools: Ghost archive check confirmed no 2027 predictions post exists
 
@@ -149,6 +172,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Shared three predictions after reading the survey summary (see audit trail)
 - Directed Claude to his Outlook for the Legal Engineering 101 edition
 - Detailed predictions 1 and 3 and asked Claude to refine 2 (see audit trail)
+- 1 Jan: suggested the three may be one big prediction, and asked for more peer predictions ("recollect more predictions for the year"; Claude read this as "collect more")
 
 ### Outcomes
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
@@ -157,11 +181,15 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Settled: prediction 2 means the building moved inside the employer's Copilot, out of public view (see audit trail)
 - Settled: prediction 3 means the user's personality, lawyers included, and is tested by what happens around it. Open: personality or working conditions as the diagnosis, and which traits
 - ❌ Didn't: Legal Engineering 101 is paywalled after the first of four predictions, in the email too; Legaltech Hub's scorecard is paywalled; Rob Toews's 2027 list was not yet published
+- ✅ Worked: the second collection adds three patterns (the client goes first, access becoming permissioned, resistance forecast by name) and one piece for solo and small firms
+- ❌ Didn't: most second-collection pieces could not be fetched and are recorded from search results
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new)
 
 ### Next Steps
-- Houfu supplies what he has seen behind prediction 3 (personality, not skills); the vulnerability comes from him
+- Houfu picks a wording for the single prediction, or keeps three
+- Houfu confirms whether his year-end post is the experience the post opens on; the vulnerability comes from him
+- Read the second collection's headline-only pieces in full if the session can reach them
 - Check ILTA's full report before using 19% as the prediction 1 baseline
 - Prediction 3: decide whether personality is the scored claim or the explanation
 - Choose a test and threshold for each prediction, then pitch
