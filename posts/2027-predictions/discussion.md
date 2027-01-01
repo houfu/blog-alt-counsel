@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. The pitch awaits his approval. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
+Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. He then asked for the draft, which is written and goes to his voice desk next. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -284,7 +284,8 @@ He wants to see where the field is before testing his own predictions against it
 - Designed the bet: five indicators, a rule, weak points and spares (research.md Part 7)
 
 ### Writing
-- pitch.md drafted (900-word budget). No post draft.
+- pitch.md drafted (900-word budget)
+- First draft of the post and the bet's tracking file (bet.md)
 
 ### Quality Control
 - Spot-checked direct quotes and statistics in research.md against the fetched pages
@@ -330,6 +331,9 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Writing: pitch drafted per the generate_a_pitch skill. Two second-brain topic notes read; names are in the pitch's `brain` field and their content is not copied here
 - Tools: Ghost for the archive check (no 2027 predictions post exists) and the 2026 post count; Zeeker for two Ministry of Law items and a count of 2026 parliamentary replies; searches for forward-deployed hiring counts and Singapore surveys (snippets only)
 - Second round on the bet: counted Singapore legal counsel ads on MyCareersFuture (Houfu approved access to the site); searched for 2026 backlash events and new legal AI unicorns (snippets only); checked two judgments and three Ministry replies through Zeeker
+- Draft: wrote the post in one pass and the tracking file `bet.md`. It goes to Houfu's voice desk without a voice pass first. His finished text will replace the body word for word. The draft was committed before it was sent
+- Voice reference: database-beat-the-agent and the 2026 scorecard, for plain first-person telling
+- Tags: AI, LegalTech and Singapore from the registry. A 2027 series tag would be new and needs his confirmation before publishing
 
 ### User Decisions
 - Survey first, pitch later (see audit trail)
@@ -343,6 +347,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - 1 Jan: all five indicators must hold or he sends $1,000 to PBS; set indicators 1, 2 and 4; reopened 3 and 5 (see audit trail)
 - 1 Jan: indicator 3 is the job description, not forward-deployed hiring; indicator 5 is an event, not a survey; asked whether market consolidation makes an indicator (see audit trail)
 - 1 Jan: locked the bet as recommended, and confirmed Pro Bono SG (see audit trail)
+- 1 Jan: "press on to drafting, including voice desk"
 
 ### Outcomes
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
@@ -356,19 +361,21 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - ❌ Didn't: two Forbes pieces and one e27 piece could not be read; about a dozen more are headline-level
 - Environment: Houfu approved adding nine sites to the session environment's allowed hosts on 1 Jan
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
-- Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new)
+- Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new), `2027-predictions.md` (new), `bet.md` (new)
 
 ### Next Steps
 - Houfu answers the experience question: what moment or feeling is driving the post
 - Houfu gives starting counts for the second brain
 - Houfu confirms the date, the word budget and the primary reader
 - Houfu confirms the folder name
-- Tags through the tag-registry skill once the pitch is approved (a 2027Predictions series tag would be new)
+- Series tag: Houfu confirms whether to add 2027Predictions to the registry
 - Before drafting, check at source: the ILTA small-firm figures, [2026] SGSCT 28 at eLitigation, and the Ministry's two written replies on its own site, and whether ILTA's full report supports the 19% rollout figure
 - Fix the list of vendors in ILTA's 2026 table from the full report
-- Create the bet's tracking file when drafting
 - Rerun the job-ad snapshot in November 2027 with the same searches and filter
 - Verify the "Leads to verify" list in research.md before quoting any of it
 - Confirm that personality is the explanation and not the scored claim (the pitch treats it that way)
 - Refresh research after 5 January 2027
-- Then WRITE
+- Houfu fills the two markers in the draft: the moment or feeling behind the post, and the indicator he is least sure of
+- Houfu finishes the text at his voice desk; then pitch checkpoint, lint, audit and review
+- Houfu checks that his employer is comfortable with the work detail
+- Houfu decides on a gap in test 1(b): a small vendor already in ILTA's 2026 table could pass 16% and the test would still hold
