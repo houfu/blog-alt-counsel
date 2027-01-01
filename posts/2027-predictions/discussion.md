@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. He then asked for the draft, finished the text at his voice desk and had it built as a Ghost draft without a review round. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
+Houfu chose one prediction, Already Inside Wins, on 1 January 2027. He locked the bet the same day. He then asked for the draft, finished the text at his voice desk had it built as a Ghost draft without a review round, and finished it in Ghost. It is scheduled for Monday 4 January 2027, 08:32 Singapore time. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -382,6 +382,8 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Read the Ghost draft at Houfu's request ("check the draft") and offered excerpt options
 - Found: the upload script turns markdown bold into italics on Ghost (its format values for bold and italic are swapped). Not fixed on this branch. Raised as a separate suggested task, because script fixes go on their own branch
 - **Warning for later sessions:** do not run `publish-lexical.js` on this post again. The post has a `post_id`, so a re-run would overwrite Houfu's edits in Ghost. The repo copy catches up at the final sync
+- Readiness check at his request ("check if we are ready to schedule"): settings, excerpt, cover and tags in place; nothing else scheduled; the five indicators, the $1,000, Pro Bono SG and the 30 November cut-off match bet.md; all four links open, apart from the bet.md link, which waits for the merge. The LawNext page confirms the ILTA figures: over 500 firms, Copilot 76%, CoCounsel and Claude 44%, Harvey 43%, Legora 16%, with Lexis+AI 26%, ChatGPT Enterprise 22% and iManage 22% in between. That is LawNext's report of the table, not ILTA's own report
+- Synced the scheduled text and frontmatter into the repo. One character differs: a stray closing quotation mark after "how you personally cope with change." is left out here
 - Voice reference: database-beat-the-agent and the 2026 scorecard, for plain first-person telling
 - Tags: AI, LegalTech and Singapore from the registry. A 2027 series tag would be new and needs his confirmation before publishing
 
@@ -398,6 +400,13 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - 1 Jan: indicator 3 is the job description, not forward-deployed hiring; indicator 5 is an event, not a survey; asked whether market consolidation makes an indicator (see audit trail)
 - 1 Jan: locked the bet as recommended, and confirmed Pro Bono SG (see audit trail)
 - 1 Jan: "press on to drafting, including voice desk"
+- Scheduled the post for Monday 4 January 2027, 08:32 Singapore time, with the newsletter. The pitch had proposed Thursday 7 January
+- Claude's feedback, at his request ("take a look and let me know about your feedback"), and what he did with it:
+  - Took: the opener "It might not look that way from the outside."; "can, with some work, offer"; the Thomson Reuters link on the "some indication" sentence; a reworded sentence on the realisation, to which he added "personally"
+  - Answered in his own words: the point that the third leg was not tied to the bet. He added a passage on a strong reaction and regulators
+  - Fixed the last line's grammar, and did not restore a line about scoring in December
+  - Not taken: a change to "(next was Harvey at 43% and Legora at 16%)", where three products sit between the two; alt text for the cover
+- Departures from pitch.md, all made by him in Ghost: the Spine sentence and the closing section are not in the scheduled text; 1,051 words by the linter against a 900 budget
 - 1 Jan: raised indicator 3 to one in five (see audit trail)
 - 1 Jan, edits in Ghost so far:
   - Filled the opening marker with his own words and removed the second marker
@@ -405,6 +414,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
   - Added a passage on the four labs' legal products ("Everyone has the features now."). The pitch's Spine sentence ("New vendors would have to fight what's already in there.") is no longer in the text
   - Removed the whole "Look inside first" section (the advice to solo counsel, the LegalQuants link, "I will rate all 5 in December"), the Word/Office line, the LQ.AI sentences and the GitHub footer
   - Set the excerpt himself from an option Claude offered; re-bolded the indicator labels by hand
+  - Cover image from Unsplash (a stadium tunnel, from a search term Claude suggested). His own caption on the scorecard bookmark, which the repo's bookmark line cannot carry
 - 1 Jan: skipped the review, asked for the Ghost draft, and will fill the two markers there (see audit trail)
 - 1 Jan: settled the 14 points on the voice desk and pressed Finish. `piece_result` returned the text ("Use this text word for word"). It is also saved on his Mac at `/Users/houfu/Projects/voice-model/data/pieces/0101-135754-my-one-legal-ai-prediction-for.md`
 
@@ -422,8 +432,9 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
 - Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new), `2027-predictions.md` (new), `bet.md` (new)
 
-- Settled in Ghost: the opening marker is filled and the second is removed. The repo copy still shows both until the final sync
-- Open: places where his text moved away from the checked facts or the draft's structure. Listed for him; Claude changed nothing:
+- Settled in Ghost: the opening marker is filled and the second is removed
+- Voice notes for future drafts (Claude's reading of his edits, voice desk text at 2f2e70c against the scheduled text): he cut the closing advice, the peer credit and the evidence asides. He added his own stake ("this looks like my future too"), the reasons behind each claim, and a plain statement that the point will not be popular
+- Places where his voice desk text moved away from the checked facts or the draft's structure. Listed for him; Claude changed nothing. In the scheduled text, 1 is a paragraph again and 6 reads "any new product or platform"; 2 to 5 stand as he scheduled them:
   1. "## Already inside wins. That's the prediction." is now a heading, directly under the heading "In 2027, what's in place beats what's arriving". In the draft it was a paragraph
   2. "1 on hold". The scorecard said "one holding", meaning the prediction was holding up
   3. "If I failed to deliver, I would donate $500" now follows "whether I succeeded or failed", so it can read as if the $500 rode on the predictions. The pledge was about publishing the scorecard
@@ -432,19 +443,12 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
   6. "I don't see any new product replacing them". The draft said "a new name". Test 1(b) is about new vendors, and a new product from a company already in ILTA's table does not count
 
 ### Next Steps
-- Houfu picks the cover image and finishes his edits in Ghost
-- Houfu decides on the six places listed under Outcomes
-- Houfu gives starting counts for the second brain
-- Houfu confirms the date, the word budget and the primary reader
-- Houfu confirms the folder name
-- Series tag: Houfu confirms whether to add 2027Predictions to the registry
-- Before drafting, check at source: the ILTA small-firm figures, [2026] SGSCT 28 at eLitigation, and the Ministry's two written replies on its own site, and whether ILTA's full report supports the 19% rollout figure
-- Fix the list of vendors in ILTA's 2026 table from the full report
-- Rerun the job-ad snapshot in November 2027 with the same searches and filter
-- Verify the "Leads to verify" list in research.md before quoting any of it
-- Confirm that personality is the explanation and not the scored claim (the pitch treats it that way)
-- Refresh research after 5 January 2027
-- Merge pull request 62 before publishing, so the bet.md link resolves
-- Once published: one `npm run sync-ghost`, then a diff of the live text against the local file, with his Ghost edits merged back and logged
-- Houfu checks that his employer is comfortable with the work detail
+- Merge pull request 62 before 4 January, 08:32 Singapore time, or the bet.md link fails
+- Fix the stray quotation mark on Ghost, after "how you personally cope with change."
+- After it publishes: one status sync (`npm run sync-ghost`), and a diff of the live text if he edits again. Do not run `publish-lexical.js`
+- January, for bet.md: Houfu's starting counts for indicator 2; the list of vendors in ILTA's 2026 table from the full report
 - Houfu decides on a gap in test 1(b): a small vendor already in ILTA's 2026 table could pass 16% and the test would still hold
+- Houfu checks that his employer is comfortable with the work detail
+- Series tag: Houfu confirms whether to add 2027Predictions to the registry
+- Rerun the job-ad snapshot in November 2027 with the same searches and filter
+- Before quoting any of it elsewhere: the "Leads to verify" list in research.md, [2026] SGSCT 28 at eLitigation, the Ministry's written replies on its own site, and ILTA's 19% rollout figure
