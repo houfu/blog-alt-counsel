@@ -83,9 +83,10 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - Proofread done.
 
 ### Downloadable page
-- Houfu asked for the page as something more creative that readers can download. Built as a one-page A4 PDF boarding pass: 43 boxes to type in, and question 5 on a tear-off stub. The ship comes from the Mollick passage.
-- Differs from the text template: one column per vendor for up to three vendors, and "Show us one example" added.
-- Files: `before-the-demo-page.pdf`, a PNG preview, and `page-source/` to rebuild it. Awaiting his view.
+- Houfu asked for the page as something more creative that readers can download. The first version was a fillable PDF styled as a boarding pass.
+- **His decision:** "use the altcounsel design. it shouldn't be a form cos im sure no one will use it to fill it up". Form removed.
+- Now a one-page A4 cheat sheet in the alt+counsel design system (purple surface, Concourse, keycap): the post's five question headings, with what to write down under each. `before-the-demo-page.pdf` and `.png`. Awaiting his view.
+- The HTML source is not in the repo because Concourse is a licensed font.
 
 ### Next steps
 Houfu is editing further. Then lint, a last check of his edits, and a Ghost draft.
