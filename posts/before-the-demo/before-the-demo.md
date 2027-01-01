@@ -85,13 +85,13 @@ Ethan Mollick refers to this as [the wait calculation](https://www.oneusefulthin
 
 If you ask me how long you should sign for, it's one year, renewable. Three months would only tell you whether people liked the demo. Three years can be very long to be on a slow ship. You might pay more per year for a shorter term. However, I will consider that as the cost of being able to leave.
 
-A year can also be shorter than it sounds. If you remove the setup at the start and the notice period at the end, you might get 8-9 months of use. Check whether the contract is renewed automatically. The date that matters is the last day you can say no. Note this down when you sign a contract.
+A year can also be shorter than it sounds. If you remove the setup at the start and the notice period at the end, you might get 8-9 months to judge it. Check whether the contract is renewed automatically. The date that matters is the last day you can say no. Note this down when you sign a contract.
 
 Try a variation of Ryan McDonough's [exit test](https://www.ryanmcdonough.co.uk/the-decade-nobody-can-predict) before that date. Pick a completed matter (with an odd exception) and ask a colleague who isn't familiar with the matter to explain how we decided it, "using only what we could take out of the platform". If you can't find a colleague who fits the bill, export a matter from a few months ago and try to explain it to yourself. Try one export in the first month too, because just before the notice date is too late to fix a bad one.
 
 So, run your tests from question 4 again on this tool and whatever else is out there then. Your tests, your baseline and your playbook should be in your folders. Don't keep them only in the vendor's product. They're some of the things you get to keep from the investment.
 
-For example, you might stop if it still misses the buried indemnity, or if your numbers from question 2 haven't moved.
+For example, you might stop if it starts missing the buried indemnity, or if your numbers from question 2 haven't moved.
 
 Not renewing doesn't mean you made a bad decision. You paid a year to find out, and you did find out.
 

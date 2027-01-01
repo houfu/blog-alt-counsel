@@ -136,3 +136,10 @@ Persistent memory for the legal-tech-blog-reviewer agent. **Read this before eve
 - **Unique catches:** prompt rule 4 against the post's own line on good law → APPLIED; "agents don't need LawNet, so LawNet should open" skipped its middle step → APPLIED; "caught none and two of them" → FIXED; June result never squared with the Swiss one → APPLIED; search tools differed in SG-LegalClarify → APPLIED; Workplace Fairness Act anecdote has no outcome → with Houfu; run the prompt once and report it → with Houfu.
 - **Standing asks:** none of substance.
 - **Settled/rejected:** none this round. The Raymond Sun quote was kept: Houfu brought the source himself.
+
+### 2027-01-01 — before-the-demo (round 2, secondary audience, second opinion)
+
+- **Verdict:** partly.
+- **Applied:** a notice period shortens the time to judge, not the months of use; "still misses the indemnity" contradicted the pass mark.
+- **Unique catches (with Houfu):** year-two price, minimum seats, notice and renewal belong before signing; run each task more than once; rerun when the model changes.
+- **Standing asks:** "playbook" not introduced.

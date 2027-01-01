@@ -68,5 +68,12 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - He built the legal agent his business users run, and the post now says so.
 - Asked for another review as a second opinion. Round 2 goes to Marcus, for a fresh reader.
 
+### Marcus, round 2 (second opinion, final round)
+- Verdict: partly serves me. The five questions would survive a real procurement; the contract terms are thinner than the testing advice.
+- Fixed, both Claude's errors: a notice period shortens the time to judge a tool, not the months of use; "still misses the indemnity" contradicted the pass mark in question 4.
+- Main gap: year-two price, minimum seats, notice and auto-renewal should be asked before signing.
+- Also raised: run each task more than once; rerun when the model changes; ask for answers in writing.
+- He and Sarah both suggested cutting the Axiom paragraph.
+
 ### Next steps
-Marcus's review, then backlinks, tags and a final proofread.
+Houfu decides on Marcus's suggestions. Then backlinks, tags and a final proofread. No further review rounds.

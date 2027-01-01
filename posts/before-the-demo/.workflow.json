@@ -27,6 +27,15 @@
       "agents": [
         "inhouse-lawyer-reviewer"
       ]
+    },
+    {
+      "n": 2,
+      "at": "2027-01-01T02:57:18.996Z",
+      "draft_sha": "f12a44cb409d",
+      "words": 1654,
+      "agents": [
+        "legal-tech-blog-reviewer"
+      ]
     }
   ],
   "length_audit": null,
