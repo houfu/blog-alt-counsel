@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-Houfu chose one prediction, Already Inside Wins, on 1 January 2027. The pitch is drafted and awaits his approval, along with the bet's indicators, numbers and stake. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
+Houfu chose one prediction, Already Inside Wins, on 1 January 2027. The same day he set the bet's rule and indicators 1, 2 and 4. Indicators 3 and 5 are open, and the pitch awaits his approval. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -47,6 +47,53 @@ pitch.md drafted at 900 words. Bet proposed (research.md Part 7). Thresholds and
 - Word budget 900. Title "My One Legal AI Prediction for 2027: Already Inside Wins". Date Thursday 7 January 2027.
 - Emotional core left as `[HOUFU]`, with his 17 December sentences as a candidate.
 - No monthly tracking promised.
+
+**User Decision:**
+Changed by him the same day (see the decision below): the rule, indicator 1's threshold, indicator 2; indicators 3 and 5 reopened. Still pending: primary reader, word budget, title, date, emotional core, tracking.
+
+**Rationale:**
+See the decision below.
+
+**Outcome:**
+Partly settled.
+
+### Decision: the bet's rule and indicators 1, 2 and 4 (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- Claude had proposed five indicators with a threshold for each, and had flagged that two of them sat on Houfu's own desk.
+
+**Claude's Recommendation:**
+$100 on each indicator, right at three of five, misses to legal aid.
+
+**User Decision:**
+
+> A few changes, 5 out of 5 allows me to avoid sending $1,000 to PBS. This should ameliorate the idea that i can cheat with factors under my full control.
+>
+> For number 1, i think it is ok. Copilot is first and its lead is substantial (like 20 points or more) in a survey (such as ILTA or whatever Singapore similar might have)
+>
+> For number 2, this is my building project at work so the indicators are (1) I have an always on agent that deals with incoming tasks first, not me, (2) the agent that reviews the business user's work is generally accepted by forming the main review flow and (3) the second brain expands in size and complexity, with increasing usage not only by legal but outside legal as well.
+>
+> For number 3. i think we need to brainstorm more indicators. (More FDEs?)
+>
+> For number 4: I think it is ok, my guess is that binding rules are implemented by the Ministry of Law or Court regulating use of AI
+>
+> For number 5: This also needs more indicator. It is not about AI training but also usage as well.
+
+**Rationale:**
+"This should ameliorate the idea that i can cheat with factors under my full control."
+
+**Outcome:**
+- pitch.md amended because he changed the rule: the money sentences in the pitch paragraph, three beats (the firm, my desk, the bet), the differentiation answer and one out-of-scope line. This refines the bet. The thesis is unchanged.
+- Claude reads "PBS" as Pro Bono SG. To be confirmed.
+- Indicators 3 and 5 reopened (next entry).
+
+### Open: indicators 3 and 5 (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- Eight candidates for each, two in each list that Claude thinks are wrong (research.md Part 7). Shortlists: 3A, 3B, 3C and 5A, 5B, 5C.
+
+**Claude's Recommendation:**
+3B with 3C (forward-deployed and legal-engineer roles as a share of vendors' open roles, and one based in Singapore). 5A, 5B and 5C (Singapore names it, Parliament keeps asking, use up and mood flat), holding at two of three.
 
 **User Decision:**
 Pending.
@@ -183,6 +230,7 @@ He wants to see where the field is before testing his own predictions against it
 | Planned a reading round of about 15 new pages | The session's network settings blocked most of the sites. Houfu allowed nine; seven pages were then read, two Forbes pages refused the fetch and one loaded without text | Check what the session can reach before planning a reading round; read subscribed newsletters from the emailed edition |
 | Recommended a wording as "running against the field" from headlines | The full reads showed four peers already in the same camp | Do not judge differentiation from search results; read first |
 | Wrote that all five indicators were Houfu's own tests | Two were Claude's; caught on review before Houfu acted on it | Attribute each indicator separately. |
+| Proposed a bet he could win with two misses while two indicators sat on his own desk | He tightened it to all five | When he controls an indicator, make the whole bet harder to win. |
 
 ## SESSIONS (Chronological Detail)
 
@@ -194,9 +242,9 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 ### What Claude Did
 - Research: about 20 searches and 35 pages; created `research.md`. Three further search rounds on 30 Dec for premises and baselines. Second collection on 1 Jan: about 30 more pieces, nine read in full and three in part
 - Analysis: 11 themes; a 2026-to-2027 shift table; Houfu's five 2026 calls against the 2027 field; nine gaps; eight candidate wordings for one prediction
-- Design: the bet, with five indicators
+- Design: the bet, with five indicators; then eight candidates each for indicators 3 and 5
 - Writing: pitch drafted per the generate_a_pitch skill. Two second-brain topic notes read; names are in the pitch's `brain` field and their content is not copied here
-- Tools: Ghost for the archive check (no 2027 predictions post exists) and the 2026 post count; Zeeker for two Ministry of Law items
+- Tools: Ghost for the archive check (no 2027 predictions post exists) and the 2026 post count; Zeeker for two Ministry of Law items and a count of 2026 parliamentary replies; searches for forward-deployed hiring counts and Singapore surveys (snippets only)
 
 ### User Decisions
 - Survey first, pitch later (see audit trail)
@@ -207,6 +255,7 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - 1 Jan: suggested the three may be one big prediction, and asked for more peer predictions ("recollect more predictions for the year"; Claude read this as "collect more")
 - 1 Jan: chose one prediction, Already Inside Wins, with a bet on several indicators and a short post (see audit trail)
 - 1 Jan: from this point, writing and admin work goes to a subagent; Claude keeps orchestration and brainstorming
+- 1 Jan: all five indicators must hold or he sends $1,000 to PBS; set indicators 1, 2 and 4; reopened 3 and 5 (see audit trail)
 
 ### Outcomes
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
@@ -224,7 +273,10 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 
 ### Next Steps
 - Houfu answers the experience question: what moment or feeling is driving the post
-- Houfu confirms or changes the five indicators, the numbers and the stake, and confirms the date
+- Houfu picks the tests for indicators 3 and 5
+- Houfu confirms that PBS means Pro Bono SG, and gives starting counts for the second brain
+- Houfu confirms the date, the word budget and the primary reader
+- If 3B or 3C is chosen, take a snapshot of named vendors' careers pages this week
 - Houfu confirms the folder name
 - Tags through the tag-registry skill once the pitch is approved (a 2027Predictions series tag would be new)
 - Before drafting, check at source: the ILTA small-firm figures, the two Ministry of Law replies, and whether ILTA's full report supports the 19% rollout figure

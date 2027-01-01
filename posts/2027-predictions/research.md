@@ -3,7 +3,7 @@
 **Date:** 29 December 2026. Second collection added 1 January 2027 (Part 6).
 **Query:** Survey what peers have predicted for legal tech / legal AI in 2027 to date, group the predictions into themes, and compare with 2026 predictions (Houfu's five and the wider field).
 **Regional Focus:** Singapore/ASEAN first, then global
-**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds the candidate wordings: Houfu chose a single prediction, "Already Inside Wins", on 1 January 2027, and a bet on five indicators is proposed.
+**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds the candidate wordings: Houfu chose a single prediction, "Already Inside Wins", on 1 January 2027, then set the bet's rule and three of its five indicators. Indicators 3 and 5 are open.
 
 ---
 
@@ -751,32 +751,64 @@ Each part names a newcomer and something already in place. The part holds if the
 
 An overall rule (for example, right if two of three hold) and whether there is a stake again are Houfu's to set. Two peers offer formats worth a look: Jones Walker attaches a confidence level to each prediction, and Smith separates the ones he will grade from the ones he will not.
 
-### The bet (proposed by Claude, 1 January 2027; thresholds are Houfu's to set)
+### The bet (revised 1 January 2027 after Houfu's changes)
 
-Indicators 2, 4 and 5 come from tests Houfu named on 30 December (a count of agents and connections; regulators acting; lawyers' unhappiness). Indicators 1 and 3 are Claude's: 1 rests on the ILTA baseline Claude found, 3 on his answer "Building moved inside" on 31 December. The numbers are proposals. The voice guide says to delete a number he cannot stand behind.
+Claude's first proposal ($100 on each of five, right at three of five; indicator 1 at 17 points on the small-firm cut; indicator 2 as one agent running eight weeks; indicator 3 as his own tally) is in git history (commit 5b2af9a). Houfu changed it the same day.
 
-| # | Part | Indicator | Where it stood in 2026 | Holds if (by 30 November 2027) | Scored from |
-|---|---|---|---|---|---|
-| 1 | The firm | Copilot's lead at small firms | ILTA 2026 survey, firms under 50 lawyers: Microsoft 365 Copilot used or explored by 59%, next tool (Claude) 42%, a lead of 17 points (LawNext, 14 Sep 2026) | Copilot is still first and its lead over the next tool, whichever it is, is 17 points or more in ILTA's 2027 survey | ILTA's survey, published each September |
-| 2 | The firm, at his desk | The agent inside runs | Not built. His goal: an always-on agent inside Copilot that triages and reads his email and updates SharePoint | It has run unattended for eight straight weeks; the number of agents and connections is reported | His own log |
-| 3 | The builder | Most of it cannot be shown | "Building moved inside" (31 Dec). 31 posts on the blog in 2026; four of them in September to December | More than half of what he builds in 2027 cannot be published as a repository or a post | His own tally, kept in the repo as counts only |
-| 4 | The lawyer | Regulators act | The Ministry of Law's guide of 6 March 2026 is non-binding; the courts have their own guide for court users and apply it in costs decisions ([2025] SGHCR 33; [2026] SGSCT 28; both seen through Zeeker) | A Singapore court or regulator makes a new AI requirement binding on lawyers (a conduct rule, a practice direction or compulsory AI CPD) | Ministry of Law, courts, Law Society |
-| 5 | The lawyer | Discontent gets named | No Singapore survey or official statement found in 2026 that names AI or AI training as a source of lawyers' discontent | One is published | Law Society, SAL, mass call surveys, CNA, Straits Times |
+**Settled by Houfu:**
 
-**Rule (proposed):**
-- $100 on each indicator, which is the $500 that went unspent in 2026 (the scorecard: "I didn't chicken out, so the $500 stays put."). That stake was against failing to publish a scorecard. This one is on outcomes.
-- The prediction counts as right at three of five.
-- Each miss sends its $100 to a Singapore legal aid organisation.
-- Cut-off 30 November 2027, scorecard in December.
+| # | Indicator | His words | How Claude proposes to score it (his to adjust) | Where it stood in 2026 |
+|---|---|---|---|---|
+| 1 | Copilot's lead | "Copilot is first and its lead is substantial (like 20 points or more) in a survey (such as ILTA or whatever Singapore similar might have)" | ILTA's 2027 survey, all firms: Copilot first and 20 points or more ahead of the next tool. If a Singapore survey names tools, report it alongside; ILTA decides | ILTA 2026, all firms: 76% against 44%, a lead of 32 (Claude and CoCounsel tie for second). At firms under 50 lawyers the lead was 17 (59% against 42%), so that cut would not have met his bar in 2026 |
+| 2 | His building project at work | "(1) I have an always on agent that deals with incoming tasks first, not me, (2) the agent that reviews the business user's work is generally accepted by forming the main review flow and (3) the second brain expands in size and complexity, with increasing usage not only by legal but outside legal as well." | All three must be true in November 2027. Evidence: (1) the agent's own log shows it picked up incoming tasks before he did; (2) business users' work goes to the review agent first as the normal route, and he sees what it passes up; (3) more sources and more kinds of content than on 1 January 2027, and regular users outside legal. Published as counts only | His year-end post (17 Dec 2026) names "my legal review agent, as well as my second brain at work". Starting counts: `[HOUFU: size of the second brain and who uses it today]` |
+| 4 | Binding rules | "my guess is that binding rules are implemented by the Ministry of Law or Court regulating use of AI" | Legislation, rules or a practice direction on the use of AI, from the Ministry of Law or the courts, in 2027. A guide does not count | Two guides: the Ministry of Law's (6 March 2026, non-binding) and the courts' guide for court users, applied in costs decisions ([2025] SGHCR 33; [2026] SGSCT 28; both seen through Zeeker) |
 
-**Weak points, stated plainly:**
-- Indicators 2 and 3 are on his own desk, so he cannot lose them by accident.
-- Indicator 3 rewards publishing less, on a blog about building in public.
-- Indicator 1 depends on ILTA repeating the small-firm breakdown. Fallback: all firms, 76% against 44%, a lead of 32 points. In the all-firms figures Claude and CoCounsel tie at 44%, and LawNext found the survey's Copilot product names confusing.
-- Indicators 4 and 5 score the consequence, not the cause. A compulsory AI CPD rule would count as regulators acting and also as doubling down on skills.
-- The open question from the LegalQuants piece (the old process beats the agent built inside Copilot) is answered by recommendation: if his agent is not running, indicator 2 is a miss, even though "already inside" would have won in a harsher sense. Houfu can overrule.
+**Rule (Houfu's):** all five hold, or $1,000 goes to PBS (read by Claude as Pro Bono SG; to be confirmed). His reason: "This should ameliorate the idea that i can cheat with factors under my full control."
 
-**Spares (not in the five):**
+**Claude's proposals on top, not yet confirmed:**
+- Indicator 2 needs all three of its tests.
+- Indicators 3 and 5 hold at two of three tests, because outside sources can disappear.
+- A test that cannot be scored counts as a miss.
+- Cut-off 30 November 2027.
+
+**Indicator 3, the builder: candidates (brainstorm, 1 January)**
+
+| Ref | Candidate | What it would show | Baseline or source | Claude's view |
+|---|---|---|---|---|
+| 3A | More FDEs (Houfu's idea): open forward-deployed and legal-engineer roles at legal AI vendors are higher on 30 November 2027 than in a January 2027 snapshot | Vendors have to send people inside the customer to build | General market, search snippets only: 570 open forward-deployed roles at 44 companies on 30 December 2026 (Rung); 1,111 postings at 429 companies on 4 December 2026 (Plank); Indeed postings with the title up 6,940% from January 2025 to November 2026 (CNBC, 11 Dec 2026). Legora's careers page lists both role types (snippet). No legal-only count found | Shortlist, with a caution: postings are already rising steeply, so "more" is close to certain |
+| 3B | FDE share: forward-deployed and legal-engineer roles rise as a share of named vendors' open roles | The same, and growth alone cannot meet it | Needs a snapshot of two or three vendors' careers pages this week | Shortlist. Sharper than 3A, more work |
+| 3C | Based in Singapore: a legal AI vendor or lab advertises a forward-deployed or legal-engineer role based in Singapore | Building inside the customer reaches Singapore | Not checked; needs a snapshot | Shortlist |
+| 3D | Hired inside: law firms and legal departments advertise their own legal engineers | The builder becomes an employee | "Legal engineer" postings grew more than tenfold in a matched comparison (Legal.io, 10 Jul 2026, snippet). Not known to recur | Possible; no recurring source |
+| 3E | Surveys report building inside: a 2027 survey reports most firms or teams building their own agents on a platform they already have | Building on what is already inside | No 2026 baseline found | Possible if a baseline turns up |
+| 3F | His own tally: more than half of his 2027 builds cannot be published | What he cannot show | His own log | Demoted: fully in his control |
+| 3G | Public building shrinks: fewer hackathon teams or public legal repositories | Builders left public view | SAL's 2026 hackathon had more than 30 teams (snippet) | Claude thinks this is wrong: public building is still growing, and building moving inside does not need it to shrink |
+| 3H | Vendors ship agent builders that run inside the customer's environment | Nothing new | Already true in 2026 | Claude thinks this is wrong as a test: it has already happened |
+
+Claude's recommendation: 3B with 3C, if a snapshot can be taken this week; 3A alone is too easy.
+
+**Indicator 5, the lawyer: candidates (brainstorm, 1 January)**
+
+Houfu: "It is not about AI training but also usage as well."
+
+| Ref | Candidate | What it would show | Baseline or source | Claude's view |
+|---|---|---|---|---|
+| 5A | Singapore names it: a Singapore survey, study or speech by the Chief Justice, a minister or the Law Society names AI, its use at work or the training for it, as a source of lawyers' stress, discontent or leaving | The unhappiness is acknowledged | 2026: the mass call survey put leaving down to workload, culture and mentorship (CNA, 20 Apr 2026); the passages read of the Law Society's study do not mention AI | Shortlist |
+| 5B | Parliament keeps asking: five or more written replies from the Minister for Law in 2027 on AI and the legal profession | Scrutiny rises | Four in 2026, counted by title in Zeeker's Ministry of Law table: 7 April (supporting law firms in adopting AI tools), 5 May (AI and junior lawyer training pipelines), 6 May (workload reduction at law firms from AI use), 4 August (AI evidence tendered in court). Two more in 2026 were on lawyers' work conditions and retention without AI in the title | Shortlist: countable, Singapore, scored from his own database |
+| 5C | Use up, mood flat: at the 2027 mass call, AI use among new lawyers is 90% or more and a third or more still expect to leave within three years | AI is everywhere and they are no happier | 2026: 92% using AI, about a third likely to leave within three years (CNA, 20 Apr 2026). The questions change between years, so it may not repeat | Shortlist |
+| 5D | Mood among users falls in a recurring survey | Using it more, liking it less | Law360 Pulse: positive feeling among frequent users fell from 73% to 51%; the edition due about March 2027 describes late 2026. LexisNexis runs an annual APAC AI sentiment survey (2026: 94% use AI, up from 88%; 58% work under an AI policy; snippet only) | Possible. US or APAC, and the APAC baseline needs reading |
+| 5E | Pressure from the top: the share of lawyers who say the push to use AI comes from the top stays at or above 2026 levels in the next edition of Ari Kaplan's study | Use is being required, not chosen | 2026: 76% of corporate respondents (from 64%); at firms, 60% report pressure from leadership and clients (from 43%); "Adding at least one AI goal is mandatory for the first time this fiscal year" | Possible. US. The closest measure of the usage side |
+| 5F | Shadow use: a survey reports lawyers using personal AI accounts against policy | Lawyers route around what they are given | No baseline | Possible; no baseline |
+| 5G | Use falls: a survey shows fewer lawyers using AI | | | Claude thinks this is wrong: the same kind of call lost in 2026 |
+| 5H | Training sign-ups fall | | No enrolment numbers are published | Claude thinks this is wrong: Houfu was "not sure whether there will be less training next year" |
+
+Claude's recommendation: 5A, 5B and 5C, all Singapore, holding at two of three. 5E if he wants the usage side with numbers.
+
+**Singapore surveys looked for (indicator 1):** none found that names tools. Leads, snippets only:
+- LexisNexis' annual APAC AI sentiment survey
+- IN-HOUSE APAC's 2026 in-house legal AI survey
+- The Straits Times and Statista law firm poll (October 2025: 67% of Singapore lawyers named AI the top near-term disruptor, via Singapore Law Watch)
+
+**Spares from the first proposal:**
 - A research publisher (Thomson Reuters or LexisNexis) is listed by Microsoft as a Copilot for Legal partner. Absent at the 15 October 2026 launch (LawNext); not rechecked since; the definition is loose.
 - Nothing from outside gets in: LQ.AI is still not running at his work in December. From his own published sentence, "I haven't been able to implement LQ.AI for myself at work." A bet he would want to lose.
 - A personal costs order above S$5,000 against a Singapore lawyer over unverified citations (baseline: [2026] SGHC 49, S$5,000 each).
