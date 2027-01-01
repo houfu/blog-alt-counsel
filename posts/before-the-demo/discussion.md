@@ -88,5 +88,11 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - Now a one-page A4 cheat sheet in the alt+counsel design system (purple surface, Concourse, keycap): the post's five question headings, with what to write down under each. `before-the-demo-page.pdf` and `.png`. Awaiting his view.
 - The HTML source is not in the repo because Concourse is a licensed font.
 
+### Independent audience read (third round, at Houfu's request)
+- A fresh reader (in-house lawyer, demo next week) saw only the cheat sheet and the current doc. Verdict: the post served them, and the sheet is worth saving and forwarding.
+- Sheet fixes proposed: question 1's second sentence no longer matches the post; add a trial-data warning to question 4; clearer wording where the sheet is read without the post; larger text for phones.
+- Post points proposed: a typo and two unclear passages in question 1, and "take a pass at" near the end. The reader would keep the text template for copying.
+- Nothing applied yet. Awaiting Houfu's decision.
+
 ### Next steps
 Houfu is editing further. Then lint, a last check of his edits, and a Ghost draft.

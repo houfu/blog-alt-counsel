@@ -39,5 +39,11 @@
     }
   ],
   "length_audit": null,
-  "overrides": []
+  "overrides": [
+    {
+      "gate": "reviewer-round-cap",
+      "at": "2027-01-01T05:46:59.975Z",
+      "reason": "Houfu asked for an independent audience read of the cheat sheet and post"
+    }
+  ]
 }
