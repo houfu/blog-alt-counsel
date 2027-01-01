@@ -2,7 +2,7 @@
 
 ## AUDIT TRAIL: Key Decision Points
 
-No pitch yet. Houfu's three predictions are recorded below as first given, followed by the detail he added on 30 December. Prediction 2's reading is settled. On 1 January 2027 Houfu suggested the three may be one prediction; candidates are drafted and none is chosen. Wording, tests and prediction 3's diagnosis are still open.
+Houfu chose one prediction, Already Inside Wins, on 1 January 2027. The pitch is drafted and awaits his approval, along with the bet's indicators, numbers and stake. His three original predictions are recorded below as first given, followed by the detail he added on 30 December.
 
 ### Houfu's predictions as first stated (2026-12-29, Session 1)
 
@@ -12,7 +12,7 @@ No pitch yet. Houfu's three predictions are recorded below as first given, follo
 
 These are the user's own words. Any rewording from here on is a decision to log.
 
-### Open proposal: one big prediction (2027-01-01, Session 1)
+### Decision: One prediction, Already Inside Wins, with a bet (2027-01-01, Session 1)
 
 **Claude's Analysis:**
 - Eight candidate wordings, three of which Claude thinks are wrong (research.md Part 7). Shortlist: "What's already inside wins", "It all moves out of sight", "The day job wins".
@@ -22,14 +22,39 @@ These are the user's own words. Any rewording from here on is a decision to log.
 **Claude's Recommendation:**
 "What's already inside wins" as the claim, the day-job story as what carries it, and the three original predictions kept as its three parts so each still gets a test. Reasons: it uses his phrase, it can fail, and it continues the scorecard's last line. It is less differentiated than Claude first said.
 
+Costs Claude flagged: the cause differs in each part, so "already inside" may be a label on three causes; "the incumbent wins" needs care with builder readers; and the LegalQuants piece argues the old process also beats an agent built inside Copilot, which is Houfu's own 2027 goal.
+
 **User Decision:**
-Pending. His words: "maybe they are all interrelated. maybe we can make one big prediction."
+First: "maybe they are all interrelated. maybe we can make one big prediction." Then, after the candidates: "Let's make one prediction, Already Inside Wins, place a bet on various indicators and then we'll make this post kinda short and snappy"
+
+**Rationale:**
+Not stated. He asked for the post to be "kinda short and snappy".
+
+**Outcome:**
+pitch.md drafted at 900 words. Bet proposed (research.md Part 7). Thresholds and stake await him.
+
+### Proposal: the bet and the pitch choices (2027-01-01, Session 1)
+
+**Claude's Analysis:**
+- The bet needs indicators that can be scored in December. Houfu named usable tests himself on 30 December.
+- Audience coverage: sarah has been primary in one declared pitch, against three for wei-lin and two for marcus.
+
+**Claude's Recommendation:**
+- Five indicators, all from tests he named on 30 December. $100 on each from last year's $500, right at three of five, misses to legal aid, cut-off 30 November 2027.
+- If his agent is not running, indicator 2 counts as a miss.
+- Primary audience sarah, wei-lin secondary. The practical line (look at what you already have before buying) is hers, and she has waited longest.
+- Word budget 900. Title "My One Legal AI Prediction for 2027: Already Inside Wins". Date Thursday 7 January 2027.
+- Emotional core left as `[HOUFU]`, with his 17 December sentences as a candidate.
+- No monthly tracking promised.
+
+**User Decision:**
+Pending.
 
 **Rationale:**
 Not given yet.
 
 **Outcome:**
-Open. Costs Claude flagged: the cause differs in each part, so "already inside" may be a label on three causes; "the incumbent wins" needs care with builder readers; and the LegalQuants piece argues the old process also beats an agent built inside Copilot, which is Houfu's own 2027 goal.
+Open.
 
 ### Decision: Prediction 1 is about what is already inside, not features (2026-12-30, Session 1)
 
@@ -127,9 +152,10 @@ He wants to see where the field is before testing his own predictions against it
 - Checked the premises in Houfu's detail and looked for recurring surveys to score against (30 Dec)
 - Second collection of peer predictions, about 30 pieces, nine read in full (1 Jan 2027; research.md Part 6)
 - Drafted eight candidate wordings for a single prediction, with a shortlist of three (research.md Part 7)
+- Designed the bet: five indicators, a rule, weak points and spares (research.md Part 7)
 
 ### Writing
-- None. No pitch, no draft.
+- pitch.md drafted (900-word budget). No post draft.
 
 ### Quality Control
 - Spot-checked direct quotes and statistics in research.md against the fetched pages
@@ -145,6 +171,7 @@ He wants to see where the field is before testing his own predictions against it
 | Looked for recurring surveys as scoring baselines | Pending | Found ILTA 2026 (Copilot used or explored at 76% of firms, fully rolled out at 19% of those) and Law360 Pulse (training up, positive feeling down) |
 | Searched 2026 events behind prediction 1 before brainstorming | None yet | Found the October Copilot for Legal launch: four AI companies shipped near-identical legal offerings in five months, and specialist vendors are Microsoft plugins |
 | Read Houfu's own year-end post before asking again for the experience behind the predictions | Pending | His published words cover all three predictions; the question became "is this the experience?" |
+| Took the bet's tests from Houfu's own words of 30 December | Pending | The bet was quick to design |
 
 ### Didn't Work ❌
 | What Claude Did | Problem | Lesson |
@@ -157,7 +184,7 @@ He wants to see where the field is before testing his own predictions against it
 
 ## SESSIONS (Chronological Detail)
 
-## Session 1: Peer survey, then testing three predictions (2026-12-29 to 2027-01-01)
+## Session 1: Peer survey, three predictions, then one pitch (2026-12-29 to 2027-01-01)
 
 ### Context
 Houfu opened work on the 2027 predictions post. He asked for a wide look at what peers have predicted so far, grouped into themes and compared with 2026, before sharing his own.
@@ -165,8 +192,9 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 ### What Claude Did
 - Research: about 20 searches and 35 pages; created `research.md`. Three further search rounds on 30 Dec for premises and baselines. Second collection on 1 Jan: about 30 more pieces, nine read in full and three in part
 - Analysis: 11 themes; a 2026-to-2027 shift table; Houfu's five 2026 calls against the 2027 field; nine gaps; eight candidate wordings for one prediction
-- Writing: none
-- Tools: Ghost archive check confirmed no 2027 predictions post exists
+- Design: the bet, with five indicators
+- Writing: pitch drafted per the generate_a_pitch skill. Two second-brain topic notes read; names are in the pitch's `brain` field and their content is not copied here
+- Tools: Ghost for the archive check (no 2027 predictions post exists) and the 2026 post count; Zeeker for two Ministry of Law items
 
 ### User Decisions
 - Survey first, pitch later (see audit trail)
@@ -175,6 +203,8 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - Directed Claude to his Outlook for the Legal Engineering 101 edition
 - Detailed predictions 1 and 3 and asked Claude to refine 2 (see audit trail)
 - 1 Jan: suggested the three may be one big prediction, and asked for more peer predictions ("recollect more predictions for the year"; Claude read this as "collect more")
+- 1 Jan: chose one prediction, Already Inside Wins, with a bet on several indicators and a short post (see audit trail)
+- 1 Jan: from this point, writing and admin work goes to a subagent; Claude keeps orchestration and brainstorming
 
 ### Outcomes
 - ✅ Worked: three themes are new against January 2026 (security, junior pipeline, DIY building); peers now predict what the scorecard observed (AI inside Word, business teams going direct to agents)
@@ -188,14 +218,13 @@ Houfu opened work on the 2027 predictions post. He asked for a wide look at what
 - ❌ Didn't: two Forbes pieces and one e27 piece could not be read; about a dozen more are headline-level
 - Environment: Houfu approved adding nine sites to the session environment's allowed hosts on 1 Jan
 - Privacy: private notes and members-only community discussions were used for leads only and are not recorded in this folder
-- Files modified: `research.md` (new), `discussion.md` (new)
+- Files modified: `research.md` (new), `discussion.md` (new), `pitch.md` (new)
 
 ### Next Steps
-- Houfu picks a wording for the single prediction, or keeps three
-- Houfu confirms whether his year-end post is the experience the post opens on; the vulnerability comes from him
-- Decide whether the single prediction expects the old process to beat his own build inside Copilot (the LegalQuants argument)
-- Check ILTA's full report before using 19% as the prediction 1 baseline
-- Prediction 3: decide whether personality is the scored claim or the explanation
-- Choose a test and threshold for each prediction, then pitch
-- Refresh research if drafting starts after 5 January 2027; several regular predictors publish in early January
-- Verify the "leads to verify" list in research.md before any of it is quoted
+- Houfu answers the experience question: what moment or feeling is driving the post
+- Houfu confirms or changes the five indicators, the numbers and the stake, and confirms the date
+- Houfu confirms the folder name
+- Tags through the tag-registry skill once the pitch is approved (a 2027Predictions series tag would be new)
+- Before drafting, check at source: the ILTA small-firm figures, the two Ministry of Law replies, and whether ILTA's full report supports the 19% rollout figure
+- Refresh research after 5 January 2027
+- Then WRITE

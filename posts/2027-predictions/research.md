@@ -3,7 +3,7 @@
 **Date:** 29 December 2026. Second collection added 1 January 2027 (Part 6).
 **Query:** Survey what peers have predicted for legal tech / legal AI in 2027 to date, group the predictions into themes, and compare with 2026 predictions (Houfu's five and the wider field).
 **Regional Focus:** Singapore/ASEAN first, then global
-**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds candidate wordings for a single prediction; none is approved.
+**Status:** Exploratory, pre-pitch. No thesis or outline is locked yet, so findings are grouped by theme and not mapped to post sections. Houfu's three predictions were shared after the survey and are tested in Part 5. Part 6 is a second collection of peer predictions. Part 7 holds the candidate wordings: Houfu chose a single prediction, "Already Inside Wins", on 1 January 2027, and a bet on five indicators is proposed.
 
 ---
 
@@ -691,7 +691,7 @@ Seen by title or one line, no link recorded: Law.com Corporate Counsel, "What Li
 
 ## Part 7: One big prediction (candidates, 1 January 2027)
 
-On 1 January Houfu wrote: "maybe they are all interrelated. maybe we can make one big prediction." This part offers wordings. None is approved. All are Claude's wording unless quoted.
+On 1 January Houfu wrote: "maybe they are all interrelated. maybe we can make one big prediction." This part offered eight wordings. Houfu chose candidate 1 the same day: "Let's make one prediction, Already Inside Wins, place a bet on various indicators and then we'll make this post kinda short and snappy". All are Claude's wording unless quoted.
 
 ### Material from Houfu's own year-end post
 
@@ -712,7 +712,7 @@ Whether any of this is the experience the 2027 post opens on is Houfu's call.
 
 | # | One line | How the three fit | Claude's view |
 |---|---|---|---|
-| 1 | **What's already inside wins.** In 2027 the thing already in place beats the thing arriving | The firm's existing platform beats new vendors. The day job's stack beats the side project. The lawyer's temperament beats the training course | Shortlist. Recommended, with a caveat below |
+| 1 | **What's already inside wins.** In 2027 the thing already in place beats the thing arriving | The firm's existing platform beats new vendors. The day job's stack beats the side project. The lawyer's temperament beats the training course | Chosen by Houfu, 1 Jan. Shortlisted and recommended by Claude, with a caveat below |
 | 2 | **It all moves out of sight.** The contest, the building and the deciding factor go where outsiders cannot see them | Inside the tenant, inside the firewall, inside the person | Shortlist |
 | 3 | **The day job wins.** The wall came down in 2026; in 2027 the day job takes over the night job | His building runs on the employer's platform, under its rules, and cannot be shown. What still differs between lawyers is whether they will, not whether they can | Shortlist |
 | 4 | **The tool stops being the difference.** Which AI you have will not explain who gets value from it | What the AI can reach (1), where it is built (2) and who is using it (3) explain it | Sound, but Fan, Patrice, DraftWise and Abramowitz already say the first half |
@@ -750,6 +750,43 @@ Each part names a newcomer and something already in place. The part holds if the
 | The lawyer | Temperament | Reskilling programmes | A Singapore survey or official statement naming AI or AI training as a source of discontent; or a binding rule from a court or regulator |
 
 An overall rule (for example, right if two of three hold) and whether there is a stake again are Houfu's to set. Two peers offer formats worth a look: Jones Walker attaches a confidence level to each prediction, and Smith separates the ones he will grade from the ones he will not.
+
+### The bet (proposed by Claude, 1 January 2027; thresholds are Houfu's to set)
+
+All five indicators come from tests Houfu named himself on 30 December. The numbers are proposals. The voice guide says to delete a number he cannot stand behind.
+
+| # | Part | Indicator | Where it stood in 2026 | Holds if (by 30 November 2027) | Scored from |
+|---|---|---|---|---|---|
+| 1 | The firm | Copilot's lead at small firms | ILTA 2026 survey, firms under 50 lawyers: Microsoft 365 Copilot used or explored by 59%, next tool (Claude) 42%, a lead of 17 points (LawNext, 14 Sep 2026) | Copilot is still first and its lead over the next tool, whichever it is, is 17 points or more in ILTA's 2027 survey | ILTA's survey, published each September |
+| 2 | The firm, at his desk | The agent inside runs | Not built. His goal: an always-on agent inside Copilot that triages and reads his email and updates SharePoint | It has run unattended for eight straight weeks; the number of agents and connections is reported | His own log |
+| 3 | The builder | Most of it cannot be shown | "Building moved inside" (31 Dec). 31 posts on the blog in 2026; four of them in September to December | More than half of what he builds in 2027 cannot be published as a repository or a post | His own tally, kept in the repo as counts only |
+| 4 | The lawyer | Regulators act | The Ministry of Law's guide of 6 March 2026 is non-binding; the courts' guide applies by Registrar's circular since October 2024 | A Singapore court or regulator makes a new AI requirement binding on lawyers (a conduct rule, a practice direction or compulsory AI CPD) | Ministry of Law, courts, Law Society |
+| 5 | The lawyer | Discontent gets named | No Singapore survey or official statement found in 2026 that names AI or AI training as a source of lawyers' discontent | One is published | Law Society, SAL, mass call surveys, CNA, Straits Times |
+
+**Rule (proposed):**
+- $100 on each indicator, which is the $500 that went unspent in 2026 (the scorecard: "I didn't chicken out, so the $500 stays put."). That stake was against failing to publish a scorecard. This one is on outcomes.
+- The prediction counts as right at three of five.
+- Each miss sends its $100 to a Singapore legal aid organisation.
+- Cut-off 30 November 2027, scorecard in December.
+
+**Weak points, stated plainly:**
+- Indicators 2 and 3 are on his own desk, so he cannot lose them by accident.
+- Indicator 3 rewards publishing less, on a blog about building in public.
+- Indicator 1 depends on ILTA repeating the small-firm breakdown. Fallback: all firms, 76% against 44%, a lead of 32 points.
+- Indicators 4 and 5 score the consequence, not the cause. A compulsory AI CPD rule would count as regulators acting and also as doubling down on skills.
+- The open question from the LegalQuants piece (the old process beats the agent built inside Copilot) is answered by recommendation: if his agent is not running, indicator 2 is a miss, even though "already inside" would have won in a harsher sense. Houfu can overrule.
+
+**Spares (not in the five):**
+- A research publisher (Thomson Reuters or LexisNexis) is listed by Microsoft as a Copilot for Legal partner. Absent at the 15 October 2026 launch (LawNext); not rechecked since; the definition is loose.
+- Nothing from outside gets in: LQ.AI is still not running at his work in December. From his own published sentence, "I haven't been able to implement LQ.AI for myself at work." A bet he would want to lose.
+- A personal costs order above S$5,000 against a Singapore lawyer over unverified citations (baseline: [2026] SGHC 49, S$5,000 each).
+
+**Found on 1 January (Zeeker's summaries of Ministry of Law pages; the pages themselves were not opened):**
+- [Written reply by the Minister for Law, 6 May 2026](https://www.mlaw.gov.sg/newsroom/news/written-reply-by-minister-for-law-mr-edwin-tong-sc-on-workload-reduction-at-law-firms-from-ai-use-and-guidelines-for-such-use), on workload reduction at law firms from AI use: the summary says the Ministry "does not specifically track junior lawyer burnout" and that policy favours supporting adoption over "immediate statutory AI regulations".
+- LIFT is the Legal Innovation and Future-Readiness Transformation pilot, launched June 2025, which gives firms consultants for change management ([written reply of 7 April 2026](https://www.mlaw.gov.sg/written-reply-by-minister-on-supporting-law-firms-adopt-ai/)).
+- Both are baselines for indicators 4 and 5 and need checking at source before use.
+
+Blog baseline, counted from Ghost on 1 January 2027: 33 published items in 2026, 31 posts once two course pages are excluded; by month Jan 3, Feb 4, Mar 4, Apr 3, May 3, Jun 4, Jul 2, Aug 4, Sep 1, Oct 0, Nov 1, Dec 2.
 
 ### Pitch-time checks still owed
 
