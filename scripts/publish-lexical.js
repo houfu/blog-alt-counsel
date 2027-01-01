@@ -69,15 +69,20 @@ async function withRetry(label, fn, attempts = 4) {
 // FORMAT FLAGS
 // ============================================================================
 
+// These are Lexical's own text-format bit flags (lexical/src/LexicalConstants.ts:
+// IS_BOLD, IS_ITALIC, IS_STRIKETHROUGH, IS_UNDERLINE, IS_CODE). Ghost renders
+// from them, so they cannot be renumbered here. Bold/italic and
+// underline/strikethrough were once swapped in this table, which shipped
+// **bold** to Ghost as <em>.
 const FORMAT = {
   NORMAL: 0,
-  ITALIC: 1,
-  BOLD: 2,
+  BOLD: 1,
+  ITALIC: 2,
   BOLD_ITALIC: 3,
-  UNDERLINE: 4,
-  STRIKETHROUGH: 8,
+  STRIKETHROUGH: 4,
+  UNDERLINE: 8,
   CODE: 16,
-  BOLD_CODE: 18,
+  BOLD_CODE: 17,
 };
 
 function combineFormats(...flags) {
@@ -801,4 +806,4 @@ if (require.main === module) {
     .catch(() => process.exit(1));
 }
 
-module.exports = { publishPost, MarkdownToLexical, buildLexical, uploadLocalImages, withRetry };
+module.exports = { publishPost, MarkdownToLexical, buildLexical, uploadLocalImages, withRetry, FORMAT };
