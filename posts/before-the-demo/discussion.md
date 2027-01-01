@@ -75,5 +75,12 @@ Houfu brought a pick from his content calendar and asked to work on it as a guid
 - Also raised: run each task more than once; rerun when the model changes; ask for answers in writing.
 - He and Sarah both suggested cutting the Axiom paragraph.
 
+### After round 2
+- Houfu took four of Marcus's points: a fourth vendor question on year-two price, seats and notice; answers in writing; run each task more than once; cut the Axiom sentence.
+- His own edit in the reading copy: the faster ship may overtake you "later this year", "in this environment".
+- Backlinks, three in all: the Excel post (question 1, new), the MinLaw guide post (question 3) and the 2026 predictions post (question 4).
+- Tags: AI, LegalTech, Singapore. All in the registry.
+- Proofread done.
+
 ### Next steps
-Houfu decides on Marcus's suggestions. Then backlinks, tags and a final proofread. No further review rounds.
+Houfu is editing further. Then lint, a last check of his edits, and a Ghost draft.

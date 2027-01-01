@@ -24,6 +24,8 @@ Here is my version of the checklist. For a legal team of 1 to 3 people, it is 5 
 
 Elly Meenan, who is employed by a legal AI company, anticipates that AI spending will be subjected to tougher scrutiny in 2027. One of the questions is this: ["Could we achieve the same outcome with something we already own?"](https://legalengineering101.substack.com/p/4-predictions-i-may-regret) I would do this before I buy anything, and every year after, because the answer is likely to change. There have been big improvements in general-purpose tools. In my work, business users now run a legal agent I built in their Copilot, and I read the results.
 
+[Would I still use Excel for Contract Management?](https://www.alt-counsel.com/would-i-still-use-excel-for-contract-management/?ref=before-the-demo)
+
 However, there's a catch here. Singapore's competition authority, the Competition and Consumer Commission of Singapore (CCS), [studied the AI market in 2026](https://isomer-user-content.by.gov.sg/45/2a0272f8-4aef-4d2c-ae24-9257e84b3e8e/Artificial%20Intelligence%20in%20Singapore%20-%20Market%20Study%20Report%20%28Nov%202026%29.pdf). It stated that it can be difficult to move away from AI integrated into the office software you are already using because your workflows, training and data are already in there. The answer might be the tool you own. However, it must still be put through the other 4 questions.
 
 Write down: What do you already pay for, and when was the last time you tried it for this work?
@@ -35,8 +37,6 @@ This is where the LexisNexis checklist shines. Pick 1 or 2 problems you will fac
 If you are a team of one, you probably don't know the answers. But I wouldn't let that stop you. Keep a tally for two weeks. A rough answer you obtained is more useful than a precise one on a slide from a vendor.
 
 Well, now it's time to think about what better looks like. Saving time is obviously one, but maybe you would prefer getting quicker responses to your business or less work going to outside counsel. Finally, list the requirements a tool must satisfy before you would consider it. (Where is the data stored? What must it connect to? Who has to approve it? How much can I spend?)
-
-Oh, most large teams skip this too: in [Axiom's survey](https://www.axiomlaw.com/blog/how-to-implement-legal-ai), mostly of companies with more than US$1 billion in revenue, only 11 per cent did a careful evaluation with defined criteria before selecting their tools.
 
 Write down: a problem, the numbers today, the result you want, and your must-haves.
 
@@ -52,13 +52,15 @@ Interestingly, the 10 questions don't get into what the tool does badly, or how 
 - **When the model underneath changes, who tests it again, and will you tell me?** CCS recommends regular testing, because performance can drift over time.
 - **If I leave, what can I take with me, in what format, and what will it cost?** CCS says customers shouldn't be locked in by high switching costs or prohibitive terms.
 
-Ask all vendors these three questions and write down the answers. I would like to talk to the vendor who can tell me what their tool does badly.
+There is a fourth question, which isn't from CCS: **What will it cost in year two, is there a minimum number of seats, and how do I give notice?** These are hard to negotiate after you sign.
 
-Write down: the three questions, with space for all the answers.
+Ask all vendors these four questions and get the answers in writing, even if it's only an email. I would like to talk to the vendor who can tell me what their tool does badly.
+
+Write down: the four questions, with space for all the answers.
 
 ## 4. What will I test it on?
 
-None of these lists can give you the test. MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in an article, about the tools teams build themselves: "A public benchmark tells you how a model did on someone else's tasks." I believe the same goes for the solutions you purchase.
+None of these lists can give you the test. MinLaw's guide suggests you define what performance is acceptable for your work. Only you know what that means. Helen Fan [put it well](https://helenfan1.substack.com/p/my-2026-in-legal-ai-and-what-im-betting) in an article about the tools teams build themselves: "A public benchmark tells you how a model did on someone else's tasks." I believe the same goes for the solutions you purchase.
 
 [Full-Time: The Year My Predictions Rode a Roller Coaster](https://www.alt-counsel.com/2026-predictions-full-time/?ref=before-the-demo)
 
@@ -68,6 +70,7 @@ You don't need an elaborate benchmark. I haven't created a benchmark for the tas
 2. Include one awkward case, the kind that made you stop and think.
 3. Write down what the answer must catch before you run anything.
 4. Give every tool the same documents and the same instructions, including the tool you already own.
+5. Run each task more than once. The same tool can catch something one time and miss it the next.
 
 Watch out for the documents as well. A trial account may not be covered by the protections of a paid contract, so you might want to use a template, a public document or something you've made up, unless you have cleared the real ones.
 
@@ -81,7 +84,7 @@ Write down: What are the tasks? And what must the answer catch?
 
 This is the really difficult one because two things are true. It's going to take time and money to prove that your workflow is worthwhile. And in the meantime, something even better might come along.
 
-Ethan Mollick refers to this as [the wait calculation](https://www.oneusefulthing.org/p/the-lazy-tyranny-of-the-wait-calculation): if you set off for a distant star today, a faster ship built later might overtake you. But if you wait, you don't get to learn anything. To me, a small legal team should get on the ship and make sure that it can change ships.
+Ethan Mollick refers to this as [the wait calculation](https://www.oneusefulthing.org/p/the-lazy-tyranny-of-the-wait-calculation): if you set off for a distant star today, in this environment, a faster ship might overtake you later this year. But if you wait, you don't get to learn anything. To me, a small legal team should get on the ship and make sure that it can change ships.
 
 If you ask me how long you should sign for, it's one year, renewable. Three months would only tell you whether people liked the demo. Three years can be very long to be on a slow ship. You might pay more per year for a shorter term. However, I will consider that as the cost of being able to leave.
 
@@ -93,7 +96,7 @@ So, run your tests from question 4 again on this tool and whatever else is out t
 
 For example, you might stop if it starts missing the buried indemnity, or if your numbers from question 2 haven't moved.
 
-Not renewing doesn't mean you made a bad decision. You paid a year to find out, and you did find out.
+Not renewing doesn't mean you made a bad decision. You paid for a year to find out, and you did find out.
 
 Write down: one or two findings that would make you stop and, once you sign, the last day to give notice.
 
@@ -119,6 +122,7 @@ BEFORE THE DEMO
    What does it do badly?
    Who tests it when the model changes, and will you tell us?
    What can we take out, in what format, at what cost?
+   Year-two price, minimum seats, how to give notice?
 
 4. What we test it on
    Task 1, and what the answer must catch:

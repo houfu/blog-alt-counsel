@@ -60,7 +60,7 @@ The best checklist I've read for buying legal AI is in an advertisement. LexisNe
 
 - **Opening (130w):** the advertisement, what it misses, five questions.
 - **Do I already own it? (190w):** Meenan; the CCS catch on office software.
-- **What am I fixing? (230w):** the LexisNexis list for a team of one; the 11% and its limits.
+- **What am I fixing? (230w):** the LexisNexis list for a team of one.
 - **What will I ask? (240w):** MinLaw's ten; three from CCS, and why a competition regulator cares.
 - **What will I test? (270w):** own tasks; confidentiality; an NDA example.
 - **How long, and when do I stop? (380w):** Mollick, one year, notice date, McDonough's exit test.
